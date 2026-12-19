@@ -1,0 +1,3860 @@
+{
+ "420376923": {
+  "nom": "ASSO GROUPE CHIROPTERE DE PROVENCE",
+  "sigle": null,
+  "nature": "9220",
+  "commune_siege": "04178"
+ },
+ "210401493": {
+  "nom": "COMMUNE DE PEYRUIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04149"
+ },
+ "210401212": {
+  "nom": "COMMUNE DE MEZEL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04121"
+ },
+ "210400230": {
+  "nom": "COMMUNE DE BAYONS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04023"
+ },
+ "210400966": {
+  "nom": "COMMUNE DE JAUSIERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04096"
+ },
+ "210401022": {
+  "nom": "COMMUNE LE LAUZET UBAYE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04102"
+ },
+ "240400440": {
+  "nom": "COM COM PAYS FORCALQUIER  MONT DE LURE",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "04088"
+ },
+ "200068625": {
+  "nom": "CC ALPES-PROVENCE-VERDON SOURCES DE LUMIERE",
+  "sigle": "CC APV",
+  "nature": "7346",
+  "commune_siege": "04173"
+ },
+ "220400014": {
+  "nom": "DEPARTEMENT DES ALPES DE HAUTE PROVENCE",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "04070"
+ },
+ "200067437": {
+  "nom": "CA PROVENCE-ALPES-AGGLOMERATION",
+  "sigle": "P2A",
+  "nature": "7348",
+  "commune_siege": "04070"
+ },
+ "210401626": {
+  "nom": "COMMUNE DE REVEST DES BROUSSES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04162"
+ },
+ "200034700": {
+  "nom": "DURANCE LUBERON VERDON AGGLOMERATION",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "04112"
+ },
+ "200068765": {
+  "nom": "CC DU SISTERONAIS-BUECH",
+  "sigle": "CC SB",
+  "nature": "7346",
+  "commune_siege": "04209"
+ },
+ "200072304": {
+  "nom": "CC VALLEE DE L'UBAYE - SERRE-PONCON",
+  "sigle": "CC VUSP",
+  "nature": "7346",
+  "commune_siege": "04019"
+ },
+ "210401881": {
+  "nom": "COMMUNE DE SAINT MAIME",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04188"
+ },
+ "210402418": {
+  "nom": "COMMUNE DE VILLEMUS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04241"
+ },
+ "210400537": {
+  "nom": "COMMUNE DE CHATEAUNEUF VAL SAINT DONAT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04053"
+ },
+ "210401709": {
+  "nom": "COMMUNE LA ROCHETTE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04170"
+ },
+ "210401352": {
+  "nom": "COMMUNE DE MOUSTIERS SAINTE MARIE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04135"
+ },
+ "210402442": {
+  "nom": "COMMUNE DE VOLONNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04244"
+ },
+ "210401162": {
+  "nom": "COMMUNE LES MEES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04116"
+ },
+ "210400693": {
+  "nom": "COMMUNE DE DEMANDOLX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04069"
+ },
+ "210400180": {
+  "nom": "COMMUNE DE BANON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04018"
+ },
+ "210401600": {
+  "nom": "COMMUNE DE REILLANNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04160"
+ },
+ "210401246": {
+  "nom": "COMMUNE DE MONTAGNAC MONTPEZAT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04124"
+ },
+ "210401295": {
+  "nom": "COMMUNE DE MONTJUSTIN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04129"
+ },
+ "210400917": {
+  "nom": "COMMUNE DE GANAGOBIE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04091"
+ },
+ "210401097": {
+  "nom": "COMMUNE DE MALLEFOUGASSE AUGES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04109"
+ },
+ "210400909": {
+  "nom": "COMMUNE LE FUGERET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04090"
+ },
+ "210400818": {
+  "nom": "COMMUNE D ESPARRON DE VERDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04081"
+ },
+ "280400169": {
+  "nom": "SCE DEPARTEMENTAL INCENDIE ET SECOURS",
+  "sigle": "SDIS",
+  "nature": "7372",
+  "commune_siege": "04070"
+ },
+ "210401220": {
+  "nom": "COMMUNE DE MIRABEAU",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04122"
+ },
+ "210400636": {
+  "nom": "COMMUNE DE CORBIERES-EN-PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04063"
+ },
+ "210400792": {
+  "nom": "COMMUNE L ESCALE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04079"
+ },
+ "200071025": {
+  "nom": "CC HAUTE-PROVENCE-PAYS DE BANON",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "04111"
+ },
+ "210401113": {
+  "nom": "COMMUNE DE MANE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04111"
+ },
+ "210402095": {
+  "nom": "COMMUNE DE SISTERON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04209"
+ },
+ "210400198": {
+  "nom": "COMMUNE DE BARCELONNETTE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04019"
+ },
+ "210401501": {
+  "nom": "COMMUNE DE PIEGUT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04150"
+ },
+ "250401072": {
+  "nom": "SM DE GESTION DU PARC NATUREL REGIONAL DU VERDON (SMPNRV)",
+  "sigle": "PNRV",
+  "nature": "7355",
+  "commune_siege": "04135"
+ },
+ "250400611": {
+  "nom": "SM ASSE-BLEONE (SMAB)",
+  "sigle": "SMAB",
+  "nature": "7355",
+  "commune_siege": "04070"
+ },
+ "258402304": {
+  "nom": "SYND MIXTE AMENAGEMENT VALLEE LA DURANCE",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "84007"
+ },
+ "210400271": {
+  "nom": "COMMUNE DE BEVONS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04027"
+ },
+ "210400065": {
+  "nom": "COMMUNE D ALLOS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04006"
+ },
+ "250400165": {
+  "nom": "SYNDICAT INTERCOMMUNAL D'ENERGIE ET DE RESEAUX DE TELECOMMUNICATION D'ANNOT-ENTREVAUX",
+  "sigle": "SIERT",
+  "nature": "7353",
+  "commune_siege": "04008"
+ },
+ "210400677": {
+  "nom": "COMMUNE DE CUREL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04067"
+ },
+ "210401444": {
+  "nom": "COMMUNE LA PALUD SUR VERDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04144"
+ },
+ "210400461": {
+  "nom": "COMMUNE LE CHAFFAUT SAINT JURSON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04046"
+ },
+ "210401394": {
+  "nom": "COMMUNE DE NOYERS SUR JABRON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04139"
+ },
+ "210402293": {
+  "nom": "COMMUNE DE VALBELLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04229"
+ },
+ "210400586": {
+  "nom": "COMMUNE DE CLARET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04058"
+ },
+ "210402202": {
+  "nom": "COMMUNE LES THUILES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04220"
+ },
+ "210402160": {
+  "nom": "COMMUNE DE THEZE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04216"
+ },
+ "210401238": {
+  "nom": "COMMUNE DE MISON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04123"
+ },
+ "210402228": {
+  "nom": "COMMUNE DE TURRIERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04222"
+ },
+ "250400710": {
+  "nom": "TERRITOIRE D'ENERGIE - SYNDICAT D'ENERGIE DES ALPES-DE-HAUTE-PROVENCE",
+  "sigle": "TE - SDE04",
+  "nature": "7354",
+  "commune_siege": "04070"
+ },
+ "210401121": {
+  "nom": "COMMUNE DE MANOSQUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04112"
+ },
+ "210400495": {
+  "nom": "COMMUNE DE CHATEAU ARNOUX-SAINT AUBAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04049"
+ },
+ "210402376": {
+  "nom": "COMMUNE LE VERNET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04237"
+ },
+ "210401543": {
+  "nom": "COMMUNE DE PONTIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04154"
+ },
+ "180400020": {
+  "nom": "CHAMB DEP AGRIC ALPES HAUTE PROVENCE",
+  "sigle": null,
+  "nature": "7381",
+  "commune_siege": "04070"
+ },
+ "210401956": {
+  "nom": "COMMUNE DE SAINT PONS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04195"
+ },
+ "210401550": {
+  "nom": "COMMUNE DE PRADS HAUTE BLEONE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04155"
+ },
+ "210402020": {
+  "nom": "COMMUNE DE SAUSSES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04202"
+ },
+ "210401741": {
+  "nom": "COMMUNE DE SAINT BENOIT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04174"
+ },
+ "210401667": {
+  "nom": "COMMUNE DE RIEZ",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04166"
+ },
+ "200058618": {
+  "nom": "COMMUNE DE VAL D'ORONAYE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04120"
+ },
+ "210400883": {
+  "nom": "COMMUNE DE FORCALQUIER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04088"
+ },
+ "210400941": {
+  "nom": "COMMUNE DE GREOUX LES BAINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04094"
+ },
+ "180503013": {
+  "nom": "PARC NATIONAL DES ECRINS",
+  "sigle": null,
+  "nature": "7385",
+  "commune_siege": "05061"
+ },
+ "210500740": {
+  "nom": "COMMUNE DE LETTRET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05074"
+ },
+ "250501285": {
+  "nom": "COMMUNAUTE LOCALE EAU DU DRAC AMONT",
+  "sigle": "CLEDA",
+  "nature": "7354",
+  "commune_siege": "05132"
+ },
+ "210500369": {
+  "nom": "COMMUNE DE CHATEAUROUX LES ALPES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05036"
+ },
+ "200067452": {
+  "nom": "CC DU GUILLESTROIS ET DU QUEYRAS",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05065"
+ },
+ "210500872": {
+  "nom": "COMMUNE DE MONTMAUR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05087"
+ },
+ "210500104": {
+  "nom": "COMMUNE D ASPRES SUR BUECH",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05010"
+ },
+ "210500377": {
+  "nom": "COMMUNE DE CHATEAUVIEUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05037"
+ },
+ "220500011": {
+  "nom": "DEPARTEMENT DES HAUTES ALPES",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "05061"
+ },
+ "210501516": {
+  "nom": "COMMUNE DE SAINT MARTIN DE QUEYRIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05151"
+ },
+ "210500468": {
+  "nom": "COMMUNE D EMBRUN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05046"
+ },
+ "210500062": {
+  "nom": "COMMUNE L ARGENTIERE LA BESSEE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05006"
+ },
+ "210500120": {
+  "nom": "COMMUNE DE BARATIER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05012"
+ },
+ "200067320": {
+  "nom": "CC SERRE-PONCON VAL D'AVANCE",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05017"
+ },
+ "200067742": {
+  "nom": "CC SERRE-PONCON",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05046"
+ },
+ "210500971": {
+  "nom": "COMMUNE D ORPIERRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05097"
+ },
+ "250500600": {
+  "nom": "SYNDICAT MIXTE DU PARC NATUREL REGIONAL DU QUEYRAS",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "05007"
+ },
+ "200052801": {
+  "nom": "PETR DU BRIANCONNAIS, DES ECRINS, DU GUILLESTROIS ET DU QUEYRAS",
+  "sigle": "PETR",
+  "nature": "7357",
+  "commune_siege": "05065"
+ },
+ "200053148": {
+  "nom": "COMMUNE DE VAL BUECH-MEOUGE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05118"
+ },
+ "210500310": {
+  "nom": "COMMUNE DE CHAMPCELLA",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05031"
+ },
+ "210500575": {
+  "nom": "COMMUNE DE FOUILLOUSE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05057"
+ },
+ "210501698": {
+  "nom": "COMMUNE DE SORBIERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05169"
+ },
+ "210501680": {
+  "nom": "COMMUNE DE SIGOYER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05168"
+ },
+ "240500439": {
+  "nom": "COMMUNAUTE COMMUNES DU BRIANCONNAIS",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05023"
+ },
+ "210500682": {
+  "nom": "COMMUNE DE JARJAYES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05068"
+ },
+ "240500462": {
+  "nom": "COMMUNAUTE DE COMMUNES DU PAYS DES ECRINS",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05006"
+ },
+ "250501210": {
+  "nom": "SYNDICAT MIXTE DE GESTION INTERCOMMUNAUTAIRE DU BUECH ET DE SES AFFLUENTS",
+  "sigle": "SMIGIBA",
+  "nature": "7354",
+  "commune_siege": "05179"
+ },
+ "210501797": {
+  "nom": "COMMUNE DE VEYNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05179"
+ },
+ "200032415": {
+  "nom": "SYNDICAT D'ECLAIRAGE PUBLIC EMBRUNAIS-SAVINOIS",
+  "sigle": null,
+  "nature": "7353",
+  "commune_siege": "05108"
+ },
+ "210501664": {
+  "nom": "COMMUNE DE SERRES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05166"
+ },
+ "210500195": {
+  "nom": "COMMUNE DE LA BEAUME",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05019"
+ },
+ "200075505": {
+  "nom": "SI GUIL-DURANCE D'ECLAIRAGE PUBLIC",
+  "sigle": "SIGDEP",
+  "nature": "7353",
+  "commune_siege": "05116"
+ },
+ "200075059": {
+  "nom": "COMMUNE DE VALDOULE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05024"
+ },
+ "210500237": {
+  "nom": "COMMUNE DE BRIANCON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05023"
+ },
+ "210500708": {
+  "nom": "COMMUNE DE LARAGNE MONTEGLIN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05070"
+ },
+ "210500757": {
+  "nom": "COMMUNE DE MANTEYER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05075"
+ },
+ "210500617": {
+  "nom": "COMMUNE DE GAP",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05061"
+ },
+ "210501649": {
+  "nom": "COMMUNE DE SAVINES LE LAC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05164"
+ },
+ "210500294": {
+  "nom": "COMMUNE DE CHABOTTES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05029"
+ },
+ "210501706": {
+  "nom": "COMMUNE DE TALLARD",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05170"
+ },
+ "210500401": {
+  "nom": "COMMUNE DE CHORGES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05040"
+ },
+ "210500989": {
+  "nom": "COMMUNE LES ORRES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05098"
+ },
+ "250500790": {
+  "nom": "SYNDICAT MIXTE DE TRAITEMENT DES ORDURES MENAGERES DU GUILLESTROIS, DU QUEYRAS ET DE L'ARGENTIEROIS (SMITOMGA)",
+  "sigle": "SMITOMGA",
+  "nature": "7354",
+  "commune_siege": "05136"
+ },
+ "220600019": {
+  "nom": "DEPARTEMENT DES ALPES MARITIMES",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "06088"
+ },
+ "180600058": {
+  "nom": "PARC NATIONAL DU MERCANTOUR",
+  "sigle": null,
+  "nature": "7385",
+  "commune_siege": "06088"
+ },
+ "539927079": {
+  "nom": "COMITE DEPARTEMENTAL DES PECHES MARITIMES ET DES ELEVAGES MARINS DES ALPES MARITIMES",
+  "sigle": "C.D.P.M.E.M 06",
+  "nature": "8420",
+  "commune_siege": "06004"
+ },
+ "180005019": {
+  "nom": "CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES",
+  "sigle": null,
+  "nature": "7389",
+  "commune_siege": "17299"
+ },
+ "200030195": {
+  "nom": "METROPOLE NICE COTE D AZUR",
+  "sigle": null,
+  "nature": "7344",
+  "commune_siege": "06088"
+ },
+ "210601415": {
+  "nom": "COMMUNE DE TOUDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06141"
+ },
+ "210600052": {
+  "nom": "COMMUNE D ASCROS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06005"
+ },
+ "200039931": {
+  "nom": "CC ALPES D'AZUR",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "06099"
+ },
+ "200039857": {
+  "nom": "CA DU PAYS DE GRASSE",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "06069"
+ },
+ "240600585": {
+  "nom": "COMMUNAUTE D AGGLOMERATION DE SOPHIA ANTIPOLIS",
+  "sigle": "CASA",
+  "nature": "7348",
+  "commune_siege": "06004"
+ },
+ "200039915": {
+  "nom": "COMMUNAUTE D'AGGLOMERATION CANNES PAYS DE LERINS",
+  "sigle": "CAPL",
+  "nature": "7348",
+  "commune_siege": "06029"
+ },
+ "210600888": {
+  "nom": "COMMUNE DE NICE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06088"
+ },
+ "210600953": {
+  "nom": "COMMUNE DE PEYMEINADE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06095"
+ },
+ "200093235": {
+  "nom": "SI DES COMMUNES ALIMENTEES PAR LES CANAUX DE LA SIAGNE ET DU LOUP",
+  "sigle": "SICASIL",
+  "nature": "7354",
+  "commune_siege": "06029"
+ },
+ "280600511": {
+  "nom": "SCE DEPARTEMENTAL INCENDIE ET SECOURS",
+  "sigle": "SDIS",
+  "nature": "7372",
+  "commune_siege": "06161"
+ },
+ "210601613": {
+  "nom": "COMMUNE DE VILLENEUVE LOUBET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06161"
+ },
+ "210601522": {
+  "nom": "COMMUNE DE VALBONNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06152"
+ },
+ "210600904": {
+  "nom": "COMMUNE DE PEGOMAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06090"
+ },
+ "441649225": {
+  "nom": "ETS PUB FONCIER P.A.C.A",
+  "sigle": "EPF PACA",
+  "nature": "4110",
+  "commune_siege": "13201"
+ },
+ "210600649": {
+  "nom": "COMMUNE DE GATTIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06064"
+ },
+ "210601233": {
+  "nom": "COMMUNE DE SAINT LAURENT DU VAR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06123"
+ },
+ "210600847": {
+  "nom": "COMMUNE DE MOUANS SARTOUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06084"
+ },
+ "210600292": {
+  "nom": "COMMUNE DE CANNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06029"
+ },
+ "798982583": {
+  "nom": "SOCIETE PUBLIQUE LOCALE COTE D'AZUR AMENAGEMENT",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "06088"
+ },
+ "508858883": {
+  "nom": "ETABLISSEMENT PUBLIC D'AMENAGEMENT ECOVALLEE - PLAINE DU VAR",
+  "sigle": null,
+  "nature": "4110",
+  "commune_siege": "06088"
+ },
+ "210600276": {
+  "nom": "COMMUNE DE CAGNES SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06027"
+ },
+ "210601571": {
+  "nom": "COMMUNE DE VENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06157"
+ },
+ "200071397": {
+  "nom": "SYNDICAT MIXTE POUR LES INONDATIONS, L'AMENAGEMENT ET LA GESTION DES EAUX MARALPIN",
+  "sigle": "SMIAGE",
+  "nature": "7355",
+  "commune_siege": "06088"
+ },
+ "250601879": {
+  "nom": "SM D'INGENIERIE POUR LES COLLECTIVITES ET TERRITOIRES INNOVANTS DES ALPES-MEDITERRANEE",
+  "sigle": "SICTIAM",
+  "nature": "7355",
+  "commune_siege": "06018"
+ },
+ "210600268": {
+  "nom": "COMMUNE DE CABRIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06026"
+ },
+ "210601431": {
+  "nom": "COMMUNE DE TOUET SUR VAR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06143"
+ },
+ "210600698": {
+  "nom": "COMMUNE DE GRASSE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06069"
+ },
+ "210600763": {
+  "nom": "COMMUNE DE LIEUCHE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06076"
+ },
+ "210601498": {
+  "nom": "COMMUNE DE LA TRINITE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06149"
+ },
+ "210601258": {
+  "nom": "COMMUNE DE SAINT MARTIN D ENTRAUNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06125"
+ },
+ "662043116": {
+  "nom": "OFFICE NATIONAL DES FORETS",
+  "sigle": "ONF",
+  "nature": "4110",
+  "commune_siege": "94046"
+ },
+ "200088474": {
+  "nom": "ETABLISSEMENT PUBLIC D'AMENAGEMENT ET DE GESTION DES EAUX HUVEAUNE-COTIERS-AYGALADES (EPAGE HUCA)",
+  "sigle": "HUCA",
+  "nature": "7354",
+  "commune_siege": "13005"
+ },
+ "434391215": {
+  "nom": "BRIGADES NATURE PAYS D'ARLES",
+  "sigle": null,
+  "nature": "9220",
+  "commune_siege": "13004"
+ },
+ "130016793": {
+  "nom": "ETABLISSEMENT PUBLIC DU PARC NATIONAL DES CALANQUES",
+  "sigle": null,
+  "nature": "7385",
+  "commune_siege": "13208"
+ },
+ "385290309": {
+  "nom": "AGENCE DE L ENVIRONNEMENT ET DE LA MAITRISE DE L ENERGIE",
+  "sigle": "ADEME",
+  "nature": "4110",
+  "commune_siege": "49007"
+ },
+ "775662752": {
+  "nom": "SOC NATIONALE PROTECTION DE LA NATURE",
+  "sigle": null,
+  "nature": "9230",
+  "commune_siege": "75114"
+ },
+ "340747047": {
+  "nom": "CONSERVATOIRE D ESPACES NATURELS PROVENCE ALPES COTE D AZUR",
+  "sigle": "CEN PACA",
+  "nature": "9220",
+  "commune_siege": "13001"
+ },
+ "200054807": {
+  "nom": "METROPOLE D'AIX-MARSEILLE-PROVENCE",
+  "sigle": "AMP",
+  "nature": "7344",
+  "commune_siege": "13207"
+ },
+ "291302214": {
+  "nom": "ASSOCIATION SYNDICALE AUTORISEE CANAL DE LA FUMEMORTE",
+  "sigle": null,
+  "nature": "7321",
+  "commune_siege": "13004"
+ },
+ "251302014": {
+  "nom": "SYNDICAT MIXTE  DE GESTION DU PARC REGIONAL DES ALPILLES",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "13100"
+ },
+ "251301099": {
+  "nom": "AGENCE REGIONALE DE LA BIODIVERSITE ET DE L'ENVIRONNEMENT PROVENCE-ALPES-COTE-D'AZUR",
+  "sigle": "EPCE ARBE",
+  "nature": "7379",
+  "commune_siege": "13201"
+ },
+ "221300015": {
+  "nom": "DEPARTEMENT DES BOUCHES DU RHONE",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "13204"
+ },
+ "815152681": {
+  "nom": "NAUTISME MER DEVELOPPEMENT PORT-SAINT-LOUIS-PROVENCE",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "13078"
+ },
+ "251302295": {
+  "nom": "SM DE GEST PARC NATUREL REGION CAMARGUE",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "13004"
+ },
+ "211300926": {
+  "nom": "COMMUNE DE SAINT CHAMAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13092"
+ },
+ "775558489": {
+  "nom": "GRAND PORT MARITIME DE MARSEILLE",
+  "sigle": "GPMM",
+  "nature": "4110",
+  "commune_siege": "13202"
+ },
+ "251302048": {
+  "nom": "SYNDICAT MIXTE INTERREGIONAL D AMENAGEMENT DES DIGUES DU DELTA DU RHONE ET DE LA MER",
+  "sigle": "SYMADREM",
+  "nature": "7355",
+  "commune_siege": "13004"
+ },
+ "231300021": {
+  "nom": "REGION PROVENCE-ALPES-COTE D'AZUR",
+  "sigle": null,
+  "nature": "7230",
+  "commune_siege": "13202"
+ },
+ "291302602": {
+  "nom": "ASSOCIATION SYNDICALE CONSTITUEE D OFFICE DES ARROSANTS DE LA CRAU",
+  "sigle": null,
+  "nature": "7321",
+  "commune_siege": "13004"
+ },
+ "450482294": {
+  "nom": "FED DEP DES STRUCTURES HYDRAULIQUES BDR",
+  "sigle": "FDSH 13",
+  "nature": "9220",
+  "commune_siege": "13103"
+ },
+ "281300020": {
+  "nom": "SCE DEPARTEMENTAL INCENDIE ET SECOURS",
+  "sigle": "SDIS",
+  "nature": "7372",
+  "commune_siege": "13215"
+ },
+ "211300108": {
+  "nom": "COMMUNE DE BARBENTANE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13010"
+ },
+ "211300025": {
+  "nom": "COMMUNE D ALLAUCH",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13002"
+ },
+ "211300553": {
+  "nom": "COMMUNE DE MARSEILLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13202"
+ },
+ "211300561": {
+  "nom": "COMMUNE DE MARTIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13056"
+ },
+ "404132292": {
+  "nom": "ETAB PUBLIC AMENAGEMENT EUROMEDITERRANEE",
+  "sigle": "EPAEM",
+  "nature": "4110",
+  "commune_siege": "13202"
+ },
+ "913865937": {
+  "nom": "TIERS-LAB DES TRANSITIONS",
+  "sigle": null,
+  "nature": "5560",
+  "commune_siege": "13204"
+ },
+ "524460888": {
+  "nom": "SOCIETE LOCALE D'EQUIPEMENT ET D'AMENAGEMENT DE L'AIRE METROPOLITAINE (AIX-MARSEILLE-PROVENCE)",
+  "sigle": "SOLEAM",
+  "nature": "5599",
+  "commune_siege": "13206"
+ },
+ "552046484": {
+  "nom": "CDC HABITAT SOCIAL SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+  "sigle": null,
+  "nature": "5699",
+  "commune_siege": "75113"
+ },
+ "442739413": {
+  "nom": "COGEDIM PROVENCE",
+  "sigle": null,
+  "nature": "5202",
+  "commune_siege": "13202"
+ },
+ "520668443": {
+  "nom": "PAYS D'AIX TERRITOIRES",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "13001"
+ },
+ "314046004": {
+  "nom": "LOGIS MEDITERRANEE",
+  "sigle": null,
+  "nature": "5646",
+  "commune_siege": "13208"
+ },
+ "211301031": {
+  "nom": "COMMUNE DE SALON DE PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13103"
+ },
+ "211300041": {
+  "nom": "COMMUNE D ARLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13004"
+ },
+ "211301171": {
+  "nom": "COMMUNE DE VITROLLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13117"
+ },
+ "200089167": {
+  "nom": "ETABLISSEMENT PUBLIC D'AMENAGEMENT ET DE GESTION DES EAUX (EPAGE MENELIK)",
+  "sigle": "MENELIK",
+  "nature": "7354",
+  "commune_siege": "13107"
+ },
+ "211300967": {
+  "nom": "COMMUNE DE SAINTES MARIES DE LA MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13096"
+ },
+ "211300132": {
+  "nom": "COMMUNE DE BELCODENE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13013"
+ },
+ "211300140": {
+  "nom": "COMMUNE DE BERRE L ETANG",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13014"
+ },
+ "211300272": {
+  "nom": "COMMUNE DE CHATEAURENARD",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13027"
+ },
+ "211301189": {
+  "nom": "COMMUNE DE COUDOUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13118"
+ },
+ "211300645": {
+  "nom": "COMMUNE DE MOLLEGES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13064"
+ },
+ "211300652": {
+  "nom": "COMMUNE DE MOURIES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13065"
+ },
+ "211300934": {
+  "nom": "COMMUNE DE SAINT ESTEVE JANSON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13093"
+ },
+ "211300587": {
+  "nom": "COMMUNE DE MAUSSANE LES ALPILLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13058"
+ },
+ "211300892": {
+  "nom": "COMMUNE DE SAINT ANDIOL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13089"
+ },
+ "211300397": {
+  "nom": "COMMUNE DE FOS SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13039"
+ },
+ "211300488": {
+  "nom": "COMMUNE DE JOUQUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13048"
+ },
+ "200035087": {
+  "nom": "TERRE DE PROVENCE",
+  "sigle": "TPA",
+  "nature": "7348",
+  "commune_siege": "13036"
+ },
+ "211300306": {
+  "nom": "COMMUNE DE CUGES LES PINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13030"
+ },
+ "211301106": {
+  "nom": "COMMUNE DE TRETS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13110"
+ },
+ "211300777": {
+  "nom": "COMMUNE DE PORT DE BOUC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13077"
+ },
+ "211300264": {
+  "nom": "COMMUNE DE CHATEAUNEUF LES MARTIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13026"
+ },
+ "211300447": {
+  "nom": "COMMUNE DE GRANS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13044"
+ },
+ "211300637": {
+  "nom": "COMMUNE DE MIRAMAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13063"
+ },
+ "211300504": {
+  "nom": "COMMUNE DE LAMBESC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13050"
+ },
+ "211300975": {
+  "nom": "COMMUNE DE SAINT MARTIN DE CRAU",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13097"
+ },
+ "241300417": {
+  "nom": "COMMUNAUTE  D AGGLOMERATION ARLES CRAU CAMARGUE MONTAGNETTE",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "13004"
+ },
+ "211300173": {
+  "nom": "COMMUNE DE BOULBON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13017"
+ },
+ "211300579": {
+  "nom": "COMMUNE DE MAS BLANC DES ALPILLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13057"
+ },
+ "211300470": {
+  "nom": "COMMUNE D ISTRES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13047"
+ },
+ "211300710": {
+  "nom": "COMMUNE LES PENNES MIRABEAU",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13071"
+ },
+ "211301080": {
+  "nom": "COMMUNE DE TARASCON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13108"
+ },
+ "211301148": {
+  "nom": "COMMUNE DE VENTABREN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13114"
+ },
+ "188300057": {
+  "nom": "PARC NATIONAL DE PORT CROS",
+  "sigle": null,
+  "nature": "7385",
+  "commune_siege": "83069"
+ },
+ "350323101": {
+  "nom": "LIGUE PROTECTION DES OISEAUX PACA",
+  "sigle": "LPO PACA",
+  "nature": "9220",
+  "commune_siege": "83069"
+ },
+ "345240592": {
+  "nom": "STATION D'OBSERVATION ET DE PROTECTION DES TORTUES ET DE LEURS MILIEUX",
+  "sigle": "SOPTOM",
+  "nature": "9220",
+  "commune_siege": "83033"
+ },
+ "218300192": {
+  "nom": "COMMUNE DE BORMES LES MIMOSAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83019"
+ },
+ "791797145": {
+  "nom": "AGIR ECOLOGIQUE",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "83116"
+ },
+ "248300543": {
+  "nom": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+  "sigle": null,
+  "nature": "7344",
+  "commune_siege": "83137"
+ },
+ "218301265": {
+  "nom": "COMMUNE DE LA SEYNE SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83126"
+ },
+ "218300986": {
+  "nom": "COMMUNE LE PRADET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83098"
+ },
+ "200068104": {
+  "nom": "CA DE LA PROVENCE VERTE",
+  "sigle": "CAPV",
+  "nature": "7348",
+  "commune_siege": "83023"
+ },
+ "200008258": {
+  "nom": "SM PROVENCE VERTE VERDON",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83023"
+ },
+ "200046944": {
+  "nom": "SYNDICAT MIXTE DU MASSIF DES MAURES",
+  "sigle": "SMMM",
+  "nature": "7354",
+  "commune_siege": "83043"
+ },
+ "248300493": {
+  "nom": "DRACENIE PROVENCE VERDON AGGLOMERATION",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "83050"
+ },
+ "330783416": {
+  "nom": "CONSEIL ARCHITEC URBANISME ENVIRONNEMENT",
+  "sigle": "CAUE",
+  "nature": "9220",
+  "commune_siege": "83137"
+ },
+ "218300812": {
+  "nom": "COMMUNE DE MONTAUROUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83081"
+ },
+ "288300403": {
+  "nom": "SERVICE DEPARTEMENTAL D'INCENDIE ET DE SECOURS VAR",
+  "sigle": "SDIS",
+  "nature": "7372",
+  "commune_siege": "83086"
+ },
+ "218301497": {
+  "nom": "COMMUNE DE VILLECROZE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83149"
+ },
+ "218300465": {
+  "nom": "COMMUNE DE COTIGNAC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83046"
+ },
+ "218300317": {
+  "nom": "COMMUNE LE CANNET DES MAURES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83031"
+ },
+ "218301232": {
+  "nom": "COMMUNE DE SANARY SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83123"
+ },
+ "722850229": {
+  "nom": "SA ECO MIXTE CONSTRUCTION DRAGUIGNAN",
+  "sigle": "SAIEMC",
+  "nature": "5599",
+  "commune_siege": "83050"
+ },
+ "258300953": {
+  "nom": "SITTOMAT",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83137"
+ },
+ "510854631": {
+  "nom": "ELGEA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "77251"
+ },
+ "228300018": {
+  "nom": "DEPARTEMENT DU VAR",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "83137"
+ },
+ "218300507": {
+  "nom": "COMMUNE DE DRAGUIGNAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83050"
+ },
+ "218301125": {
+  "nom": "COMMUNE DE SAINT CYR SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83112"
+ },
+ "218300622": {
+  "nom": "COMMUNE DE LA GARDE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83062"
+ },
+ "218301075": {
+  "nom": "COMMUNE DE ROQUEBRUNE SUR ARGENS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83107"
+ },
+ "200047611": {
+  "nom": "SM DE L'ARGENS",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83141"
+ },
+ "200088458": {
+  "nom": "SYNDICAT DE GESTION DE L'EYGOUTIER",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83062"
+ },
+ "200046795": {
+  "nom": "SYNDICAT MIXTE BASSIN VERSANT DU GAPEAU",
+  "sigle": "SMBVG",
+  "nature": "7354",
+  "commune_siege": "83091"
+ },
+ "057813131": {
+  "nom": "SOCIETE DU CANAL DE PROVENCE ET D'AMENAGEMENT DE LA REGION PROVENCALE",
+  "sigle": "SCP",
+  "nature": "5515",
+  "commune_siege": "13109"
+ },
+ "200035319": {
+  "nom": "ESTEREL COTE D'AZUR AGGLOMERATION",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "83118"
+ },
+ "200036077": {
+  "nom": "COMMUNAUTE DE COMMUNES DU GOLFE DE SAINT-TROPEZ",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "83042"
+ },
+ "200028017": {
+  "nom": "SYNDICAT MIXTE DE LA GARONNETTE",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83115"
+ },
+ "200027100": {
+  "nom": "COMMUNAUTE DE COMMUNES MEDITERRANEE PORTE DES MAURES",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "83071"
+ },
+ "258302744": {
+  "nom": "TERRITOIRE D'ENERGIE VAR - SYMIELEC",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "83023"
+ },
+ "218300085": {
+  "nom": "COMMUNE DE BAGNOLS EN FORET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83008"
+ },
+ "248300394": {
+  "nom": "COMMUNAUTE D'AGGLOMERATION SUD SAINTE BAUME",
+  "sigle": null,
+  "nature": "7348",
+  "commune_siege": "83027"
+ },
+ "218300499": {
+  "nom": "COMMUNE DE CUERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83049"
+ },
+ "218301034": {
+  "nom": "COMMUNE LE REVEST LES EAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83103"
+ },
+ "218301166": {
+  "nom": "COMMUNE DE SAINT MAXIMIN LA SAINTE BAUME",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83116"
+ },
+ "218300341": {
+  "nom": "COMMUNE DE CARQUEIRANNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83034"
+ },
+ "218301521": {
+  "nom": "COMMUNE DE RAYOL CANADEL SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83152"
+ },
+ "218300283": {
+  "nom": "COMMUNE DE CALLAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83028"
+ },
+ "218301216": {
+  "nom": "COMMUNE DE SALERNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83121"
+ },
+ "218301430": {
+  "nom": "COMMUNE LE VAL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83143"
+ },
+ "218301299": {
+  "nom": "COMMUNE DE SIX FOURS LES PLAGES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83129"
+ },
+ "218300382": {
+  "nom": "COMMUNE DE CHATEAUDOUBLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83038"
+ },
+ "218301224": {
+  "nom": "COMMUNE LES SALLES SUR VERDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83122"
+ },
+ "218300713": {
+  "nom": "COMMUNE DE LA LONDE LES MAURES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83071"
+ },
+ "393962089": {
+  "nom": "FEDE REG DEFEN ORGANISMES NUISIBLES PACA",
+  "sigle": null,
+  "nature": "8420",
+  "commune_siege": "84007"
+ },
+ "258402346": {
+  "nom": "SM DU PARC NATUREL REGIONAL DU LUBERON",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "84003"
+ },
+ "502629009": {
+  "nom": "NATURALIA ENVIRONNEMENT",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "84007"
+ },
+ "130025919": {
+  "nom": "OFFICE FRANCAIS DE LA BIODIVERSITE",
+  "sigle": "OFB",
+  "nature": "7389",
+  "commune_siege": "94080"
+ },
+ "248400251": {
+  "nom": "COMMUNAUTE D'AGGLOMERATION DU GRAND AVIGNON",
+  "sigle": "COGA",
+  "nature": "7348",
+  "commune_siege": "84007"
+ },
+ "479532012": {
+  "nom": "AGENCE D'URBANISME RHONE AVIGNON VAUCLUSE",
+  "sigle": "AURAV",
+  "nature": "9220",
+  "commune_siege": "84092"
+ },
+ "258400019": {
+  "nom": "SYNDICAT MIXTE DE GESTION DU PARC NATUREL REGIONAL DU MONT-VENTOUX",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "84031"
+ },
+ "288400021": {
+  "nom": "SCE DEPARTEMENTAL INCENDIE ET SECOURS",
+  "sigle": "SDIS",
+  "nature": "7372",
+  "commune_siege": "84007"
+ },
+ "218400851": {
+  "nom": "COMMUNE DE MURS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84085"
+ },
+ "258401983": {
+  "nom": "SYNDICAT INTERCOMMUNAL ALIMENTATION EN EAU POTABLE ET ASSAINISSEMENT DE LA REGION DE SAULT (SIEPA DE SAULT)",
+  "sigle": null,
+  "nature": "7345",
+  "commune_siege": "84123"
+ },
+ "218400315": {
+  "nom": "COMMUNE DE CARPENTRAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84031"
+ },
+ "662620079": {
+  "nom": "GRAND DELTA HABITAT",
+  "sigle": null,
+  "nature": "5560",
+  "commune_siege": "84007"
+ },
+ "218400786": {
+  "nom": "COMMUNE DE MONDRAGON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84078"
+ },
+ "248400053": {
+  "nom": "COMMUNAUTE D'AGGLOMERATION VENTOUX COMTAT VENAISSIN",
+  "sigle": "COVE",
+  "nature": "7348",
+  "commune_siege": "84031"
+ },
+ "750120396": {
+  "nom": "CHAPELET PROMOTION",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "84031"
+ },
+ "210402012": {
+  "nom": "COMMUNE DE SAUMANE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04201"
+ },
+ "218401362": {
+  "nom": "COMMUNE DE VACQUEYRAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84136"
+ },
+ "218400729": {
+  "nom": "COMMUNE DE MAZAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84072"
+ },
+ "218400034": {
+  "nom": "COMMUNE D APT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84003"
+ },
+ "218400562": {
+  "nom": "COMMUNE DE JONQUIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84056"
+ },
+ "218400877": {
+  "nom": "COMMUNE D ORANGE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84087"
+ },
+ "218400075": {
+  "nom": "COMMUNE D AVIGNON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84007"
+ },
+ "218400984": {
+  "nom": "COMMUNE DE ROAIX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84098"
+ },
+ "218400059": {
+  "nom": "COMMUNE D AUREL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84005"
+ },
+ "218401388": {
+  "nom": "COMMUNE DE VALREAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84138"
+ },
+ "218400802": {
+  "nom": "COMMUNE DE MONTEUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84080"
+ },
+ "248400293": {
+  "nom": "COMMUNAUTE D'AGGLOMERATION LES SORGUES DU COMTAT",
+  "sigle": "CASC",
+  "nature": "7348",
+  "commune_siege": "84080"
+ },
+ "200044402": {
+  "nom": "SYNDICAT MIXTE DE L'OUVEZE PROVENCALE",
+  "sigle": "SMOP",
+  "nature": "7354",
+  "commune_siege": "84044"
+ },
+ "218401180": {
+  "nom": "COMMUNE DE SAINT SATURNIN D APT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84118"
+ },
+ "200046530": {
+  "nom": "SYNDICAT INTERCOMMUNAUTAIRE RIVIERE CALAVON-COULON",
+  "sigle": "SIRCC-EPAGE",
+  "nature": "7354",
+  "commune_siege": "84003"
+ },
+ "258403005": {
+  "nom": "SYNDICAT MIXTE DU BASSIN VERSANT DU LEZ (SMBVL)",
+  "sigle": "SMBVL",
+  "nature": "7354",
+  "commune_siege": "84138"
+ },
+ "218400257": {
+  "nom": "COMMUNE DE CABRIERES D AVIGNON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84025"
+ },
+ "218401024": {
+  "nom": "COMMUNE DE ROUSSILLON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84102"
+ },
+ "200035913": {
+  "nom": "SYNDICAT D'ENERGIE VAUCLUSIEN",
+  "sigle": "SEV",
+  "nature": "7354",
+  "commune_siege": "84129"
+ },
+ "218400356": {
+  "nom": "COMMUNE DE CAVAILLON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84035"
+ },
+ "248400160": {
+  "nom": "COMMUNAUTE DE COMMUNES AYGUES OUVEZE EN PROVENCE",
+  "sigle": "CCAOP",
+  "nature": "7346",
+  "commune_siege": "84029"
+ },
+ "218400042": {
+  "nom": "COMMUNE D AUBIGNAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84004"
+ },
+ "218400778": {
+  "nom": "COMMUNE DE MODENE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84077"
+ },
+ "200040624": {
+  "nom": "CC PAYS D'APT-LUBERON",
+  "sigle": "CCPA-PJ",
+  "nature": "7346",
+  "commune_siege": "84003"
+ },
+ "218400547": {
+  "nom": "COMMUNE DE L ISLE SUR LA SORGUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84054"
+ },
+ "218400018": {
+  "nom": "COMMUNE DE ALTHEN DES PALUDS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84001"
+ },
+ "218401321": {
+  "nom": "COMMUNE LE THOR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84132"
+ },
+ "248400319": {
+  "nom": "COMMUNAUTE DE COMMUNES PAYS DES SORGUES MONTS DE VAUCLUSE",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "84054"
+ },
+ "218400893": {
+  "nom": "COMMUNE DE PERTUIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84089"
+ },
+ "218400588": {
+  "nom": "COMMUNE DE LACOSTE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84058"
+ },
+ "218400513": {
+  "nom": "COMMUNE DE GOULT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84051"
+ },
+ "218400687": {
+  "nom": "COMMUNE DE LOURMARIN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84068"
+ },
+ "218400570": {
+  "nom": "COMMUNE DE JOUCAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84057"
+ },
+ "218400646": {
+  "nom": "COMMUNE DE LAPALUD",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84064"
+ },
+ "218400299": {
+  "nom": "COMMUNE DE CAMARET SUR AIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84029"
+ },
+ "200000628": {
+  "nom": "CC RHONE LEZ PROVENCE",
+  "sigle": "CCRLP",
+  "nature": "7346",
+  "commune_siege": "84019"
+ },
+ "218400943": {
+  "nom": "COMMUNE DE PUYMERAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84094"
+ },
+ "228400016": {
+  "nom": "DEPARTEMENT DU VAUCLUSE",
+  "sigle": null,
+  "nature": "7220",
+  "commune_siege": "84007"
+ },
+ "218400448": {
+  "nom": "COMMUNE D ENTRECHAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84044"
+ },
+ "218401230": {
+  "nom": "COMMUNE DE SAULT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84123"
+ },
+ "218400919": {
+  "nom": "COMMUNE DE PIOLENC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84091"
+ },
+ "218400273": {
+  "nom": "COMMUNE DE CADEROUSSE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84027"
+ },
+ "218400620": {
+  "nom": "COMMUNE DE LAGNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84062"
+ },
+ "218400737": {
+  "nom": "COMMUNE DE MENERBES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84073"
+ },
+ "218401008": {
+  "nom": "COMMUNE DE LA ROQUE ALRIC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84100"
+ },
+ "218400554": {
+  "nom": "COMMUNE DE JONQUERETTES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84055"
+ },
+ "218401198": {
+  "nom": "COMMUNE DE SAINT SATURNIN LES AVIGNON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84119"
+ },
+ "218401446": {
+  "nom": "COMMUNE DE VIENS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84144"
+ },
+ "248400335": {
+  "nom": "CC VAISON VENTOUX",
+  "sigle": "COPAVO",
+  "nature": "7346",
+  "commune_siege": "84137"
+ },
+ "218400703": {
+  "nom": "COMMUNE DE MALEMORT DU COMTAT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84070"
+ },
+ "218400661": {
+  "nom": "COMMUNE DE LIOUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84066"
+ },
+ "218401354": {
+  "nom": "COMMUNE D UCHAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84135"
+ },
+ "218401040": {
+  "nom": "COMMUNE DE SABLET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84104"
+ },
+ "218400869": {
+  "nom": "COMMUNE D OPPEDE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84086"
+ },
+ "218401057": {
+  "nom": "COMMUNE DE SAIGNON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84105"
+ },
+ "218400174": {
+  "nom": "COMMUNE DE BEDOIN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84017"
+ },
+ "218400281": {
+  "nom": "COMMUNE DE CAIRANNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84028"
+ },
+ "218401453": {
+  "nom": "COMMUNE DE VILLARS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84145"
+ },
+ "218400208": {
+  "nom": "COMMUNE DE BONNIEUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84020"
+ },
+ "218401495": {
+  "nom": "COMMUNE DE VIOLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84149"
+ },
+ "218400083": {
+  "nom": "COMMUNE LE BARROUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84008"
+ },
+ "258402510": {
+  "nom": "SYND INTER COM RAMAS ET TRAIT ORDUR MENA",
+  "sigle": "SIRTOM",
+  "nature": "7354",
+  "commune_siege": "84003"
+ },
+ "200040442": {
+  "nom": "CA LUBERON MONTS DE VAUCLUSE",
+  "sigle": "CA LMV",
+  "nature": "7348",
+  "commune_siege": "84035"
+ },
+ "250401221": {
+  "nom": "SYNDICAT MIXTE DEPARTEMENTAL D'ELIMINATION ET DE VALORISATION DES ORDURES MENAGERES DES ALPES-DE-HAUTE-PROVENCE",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "04149"
+ },
+ "210401402": {
+  "nom": "COMMUNE LES OMERGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04140"
+ },
+ "210400578": {
+  "nom": "COMMUNE DE CLAMENSANE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04057"
+ },
+ "210400222": {
+  "nom": "COMMUNE DE BARREME",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04022"
+ },
+ "210401360": {
+  "nom": "COMMUNE LA MURE ARGENS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04136"
+ },
+ "210402400": {
+  "nom": "COMMUNE DE VILLARS COLMARS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04240"
+ },
+ "210400669": {
+  "nom": "COMMUNE DE CURBANS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04066"
+ },
+ "210401832": {
+  "nom": "COMMUNE DE SAINT JULIEN DU VERDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04183"
+ },
+ "210402194": {
+  "nom": "COMMUNE DE THORAME HAUTE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04219"
+ },
+ "250400512": {
+  "nom": "SYNDICAT MIXTE DU SISTERONAIS-MOYENNE-DURANCE D'ENERGIE ET DES RESEAUX D'ECLAIRAGE PUBLIC ET DE TELECOMMUNICATION",
+  "sigle": "SMSMD",
+  "nature": "7354",
+  "commune_siege": "04209"
+ },
+ "210401345": {
+  "nom": "COMMUNE LA MOTTE DU CAIRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04134"
+ },
+ "210400255": {
+  "nom": "COMMUNE DE BEAUVEZER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04025"
+ },
+ "573620754": {
+  "nom": "UNICIL SOCIETE ANONYME D'HABITATION A LOYER MODERE",
+  "sigle": "DOMICIL",
+  "nature": "5546",
+  "commune_siege": "13206"
+ },
+ "006650089": {
+  "nom": "HABITATIONS DE HAUTE-PROVENCE",
+  "sigle": "H2P",
+  "nature": "5599",
+  "commune_siege": "04070"
+ },
+ "491308631": {
+  "nom": "CONSEIL URBAIN",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "13206"
+ },
+ "813578093": {
+  "nom": "LE TOP",
+  "sigle": null,
+  "nature": "5560",
+  "commune_siege": "04070"
+ },
+ "523299675": {
+  "nom": "MEDITERRANEE AMENAGEMENT PROMOTION",
+  "sigle": "MAP",
+  "nature": "5499",
+  "commune_siege": "13001"
+ },
+ "250400033": {
+  "nom": "SYND INTER COM POUR ADDUC EAU POTAB DURA",
+  "sigle": null,
+  "nature": "7354",
+  "commune_siege": "04018"
+ },
+ "210402426": {
+  "nom": "COMMUNE DE VILLENEUVE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04242"
+ },
+ "210401907": {
+  "nom": "COMMUNE DE ST MARTIN LES EAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04190"
+ },
+ "210400545": {
+  "nom": "COMMUNE DE CHATEAUREDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04054"
+ },
+ "210401949": {
+  "nom": "COMMUNE DE SAINT PIERRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04194"
+ },
+ "210401261": {
+  "nom": "COMMUNE DE MONTCLAR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04126"
+ },
+ "210400412": {
+  "nom": "COMMUNE LE CASTELLET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04041"
+ },
+ "210401139": {
+  "nom": "COMMUNE DE MARCOUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04113"
+ },
+ "210400958": {
+  "nom": "COMMUNE L HOSPITALET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04095"
+ },
+ "210400057": {
+  "nom": "COMMUNE D ALLONS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04005"
+ },
+ "210401436": {
+  "nom": "COMMUNE D ORAISON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04143"
+ },
+ "210402061": {
+  "nom": "COMMUNE DE SIGONCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04206"
+ },
+ "210400362": {
+  "nom": "COMMUNE LE BRUSQUET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04036"
+ },
+ "210400701": {
+  "nom": "COMMUNE DE DIGNE LES BAINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04070"
+ },
+ "210401725": {
+  "nom": "COMMUNE DE ROUMOULES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04172"
+ },
+ "210402038": {
+  "nom": "COMMUNE DE SELONNET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04203"
+ },
+ "210400420": {
+  "nom": "COMMUNE DE CASTELLET LES SAUSSES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04042"
+ },
+ "210400073": {
+  "nom": "COMMUNE D ANGLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04007"
+ },
+ "210401410": {
+  "nom": "COMMUNE D ONGLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04141"
+ },
+ "210400263": {
+  "nom": "COMMUNE DE BELLAFFAIRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04026"
+ },
+ "210402046": {
+  "nom": "COMMUNE DE SENEZ",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04204"
+ },
+ "210402079": {
+  "nom": "COMMUNE DE SIGOYER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04207"
+ },
+ "210400974": {
+  "nom": "COMMUNE LA JAVIE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04097"
+ },
+ "200071959": {
+  "nom": "COMMUNE DE UBAYE-SERRE-PONCON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04033"
+ },
+ "399286020": {
+  "nom": "FLODIM SARL",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "04112"
+ },
+ "524522158": {
+  "nom": "SAPONALIA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "04149"
+ },
+ "851020560": {
+  "nom": "LABORATOIRE ASTELIA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "04112"
+ },
+ "200068096": {
+  "nom": "CC CHAMPSAUR-VALGAUDEMAR",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05132"
+ },
+ "200067825": {
+  "nom": "CA GAP-TALLARD-DURANCE",
+  "sigle": "CAGTD",
+  "nature": "7348",
+  "commune_siege": "05061"
+ },
+ "200034502": {
+  "nom": "COMMUNE DE SAINT BONNET EN CHAMPSAUR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05132"
+ },
+ "200067445": {
+  "nom": "CC BUECH-DEVOLUY",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "05179"
+ },
+ "210501839": {
+  "nom": "COMMUNE DE VILLAR SAINT PANCRACE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05183"
+ },
+ "200049203": {
+  "nom": "TERRITOIRE D'ENERGIE HAUTES-ALPES SYME05",
+  "sigle": "SYME05",
+  "nature": "7345",
+  "commune_siege": "05040"
+ },
+ "210501672": {
+  "nom": "COMMUNE DE SIGOTTIER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05167"
+ },
+ "210500732": {
+  "nom": "COMMUNE DE LAZER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05073"
+ },
+ "210500609": {
+  "nom": "COMMUNE DE FURMEYER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05060"
+ },
+ "210501771": {
+  "nom": "COMMUNE DE VARS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05177"
+ },
+ "180500027": {
+  "nom": "CHAMBRE DEP AGRICULTURE DES HAUTES ALPES",
+  "sigle": null,
+  "nature": "7381",
+  "commune_siege": "05061"
+ },
+ "210500641": {
+  "nom": "COMMUNE LA CHAPELLE EN VALGAUDEMAR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05064"
+ },
+ "210500328": {
+  "nom": "COMMUNE DE CHAMPOLEON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05032"
+ },
+ "200083517": {
+  "nom": "COMMUNE D'ABRIES-RISTOLAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05001"
+ },
+ "210500716": {
+  "nom": "COMMUNE DE LARDIER ET VALENCA",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05071"
+ },
+ "210500179": {
+  "nom": "COMMUNE DE LA BATIE NEUVE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05017"
+ },
+ "210500658": {
+  "nom": "COMMUNE DE GUILLESTRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05065"
+ },
+ "200077113": {
+  "nom": "COMMUNE D'AUBESSAGNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05039"
+ },
+ "200054211": {
+  "nom": "COMMUNE DE GARDE-COLOMBE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05053"
+ },
+ "210501763": {
+  "nom": "COMMUNE DE VALSERRES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05176"
+ },
+ "210500229": {
+  "nom": "COMMUNE DE BREZIERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05022"
+ },
+ "210501144": {
+  "nom": "COMMUNE DE REALLON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05114"
+ },
+ "210501847": {
+  "nom": "COMMUNE DE VITROLLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05184"
+ },
+ "210501441": {
+  "nom": "COMMUNE DE SAINT JACQUES EN VALGODEMARD",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05144"
+ },
+ "401545819": {
+  "nom": "ICARIUS AEROTECHNICS",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "05170"
+ },
+ "840691489": {
+  "nom": "MAISON GOURMETON & BONINI",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "05061"
+ },
+ "504763467": {
+  "nom": "ALP MEDELEC",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "05061"
+ },
+ "424057321": {
+  "nom": "SARL ATELIER ALPIN FROMAGERIE DE LA DURANCE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "05065"
+ },
+ "240600593": {
+  "nom": "COMMUNAUTE DE COMMUNES DU PAYS DES PAILLONS",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "06019"
+ },
+ "210601407": {
+  "nom": "COMMUNE LE TIGNET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06140"
+ },
+ "645520164": {
+  "nom": "BATIGERE HABITAT",
+  "sigle": null,
+  "nature": "5546",
+  "commune_siege": "54395"
+ },
+ "311963029": {
+  "nom": "SOC GARDEENNE D ECONOMIE MIXTE",
+  "sigle": "SAGEM",
+  "nature": "5599",
+  "commune_siege": "83062"
+ },
+ "210600748": {
+  "nom": "COMMUNE DE LANTOSQUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06074"
+ },
+ "210600896": {
+  "nom": "COMMUNE D OPIO",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06089"
+ },
+ "210600185": {
+  "nom": "COMMUNE DE BIOT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06018"
+ },
+ "210601373": {
+  "nom": "COMMUNE DE SPERACEDES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06137"
+ },
+ "210601555": {
+  "nom": "COMMUNE DE VALLAURIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06155"
+ },
+ "250602059": {
+  "nom": "SYNDICAT MIXTE DES STATIONS DU MERCANTOUR",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "06088"
+ },
+ "210600714": {
+  "nom": "COMMUNE DE GUILLAUMES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06071"
+ },
+ "210600839": {
+  "nom": "COMMUNE DE MENTON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06083"
+ },
+ "210600342": {
+  "nom": "COMMUNE DE CASTAGNIERS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06034"
+ },
+ "210601225": {
+  "nom": "COMMUNE DE SAINT JEANNET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06122"
+ },
+ "210600581": {
+  "nom": "COMMUNE D ESCRAGNOLLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06058"
+ },
+ "210600854": {
+  "nom": "COMMUNE DE MOUGINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06085"
+ },
+ "210600193": {
+  "nom": "COMMUNE DE BLAUSASC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06019"
+ },
+ "850449257": {
+  "nom": "INSPIRATIONS COSMETIQUES",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06069"
+ },
+ "797492121": {
+  "nom": "BRASSERIE DU COMTE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06127"
+ },
+ "416050045": {
+  "nom": "SAS CARESTIA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06084"
+ },
+ "303275473": {
+  "nom": "RAGNI",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06065"
+ },
+ "241300375": {
+  "nom": "CC  VALLEE DES BAUX-ALPILLES (CC VBA)",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "13100"
+ },
+ "211301130": {
+  "nom": "COMMUNE DE VENELLES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13113"
+ },
+ "211300702": {
+  "nom": "COMMUNE DE LA PENNE SUR HUVEAUNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13070"
+ },
+ "211301007": {
+  "nom": "COMMUNE DE SAINT REMY DE PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13100"
+ },
+ "211300744": {
+  "nom": "COMMUNE DE PEYROLLES EN PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13074"
+ },
+ "211300728": {
+  "nom": "COMMUNE DE PEYNIER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13072"
+ },
+ "211300348": {
+  "nom": "COMMUNE D EYGALIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13034"
+ },
+ "211301197": {
+  "nom": "COMMUNE DE CARNOUX EN PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13119"
+ },
+ "211300843": {
+  "nom": "COMMUNE DE LA ROQUE D ANTHERON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13084"
+ },
+ "211300058": {
+  "nom": "COMMUNE D AUBAGNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13005"
+ },
+ "401974555": {
+  "nom": "LA CIOTAT SHIPYARDS",
+  "sigle": "SEMIDEP-CIOTAT",
+  "nature": "5599",
+  "commune_siege": "13028"
+ },
+ "058811670": {
+  "nom": "ERILIA",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "13208"
+ },
+ "443966510": {
+  "nom": "ASSOCIATION FONCIERE DE LOGEMENT",
+  "sigle": "FL",
+  "nature": "9220",
+  "commune_siege": "75113"
+ },
+ "309123479": {
+  "nom": "LA MAISON FAMILIALE DE PROVENCE",
+  "sigle": null,
+  "nature": "5560",
+  "commune_siege": "13208"
+ },
+ "314939034": {
+  "nom": "EIFFAGE IMMOBILIER SUD EST",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13215"
+ },
+ "211301023": {
+  "nom": "COMMUNE DE SAINT VICTORET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13102"
+ },
+ "200016012": {
+  "nom": "ENTENTE POUR LA FORET MEDITERRANEENNE",
+  "sigle": null,
+  "nature": "7351",
+  "commune_siege": "13041"
+ },
+ "211300959": {
+  "nom": "COMMUNE DE SAINT MARC JAUMEGARDE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13095"
+ },
+ "291301141": {
+  "nom": "ASSOCIATION SYNDICALE AUTORISEE IRRIGATION DE LA HAUTE CRAU",
+  "sigle": null,
+  "nature": "7321",
+  "commune_siege": "13004"
+ },
+ "291302131": {
+  "nom": "ASSOCIATION SYNDICALE AUTORISEE DES ARROSANTS DE SAINT CEZAIRE",
+  "sigle": null,
+  "nature": "7321",
+  "commune_siege": "13004"
+ },
+ "211300819": {
+  "nom": "COMMUNE DE ROGNAC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13081"
+ },
+ "211300538": {
+  "nom": "COMMUNE DE MALLEMORT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13053"
+ },
+ "181300054": {
+  "nom": "CHAMBRE AGRICULTURE DES BOUCHES DU RHONE",
+  "sigle": null,
+  "nature": "7381",
+  "commune_siege": "13001"
+ },
+ "211301155": {
+  "nom": "COMMUNE DE VERNEGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13115"
+ },
+ "298402132": {
+  "nom": "COMMISSION EXECUTIVE DE LA DURANCE",
+  "sigle": "CED",
+  "nature": "7321",
+  "commune_siege": "84007"
+ },
+ "211301122": {
+  "nom": "COMMUNE DE VELAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13112"
+ },
+ "211300660": {
+  "nom": "COMMUNE DE NOVES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13066"
+ },
+ "211301163": {
+  "nom": "COMMUNE DE VERQUIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13116"
+ },
+ "211300363": {
+  "nom": "COMMUNE DE EYRAGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13036"
+ },
+ "211300991": {
+  "nom": "COMMUNE DE SAINT PAUL LES DURANCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13099"
+ },
+ "211300124": {
+  "nom": "COMMUNE DE BEAURECUEIL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13012"
+ },
+ "475680815": {
+  "nom": "VILOGIA SOCIETE ANONYME D'HLM",
+  "sigle": null,
+  "nature": "5546",
+  "commune_siege": "59009"
+ },
+ "211300413": {
+  "nom": "COMMUNE DE GARDANNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13041"
+ },
+ "211300199": {
+  "nom": "COMMUNE DE CABRIES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13019"
+ },
+ "211300017": {
+  "nom": "COMMUNE D AIX EN PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13001"
+ },
+ "211301049": {
+  "nom": "COMMUNE DE SAUSSET LES PINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13104"
+ },
+ "211300066": {
+  "nom": "COMMUNE D AUREILLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13006"
+ },
+ "211300512": {
+  "nom": "COMMUNE DE LANCON PROVENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13051"
+ },
+ "211300439": {
+  "nom": "COMMUNE DE GIGNAC LA NERTHE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13043"
+ },
+ "211301064": {
+  "nom": "COMMUNE DE SEPTEMES LES VALLONS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13106"
+ },
+ "200097673": {
+  "nom": "SOCIETE PUBLIQUE DES ECOLES MARSEILLAISES",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "13202"
+ },
+ "211300983": {
+  "nom": "COMMUNE DE SAINT MITRE LES REMPARTS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13098"
+ },
+ "211300496": {
+  "nom": "COMMUNE DE LAMANON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13049"
+ },
+ "835144163": {
+  "nom": "TECHNOCARBON TECHNOLOGIES FRANCE",
+  "sigle": "TCTF",
+  "nature": "5710",
+  "commune_siege": "13117"
+ },
+ "838064665": {
+  "nom": "ALTO SOLUTION",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13207"
+ },
+ "952692499": {
+  "nom": "DUALSUN ACADEMIE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13213"
+ },
+ "850505744": {
+  "nom": "K-MOTORS",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13072"
+ },
+ "905289914": {
+  "nom": "ONE CONCEPT MARINE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13042"
+ },
+ "953911153": {
+  "nom": "CARBON BLUE DEVELOPPEMENT",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13042"
+ },
+ "985252964": {
+  "nom": "SEANERGIES",
+  "sigle": null,
+  "nature": "5515",
+  "commune_siege": "69387"
+ },
+ "218300549": {
+  "nom": "COMMUNE DE LA FARLEDE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83054"
+ },
+ "218301315": {
+  "nom": "COMMUNE DE SOLLIES TOUCAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83131"
+ },
+ "218300564": {
+  "nom": "COMMUNE DE FIGANIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83056"
+ },
+ "200040202": {
+  "nom": "CC PROVENCE VERDON",
+  "sigle": "CCPV",
+  "nature": "7346",
+  "commune_siege": "83145"
+ },
+ "218301307": {
+  "nom": "COMMUNE DE SOLLIES PONT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83130"
+ },
+ "248300410": {
+  "nom": "COMMUNAUTE COMMUNES VALLEE DU GAPEAU",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "83130"
+ },
+ "218300861": {
+  "nom": "COMMUNE LE MUY",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83086"
+ },
+ "218300168": {
+  "nom": "COMMUNE LE BEAUSSET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83016"
+ },
+ "479904732": {
+  "nom": "OFFICE PUBLIC DE L'HABITAT DU VAR",
+  "sigle": "O.P.H. DU VAR",
+  "nature": "4140",
+  "commune_siege": "83144"
+ },
+ "921039467": {
+  "nom": "VALORCITIM",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "83112"
+ },
+ "218301273": {
+  "nom": "COMMUNE DE SIGNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83127"
+ },
+ "218301463": {
+  "nom": "COMMUNE DE LA VERDIERE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83146"
+ },
+ "218300143": {
+  "nom": "COMMUNE DE BAUDINARD SUR VERDON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83014"
+ },
+ "218301240": {
+  "nom": "COMMUNE DE SEILLANS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83124"
+ },
+ "218301331": {
+  "nom": "COMMUNE DE TANNERON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83133"
+ },
+ "218300846": {
+  "nom": "COMMUNE DE MONTMEYAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83084"
+ },
+ "218301117": {
+  "nom": "COMMUNE DE SAINTE ANASTASIE SUR ISSOLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83111"
+ },
+ "451476899": {
+  "nom": "AGENCE URBANISME AIRE TOULONNAISE",
+  "sigle": null,
+  "nature": "9220",
+  "commune_siege": "83090"
+ },
+ "188300024": {
+  "nom": "CHAMBRE DEP D AGRICULTURE DU VAR",
+  "sigle": null,
+  "nature": "7381",
+  "commune_siege": "83050"
+ },
+ "200031623": {
+  "nom": "SYNDICAT MIXTE D'AMENAGEMENT ET DE GESTION DU PARC NATUREL REGIONAL DE LA SAINTE-BAUME",
+  "sigle": null,
+  "nature": "7355",
+  "commune_siege": "83093"
+ },
+ "248300550": {
+  "nom": "COMMUNAUTE DE COMMUNES COEUR DU VAR",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "83073"
+ },
+ "200004802": {
+  "nom": "COMMUNAUTE DE COM DU PAYS DE FAYENCE",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "83055"
+ },
+ "218300903": {
+  "nom": "COMMUNE D OLLIOULES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83090"
+ },
+ "218301372": {
+  "nom": "COMMUNE DE TOULON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83137"
+ },
+ "218301422": {
+  "nom": "COMMUNE DE TRIGANCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83142"
+ },
+ "218300093": {
+  "nom": "COMMUNE DE BANDOL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83009"
+ },
+ "218300887": {
+  "nom": "COMMUNE DE NEOULES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83088"
+ },
+ "218301513": {
+  "nom": "COMMUNE DE VINS SUR CARAMY",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83151"
+ },
+ "218301489": {
+  "nom": "COMMUNE DE VIDAUBAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83148"
+ },
+ "218301182": {
+  "nom": "COMMUNE DE SAINT RAPHAEL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83118"
+ },
+ "218300820": {
+  "nom": "COMMUNE DE MONTFERRAT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83082"
+ },
+ "218301455": {
+  "nom": "COMMUNE DE VARAGES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83145"
+ },
+ "218300630": {
+  "nom": "COMMUNE DE LA GARDE FREINET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83063"
+ },
+ "218301539": {
+  "nom": "COMMUNE DE SAINT MANDRIER SUR MER",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83153"
+ },
+ "218300671": {
+  "nom": "COMMUNE DE GONFARON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83067"
+ },
+ "218300127": {
+  "nom": "COMMUNE DE BARJOLS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83012"
+ },
+ "218300853": {
+  "nom": "COMMUNE DE LA MOTTE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83085"
+ },
+ "218300929": {
+  "nom": "COMMUNE DE PIGNANS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83092"
+ },
+ "218300457": {
+  "nom": "COMMUNE DE CORRENS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83045"
+ },
+ "512585340": {
+  "nom": "SOCIETE NOUVELLE MECANOR",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "83126"
+ },
+ "949021786": {
+  "nom": "MANUFACTURE DES TERRES MEDITERRANEENNES",
+  "sigle": "MTM",
+  "nature": "5710",
+  "commune_siege": "83121"
+ },
+ "200035723": {
+  "nom": "COMMUNAUTE DE COMMUNES VENTOUX SUD",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "84123"
+ },
+ "200040681": {
+  "nom": "CC ENCLAVE DES PAPES-PAYS DE GRIGNAN",
+  "sigle": "CCEPPG",
+  "nature": "7346",
+  "commune_siege": "84138"
+ },
+ "248400285": {
+  "nom": "COMMUNAUTE DE COMMUNES SUD LUBERON",
+  "sigle": null,
+  "nature": "7346",
+  "commune_siege": "84133"
+ },
+ "218400950": {
+  "nom": "COMMUNE DE PUYVERT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84095"
+ },
+ "218401339": {
+  "nom": "COMMUNE DE LA TOUR D AIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84133"
+ },
+ "706320447": {
+  "nom": "SEMIB PLUS ECONO MIXTEIMM AMEN VILLE",
+  "sigle": null,
+  "nature": "5515",
+  "commune_siege": "84019"
+ },
+ "218400026": {
+  "nom": "COMMUNE D ANSOUIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84002"
+ },
+ "849134192": {
+  "nom": "CITTA URBANISME & PAYSAGE",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "13001"
+ },
+ "258402585": {
+  "nom": "SYNDICAT MIXTE DE DEFENSE ET DE VALORISATION FORESTIER",
+  "sigle": "SMDVF",
+  "nature": "7355",
+  "commune_siege": "84132"
+ },
+ "218400745": {
+  "nom": "COMMUNE DE MERINDOL",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84074"
+ },
+ "200091718": {
+  "nom": "SYNDICAT MIXTE D'EYGUES EN AYGUES",
+  "sigle": "SMEA",
+  "nature": "7354",
+  "commune_siege": "26220"
+ },
+ "218400935": {
+  "nom": "COMMUNE DE PUGET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84093"
+ },
+ "218401248": {
+  "nom": "COMMUNE DE SAUMANE DE VAUCLUSE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84124"
+ },
+ "218400125": {
+  "nom": "COMMUNE DE BEAUMES DE VENISE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84012"
+ },
+ "218400695": {
+  "nom": "COMMUNE DE MALAUCENE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84069"
+ },
+ "218400760": {
+  "nom": "COMMUNE DE MIRABEAU",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84076"
+ },
+ "218400240": {
+  "nom": "COMMUNE DE CABRIERES D AIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84024"
+ },
+ "218400992": {
+  "nom": "COMMUNE DE ROBION",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84099"
+ },
+ "218401487": {
+  "nom": "COMMUNE DE VILLES SUR AUZON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84148"
+ },
+ "218401370": {
+  "nom": "COMMUNE DE VAISON LA ROMAINE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84137"
+ },
+ "218401214": {
+  "nom": "COMMUNE DE SANNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84121"
+ },
+ "218400604": {
+  "nom": "COMMUNE DE LAGARDE D APT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84060"
+ },
+ "218400364": {
+  "nom": "COMMUNE DE CHATEAUNEUF DE GADAGNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84036"
+ },
+ "218400141": {
+  "nom": "COMMUNE DE BEAUMONT DE PERTUIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84014"
+ },
+ "218400521": {
+  "nom": "COMMUNE DE GRAMBOIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84052"
+ },
+ "218401438": {
+  "nom": "COMMUNE DE VENASQUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84143"
+ },
+ "218400901": {
+  "nom": "COMMUNE DE PEYPIN D AIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84090"
+ },
+ "218400430": {
+  "nom": "COMMUNE D'ENTRAIGUES SUR LA SORGUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84043"
+ },
+ "218401065": {
+  "nom": "COMMUNE DE SAINTE CECILE LES VIGNES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84106"
+ },
+ "218400471": {
+  "nom": "COMMUNE DE GARGAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84047"
+ },
+ "218401503": {
+  "nom": "COMMUNE DE VISAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84150"
+ },
+ "218401123": {
+  "nom": "COMMUNE DE SAINT MARTIN DE CASTILLON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84112"
+ },
+ "218401297": {
+  "nom": "COMMUNE DE SORGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84129"
+ },
+ "218400885": {
+  "nom": "COMMUNE DE PERNES LES FONTAINES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84088"
+ },
+ "218301158": {
+  "nom": "COMMUNE DE SAINTE MAXIME",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83115"
+ },
+ "210600045": {
+  "nom": "COMMUNE D'ANTIBES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06004"
+ },
+ "218300978": {
+  "nom": "COMMUNE DE POURRIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83097"
+ },
+ "218300333": {
+  "nom": "COMMUNE DE CARNOULES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83033"
+ },
+ "210401303": {
+  "nom": "COMMUNE DE MONTLAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04130"
+ },
+ "218300556": {
+  "nom": "COMMUNE DE FAYENCE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83055"
+ },
+ "218300077": {
+  "nom": "COMMUNE D AUPS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83007"
+ },
+ "218300747": {
+  "nom": "COMMUNE DE LA MARTRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83074"
+ },
+ "538666215": {
+  "nom": "13 A'TIPIK",
+  "sigle": null,
+  "nature": "9220",
+  "commune_siege": "13204"
+ },
+ "218400927": {
+  "nom": "COMMUNE DU PONTET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84092"
+ },
+ "218301091": {
+  "nom": "COMMUNE DE LA ROQUE ESCLAPON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83109"
+ },
+ "210600482": {
+  "nom": "COMMUNE DE CONTES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06048"
+ },
+ "502266562": {
+  "nom": "EUREVIA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13028"
+ },
+ "210400685": {
+  "nom": "COMMUNE DE DAUPHIN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04068"
+ },
+ "210601183": {
+  "nom": "COMMUNE DE SAINT CEZAIRE SUR SIAGNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06118"
+ },
+ "903658540": {
+  "nom": "ALTERENATIVE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13056"
+ },
+ "907451918": {
+  "nom": "NOVE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "78640"
+ },
+ "218400463": {
+  "nom": "COMMUNE DE FLASSAN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84046"
+ },
+ "218300440": {
+  "nom": "COMMUNE DE COMPS SUR ARTUBY",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83044"
+ },
+ "210501714": {
+  "nom": "COMMUNE DE THEUS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05171"
+ },
+ "910134311": {
+  "nom": "ORGANISME FONCIER SOLIDAIRE PROCIVIS SUD (OFS PROCIVIS SUD)",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13208"
+ },
+ "939939054": {
+  "nom": "ECOTEA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06106"
+ },
+ "612620211": {
+  "nom": "SOCIETE D'ECONOMIE MIXTE DE SORGUES",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "84129"
+ },
+ "218400067": {
+  "nom": "COMMUNE D AURIBEAU",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84006"
+ },
+ "210400396": {
+  "nom": "COMMUNE DE CASTELLANE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04039"
+ },
+ "218400224": {
+  "nom": "COMMUNE DE BUISSON",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84022"
+ },
+ "210401519": {
+  "nom": "COMMUNE DE PIERRERUE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04151"
+ },
+ "211300918": {
+  "nom": "COMMUNE DE SAINT CANNAT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13091"
+ },
+ "812937506": {
+  "nom": "LA MIROITERIE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06069"
+ },
+ "210601027": {
+  "nom": "COMMUNE DE RIMPLAS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06102"
+ },
+ "210501094": {
+  "nom": "COMMUNE DE PUY ST PIERRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05109"
+ },
+ "210401758": {
+  "nom": "COMMUNE DE SAINTE CROIX A LAUZE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04175"
+ },
+ "211300868": {
+  "nom": "COMMUNE DE ROQUEVAIRE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13086"
+ },
+ "210500963": {
+  "nom": "COMMUNE D ORCIERES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05096"
+ },
+ "218401396": {
+  "nom": "COMMUNE DE FONTAINE DE VAUCLUSE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84139"
+ },
+ "522966415": {
+  "nom": "GUILLAUMETTE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "05145"
+ },
+ "218400265": {
+  "nom": "COMMUNE DE CADENET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84026"
+ },
+ "211300033": {
+  "nom": "COMMUNE D ALLEINS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13003"
+ },
+ "200099745": {
+  "nom": "ASSOCIATION SYNDICALE AUTORISEE DU CANAL DE CARPENTRAS",
+  "sigle": "ASA",
+  "nature": "7321",
+  "commune_siege": "84031"
+ },
+ "210500500": {
+  "nom": "COMMUNE D ESPINASSES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05050"
+ },
+ "210501805": {
+  "nom": "COMMUNE LES VIGNEAUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "05180"
+ },
+ "218301208": {
+  "nom": "COMMUNE DE SAINT ZACHARIE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83120"
+ },
+ "210400081": {
+  "nom": "COMMUNE D ANNOT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04008"
+ },
+ "211300785": {
+  "nom": "COMMUNE DE PORT SAINT LOUIS DU RHONE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13078"
+ },
+ "210601290": {
+  "nom": "COMMUNE DE SAINT SAUVEUR SUR TINEE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06129"
+ },
+ "218301448": {
+  "nom": "COMMUNE DE LA VALETTE DU VAR",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83144"
+ },
+ "401026893": {
+  "nom": "GROUPEMENT DE PECHE ET ETUDE SOUS MARINE",
+  "sigle": "GPES",
+  "nature": "9220",
+  "commune_siege": "13028"
+ },
+ "218400380": {
+  "nom": "COMMUNE DE CHEVAL BLANC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84038"
+ },
+ "210401527": {
+  "nom": "COMMUNE DE PIERREVERT",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04152"
+ },
+ "853067155": {
+  "nom": "IKONE",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "84129"
+ },
+ "218300259": {
+  "nom": "COMMUNE DE BRUE AURIAC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83025"
+ },
+ "218301000": {
+  "nom": "COMMUNE DE PUGET VILLE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83100"
+ },
+ "218300838": {
+  "nom": "COMMUNE DE MONTFORT SUR ARGENS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83083"
+ },
+ "312086697": {
+  "nom": "ATELIER TRAVAUX ELECTROMECANIQUES MIDI",
+  "sigle": "ATEM",
+  "nature": "5560",
+  "commune_siege": "13215"
+ },
+ "415550110": {
+  "nom": "TOURNAIRE SA",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "06069"
+ },
+ "218400117": {
+  "nom": "COMMUNE LE BEAUCET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84011"
+ },
+ "210401733": {
+  "nom": "COMMUNE DE SAINT ANDRE LES ALPES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04173"
+ },
+ "431326990": {
+  "nom": "REATECH",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "84129"
+ },
+ "195600853": {
+  "nom": "INSTITUT NATIONAL DU NAUTISME",
+  "sigle": null,
+  "nature": "7384",
+  "commune_siege": "56234"
+ },
+ "415750868": {
+  "nom": "3F SUD SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+  "sigle": "HLM",
+  "nature": "5546",
+  "commune_siege": "13206"
+ },
+ "938861895": {
+  "nom": "MARSEILLE EVENTS",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "13208"
+ },
+ "892036070": {
+  "nom": "LAINES DU VALGAUDEMAR",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "05142"
+ },
+ "210600946": {
+  "nom": "COMMUNE DE PEONE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06094"
+ },
+ "844290338": {
+  "nom": "URBAN SOLIDARITE INVESTISSEMENT",
+  "sigle": null,
+  "nature": "5308",
+  "commune_siege": "13211"
+ },
+ "211300090": {
+  "nom": "COMMUNE LA BARBEN",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13009"
+ },
+ "813190303": {
+  "nom": "POLE AERONAUTIQUE ISTRES - ETANG DE BERRE",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "13047"
+ },
+ "379512163": {
+  "nom": "TOSSOLIA",
+  "sigle": null,
+  "nature": "5658",
+  "commune_siege": "04163"
+ },
+ "879910594": {
+  "nom": "ORIGINAL CUSTOM COMPONENTS",
+  "sigle": "SAS OCC",
+  "nature": "5710",
+  "commune_siege": "83137"
+ },
+ "920465432": {
+  "nom": "LABORATOIRES NOVACOS",
+  "sigle": null,
+  "nature": "5499",
+  "commune_siege": "83098"
+ },
+ "218300325": {
+  "nom": "COMMUNE DE CARCES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83032"
+ },
+ "902738301": {
+  "nom": "SPL GRAND AVIGNON AMENAGEMENT",
+  "sigle": null,
+  "nature": "5599",
+  "commune_siege": "84007"
+ },
+ "218400844": {
+  "nom": "COMMUNE DE LA MOTTE D AIGUES",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84084"
+ },
+ "414212753": {
+  "nom": "COMMUNES FORESTIERES DU VAR-AGCE POLITIQUESENERGETIQUES DU VAR",
+  "sigle": null,
+  "nature": "9220",
+  "commune_siege": "83073"
+ },
+ "707350112": {
+  "nom": "SOCIETE AMENAGEMENT FONCIER ET ETABLISSEMENT RURAL PROVENCE ALPES COTE D AZUR",
+  "sigle": "SAFER",
+  "nature": "5530",
+  "commune_siege": "04112"
+ },
+ "210400305": {
+  "nom": "COMMUNE DE BLIEUX",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04030"
+ },
+ "845384114": {
+  "nom": "AQUAGENUS BUILDING INFORMATION MODELING",
+  "sigle": "ABIM",
+  "nature": "5710",
+  "commune_siege": "13202"
+ },
+ "950013276": {
+  "nom": "LASER SOCMEL",
+  "sigle": null,
+  "nature": "5710",
+  "commune_siege": "83129"
+ },
+ "218400307": {
+  "nom": "COMMUNE DE CAROMB",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "84030"
+ },
+ "210400610": {
+  "nom": "COMMUNE DE COLMARS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04061"
+ },
+ "210401634": {
+  "nom": "COMMUNE DE REVEST DU BION",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04163"
+ },
+ "210600797": {
+  "nom": "COMMUNE DE MANDELIEU LA NAPOULE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "06079"
+ },
+ "218300358": {
+  "nom": "COMMUNE LE CASTELLET",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "83035"
+ },
+ "210400131": {
+  "nom": "COMMUNE D AUBIGNOSC",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04013"
+ },
+ "210402087": {
+  "nom": "COMMUNE DE SIMIANE LA ROTONDE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "04208"
+ },
+ "211300223": {
+  "nom": "COMMUNE DE CASSIS",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13022"
+ },
+ "211300330": {
+  "nom": "COMMUNE D'ENSUES LA REDONNE",
+  "sigle": null,
+  "nature": "7210",
+  "commune_siege": "13033"
+ }
+}

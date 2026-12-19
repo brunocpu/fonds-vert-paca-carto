@@ -1,0 +1,42 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  pipeline-and-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install pytest
+        run: pip install pytest
+
+      - name: Rebuild data from CSV and versioned caches (offline)
+        run: |
+          python build_map.py --year all
+          python generate_combined_data_js.py
+
+      - name: Rebuild the sources page (offline)
+        run: python generate_sources_page.py
+
+      - name: Versioned generated files are up to date
+        run: git diff --exit-code -- data.js data/paca_*_map_data.json data/registre_localisation.csv data/geocode_cache.json sources.html
+
+      - name: Run tests (Python invariants and Node map logic)
+        run: python -m pytest tests/ -v

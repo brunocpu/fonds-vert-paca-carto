@@ -1,0 +1,619 @@
+dossier,annee,action,code_commune,commune,indice,justification,version
+11343457,2023,confirmer,83097,Pourrières,titre,L’intitulé cite la commune : « Rénovation du parc de luminaires de la ville de Pourrières »,v2.0
+11380634,2023,confirmer,05093,Névache,titre,L’intitulé cite la commune : « Travaux d'aménagement contre les crues du torrent de la ruine de Sallé à Névache »,v2.0
+11398346,2023,confirmer,84069,Malaucène,titre,L’intitulé cite la commune : « Reconversion du site des Papèteries de Malaucène (partie haute) »,v2.0
+11433463,2023,confirmer,06088,Nice,titre,L’intitulé cite la commune : « Parc de l'université et Robini de Nice Méridia »,v2.0
+11436612,2023,confirmer,04070,Digne-les-Bains,titre,"L’intitulé cite la commune : « Travaux de confortement du système d'endiguement ""centre commercial des Eaux Chaudes"" à Digne les Bains »",v2.0
+11492187,2023,confirmer,83050,Draguignan,titre,L’intitulé cite la commune : « Travaux de rénovation énergétique au collège Emile Thomas à Draguignan »,v2.0
+11493051,2023,confirmer,06088,Nice,titre,L’intitulé cite la commune : « Acquisition foncière Mont-Vinaigrié - Commune de Nice »,v2.0
+11493678,2023,confirmer,83101,Ramatuelle,titre,L’intitulé cite la commune : « Acquisition foncière site Pampelonne - Ramatuelle »,v2.0
+11494755,2023,confirmer,13092,Saint-Chamas,titre,L’intitulé cite la commune : « Restauration zones humides La Poudrière Saint-Chamas »,v2.0
+11501961,2023,confirmer,83007,Aups,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Aups »,v2.0
+11527166,2023,confirmer,84104,Sablet,titre,L’intitulé cite la commune : « Création d’un chenal de redynamisation de l’Ouvèze sur la commune de Sablet »,v2.0
+11533953,2023,confirmer,84129,Sorgues,titre,"L’intitulé cite la commune : « Dossier d’autorisation du système d’endiguement de l’Ouvèze, de classe C, incluant une étude de danger, sur la digue de Chaffunes à Sorgues »",v2.0
+11546994,2023,confirmer,83017,Belgentier,titre,L’intitulé cite la commune : « Rénovation du parc de luminaires de la ville de Belgentier »,v2.0
+11556622,2023,confirmer,84031,Carpentras,titre,"L’intitulé cite la commune : « Rénovation énergétique du bâtiment public du Phare, la maison des familles, à Carpentras »",v2.0
+11562218,2023,confirmer,84054,L'Isle-sur-la-Sorgue,titre,L’intitulé désigne la commune : « Lycée Alphonse Benoit à l’Isle sur le Sorgues : rénovation énergétique du bâtiment historique »,v2.0
+11579319,2023,confirmer,04070,Digne-les-Bains,titre,L’intitulé cite la commune : « Travaux de confortement du système d’endiguement “ Bléone ” à Digne les Bains – Secteur du Grand Justin »,v2.0
+11581721,2023,confirmer,83106,Rocbaron,titre,L’intitulé cite la commune : « Rénovation du parc de luminaires de la ville de Rocbaron »,v2.0
+11594363,2023,confirmer,84137,Vaison-la-Romaine,titre,"L’intitulé cite la commune : « Dossier d’autorisation du système d’endiguement de l’Ouvèze, de classe C, incluant une étude de danger, du mur-digue du groupe scolaire Jules Ferry, commune de Vaison-la-Romaine »",v2.0
+11607868,2023,confirmer,83078,Moissac-Bellevue,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Moissac-Bellevue »,v2.0
+11618324,2023,confirmer,83009,Bandol,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Bandol »,v2.0
+11620640,2023,confirmer,83043,Collobrières,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Collobrières »,v2.0
+11622831,2023,confirmer,05073,Lazer,titre,L’intitulé cite la commune : « Amélioration des performances énergétiques du bâtiment de Lazer »,v2.0
+11624867,2023,confirmer,83026,Cabasse,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Cabasse »,v2.0
+11643777,2023,confirmer,83053,Évenos,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Évenos »,v2.0
+11652323,2023,confirmer,83127,Signes,titre,L’intitulé cite la commune : « Rénovation éclairage public parc d'activités de Signes »,v2.0
+11676748,2023,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Spacialisation des espaces de logistique urbaine à Marseille »,v2.0
+11711668,2023,confirmer,83058,Flayosc,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Flayosc »,v2.0
+11713530,2023,confirmer,83102,Régusse,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Régusse »,v2.0
+11715119,2023,confirmer,83104,Rians,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Rians »,v2.0
+11715569,2023,confirmer,83073,Le Luc,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Le Luc »,v2.0
+11717212,2023,confirmer,83033,Carnoules,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Carnoules »,v2.0
+11717950,2023,confirmer,83128,Sillans-la-Cascade,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Sillans-la-Cascade »,v2.0
+11721995,2023,confirmer,06149,La Trinité,titre,L’intitulé cite la commune : « Requalification du site La Gare (commune de La Trinité) »,v2.0
+11722597,2023,confirmer,83137,Toulon,titre,L’intitulé cite la commune : « Ste Musse - Construction de logements sur le site ex-ASPTT - Toulon »,v2.0
+11739798,2023,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « ZFE-m-Marseille - Plateforme numérique de gestion des dérogations - Vérification de la validité par QRCode »,v2.0
+11755701,2023,confirmer,83069,Hyères,titre,L’intitulé cite la commune : « 7-1 Hyères - Réduction du risque d’inondation sur le quartier de l’Oratoire et aménagement de la ZEC du Plan du Pont »,v2.0
+11760585,2023,confirmer,83130,Solliès-Pont,titre,L’intitulé cite la commune : « 6-8 SOLLIES-PONT - Programme d’aménagement du ruisseau Sainte Christine »,v2.0
+11780844,2023,confirmer,84039,Courthézon,titre,L’intitulé cite la commune : « Réhabilitation de l'ancienne friche SERDA - Courthézon »,v2.0
+11809711,2023,confirmer,84007,Avignon,titre,L’intitulé cite la commune : « Projet de reconversion de la friche PONZO - 92 av Monclar - Avignon »,v2.0
+11810435,2023,confirmer,83018,Besse-sur-Issole,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Besse-sur-Issole »,v2.0
+11811455,2023,confirmer,83088,Néoules,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Néoules »,v2.0
+11826592,2023,confirmer,83137,Toulon,titre,L’intitulé cite la commune : « Rénovation bâtiment technique (atelier voirie) de Lagoubran à Toulon »,v2.0
+11826929,2023,confirmer,13001,Aix-en-Provence,titre,L’intitulé cite la commune : « Etudier les possibilités d'améliorations pour réduire l'impact des inondations sur le quartier de Lignane à Aix-en-Provence »,v2.0
+11835373,2023,confirmer,13005,Aubagne,titre,"L’intitulé cite la commune : « Restructuration de l'îlot Bras d'Or - Concession ""Interface vallée de l'Huveaune / Bras d'Or"" à Aubagne »",v2.0
+11835905,2023,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Acquisition et amélioration de 8 logements dans le secteur QPV du Panier - Marseille »,v2.0
+11848414,2023,confirmer,83120,Saint-Zacharie,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Saint-Zacharie »,v2.0
+11875516,2023,confirmer,13005,Aubagne,titre,"L’intitulé cite la commune : « Travaux pour la réduction de la vulnérabilité, la sécurisation et la valorisation des berges de l'Huveaune, en centre-Ville à Aubagne »",v2.0
+11884785,2023,confirmer,83092,Pignans,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Pignans »,v2.0
+11888880,2023,confirmer,05118,Val Buëch-Méouge,titre,L’intitulé cite la commune : « Amélioration des performances énergétiques de la déchetterie de Val Buëch-Méouge »,v2.0
+11891821,2023,confirmer,83121,Salernes,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Salernes »,v2.0
+11892384,2023,confirmer,83127,Signes,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Signes »,v2.0
+11894896,2023,confirmer,83130,Solliès-Pont,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Solliès-Pont »,v2.0
+11915726,2023,confirmer,83069,Hyères,titre,L’intitulé cite la commune : « Lutte contre les feux de forêts. Réhabilitation du pélicandrome de Hyères »,v2.0
+11935542,2023,confirmer,83100,Puget-Ville,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Puget-Ville »,v2.0
+11949588,2023,confirmer,84139,Fontaine-de-Vaucluse,titre,L’intitulé cite la commune : « Réhabilitation du centre départemental de plein air et de loisirs (CDPAL) de Fontaine de Vaucluse »,v2.0
+11952374,2023,confirmer,83051,Entrecasteaux,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Entrecasteaux »,v2.0
+11955244,2023,confirmer,83056,Figanières,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Figanières »,v2.0
+11967680,2023,confirmer,83096,Pourcieux,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Pourcieux »,v2.0
+11968620,2023,confirmer,04018,Banon,titre,L’intitulé cite la commune : « Aménagement d'un bâtiment en friche en atelier relais pour une entreprise à Banon »,v2.0
+11969065,2023,confirmer,83011,Bargemon,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Bargemon »,v2.0
+11975888,2023,confirmer,83016,Le Beausset,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Le Beausset »,v2.0
+11976986,2023,confirmer,83032,Carcès,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Carcès »,v2.0
+11980970,2023,confirmer,84064,Lapalud,titre,L’intitulé cite la commune : « Réhabilitation des toitures de l'école Pergaud à Lapalud »,v2.0
+11990071,2023,confirmer,83081,Montauroux,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Montauroux »,v2.0
+12050631,2023,confirmer,83154,Saint-Antonin-du-Var,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Saint-Antonin-du-Var »,v2.0
+12081947,2023,confirmer,83035,Le Castellet,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Le Castellet »,v2.0
+12084500,2023,confirmer,83140,Tourves,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Tourves »,v2.0
+12087593,2023,confirmer,83108,La Roquebrussanne,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - La Roquebrussanne »,v2.0
+12136157,2023,confirmer,83066,Ginasservis,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Ginasservis »,v2.0
+12177792,2023,confirmer,05006,L'Argentière-la-Bessée,titre,L’intitulé cite la commune : « Travaux de reprise de la digue en rive droite de la Durance à L'Argentière-La Bessée »,v2.0
+12210986,2023,confirmer,84056,Jonquières,titre,L’intitulé cite la commune : « Le domaine des dentelles à Jonquières »,v2.0
+12229864,2023,confirmer,83003,Ampus,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Ampus »,v2.0
+12239205,2023,confirmer,83067,Gonfaron,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Gonfaron »,v2.0
+12265275,2023,confirmer,06027,Cagnes-sur-Mer,titre,L’intitulé cite la commune : « PAPI Cagne - Action n° 7.4 Travaux urgents de renforcement de la digue de Cagnes-sur-Mer »,v2.0
+12277010,2023,confirmer,83131,Solliès-Toucas,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Solliès-Toucas »,v2.0
+12487812,2023,confirmer,83065,Gassin,titre,L’intitulé cite la commune : « Rénovation du parc éclairage public - Gassin »,v2.0
+12568035,2023,confirmer,13056,Martigues,titre,L’intitulé cite la commune : « Etudes complémentaires de gestion du ruissellement sur les vallons d'Artou et de Martou sur la commune de Martigues »,v2.0
+12570167,2023,confirmer,13071,Les Pennes-Mirabeau,titre,L’intitulé cite la commune : « Schéma directeur GEMAPI sur Les Cadeneaux – Les Pennes Mirabeau »,v2.0
+12912482,2023,confirmer,13078,Port-Saint-Louis-du-Rhône,titre,L’intitulé cite la commune : « Dépollution et évacuation d'épaves sur le bassin des Tellines Port Saint Louis du Rhône »,v2.0
+13110082,2023,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Enlèvement de 27 épaves au Frioul à Marseille »,v2.0
+13765215,2023,confirmer,05177,Vars,titre,L’intitulé cite la commune : « Travaux de reconstruction de la passerelle piétonne du torrent du Chagnon à Vars Sainte-Marie »,v2.0
+14299739,2023,confirmer,13039,Fos-sur-Mer,titre,"L’intitulé cite la commune : « Anticipation des besoins de compensation de l'aménagement de la zone industrialo-portuaire de Fos-sur-Mer et constitution d'une ""offre d'écosystèmes restaurés"" »",v2.0
+15112004,2023,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Mise en sécurité des dépôts de scories sur le littoral sud des Calanques de Marseille »,v2.0
+11313183,2024,confirmer,84003,Apt,titre,L’intitulé cite la commune : « Rénovation énergétique du bâtiment du siège de la Communauté de communes Pays d'Apt Luberon »,v2.0
+11741421,2024,confirmer,83098,Le Pradet,résumé,Le résumé situe le site « en cœur de ville du Pradet »,v2.0
+12603662,2024,confirmer,83050,Draguignan,titre,L’intitulé cite la commune : « Suppression des énergies fossiles : Théâtre Draguignan : remplacement de la chaudière à gaz par une PAC (y compris groupes froids) »,v2.0
+15859216,2024,confirmer,05023,Briançon,titre,L’intitulé cite la commune : « Travaux d’aménagement de l’aire de covoiturage Zone Sud à Briançon »,v2.0
+15978201,2024,confirmer,04070,Digne-les-Bains,résumé,"Le résumé cite la commune ; intitulé : « Acquisition-Amélioration de l’Hôtel des Postes pour la réalisation d’une résidence Accueil de 25 logements locatifs sociaux en PLAI, de bureaux et de 8 logements locatifs sociaux seniors en PLUS 4 »",v2.0
+16015380,2024,territorial,05017,La Bâtie-Neuve,résumé,"Pas de lieu unique : « des études sont lancées sur les sites suivants : torrent du Laus, torrent du Saint Pancrace, rase de Jean-Pastre, rase de Diochres »",v2.0
+16252720,2024,confirmer,05166,Serres,titre,L’intitulé cite la commune : « Amélioration des performances énergétiques du bâtiment de Serres »,v2.0
+16442997,2024,confirmer,13005,Aubagne,résumé,Le résumé cite la commune ; intitulé : « Projet de réhabilitation / restructuration du collège »,v2.0
+16443397,2024,confirmer,83137,Toulon,titre,"L’intitulé cite la commune : « Réfection totale du bâtiment de la Direction de la Prévention, de la Collecte, de la Valorisation des Déchets - Déchetterie de Toulon »",v2.0
+16456288,2024,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Création du Parc Bougainville à Marseille »,v2.0
+16926260,2024,confirmer,84082,Mormoiron,titre,L’intitulé cite la commune : « REAMENAGEMENT DE LA CRECHE INTERCOMMUNALE DE MORMOIRON AVEC RENOVATION ENERGETIQUE »,v2.0
+17024313,2024,confirmer,05012,Baratier,titre,L’intitulé cite la commune : « Travaux d’aménagement du torrent de la Combe de l’homme mort sur la commune de Baratier »,v2.0
+17212561,2024,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Etude de dépollution - Smartseille Odyssée - Marseille (13) »,v2.0
+17300544,2024,confirmer,13055,Marseille,titre,"L’intitulé cite la commune : « Rénovation des écoles, volet du plan Marseille en Grand »",v2.0
+17428597,2024,confirmer,05023,Briançon,titre,L’intitulé cite la commune : « Investissement dans une unité économe de production de câblages électriques et gainages de PER à Briançon »,v2.0
+17689589,2024,confirmer,06088,Nice,titre,L’intitulé cite la commune : « Parc de l'université 1c Nice Méridia »,v2.0
+17700972,2024,confirmer,05036,Châteauroux-les-Alpes,titre,L’intitulé cite la commune : « Travaux de restauration du lit du torrent du Rabioux à Châteauroux-les-Alpes »,v2.0
+18172646,2024,confirmer,05017,La Bâtie-Neuve,titre,L’intitulé cite la commune : « Travaux d'urgence de sécurisation de l'ancienne décharge communale à proximité du torrent du Saint-Pancrace (Commune de La Bâtie-Neuve) »,v2.0
+18213594,2024,confirmer,04112,Manosque,titre,L’intitulé cite la commune : « Travaux de requalification de l'avenue du 1er mai - Zone d'activités St Joseph à Manosque »,v2.0
+18316654,2024,confirmer,06069,Grasse,résumé,Le résumé cite la commune ; intitulé : « FONDS VERT - RÉHABILITATION ÉNERGÉTIQUE DE L'ANCIENNE GENDARMERIE - OPÉRATION D'EXTENSION CAMPUS II »,v2.0
+18326994,2024,confirmer,13055,Marseille,résumé,Le résumé cite la commune ; intitulé : « Investissement dans le développement d'un centre de formation d'installateurs de panneau photovoltaïques pour devenir le leader pédagogique du solaire »,v2.0
+18450867,2024,confirmer,04112,Manosque,titre,"L’intitulé cite la commune : « Investissement dans le développement d'instruments permettant l'intervention aux nouvelles cavités de stockage d'hydrogène à grande échelle, à Manosque (04) »",v2.0
+18508399,2024,confirmer,04112,Manosque,titre,"L’intitulé cite la commune : « Investissement dans l'automatisation et la digitalisation de la production de produits de protection contre les maladies vectorielles parfumés, à Manosque (04) »",v2.0
+18515139,2024,confirmer,04149,Peyruis,titre,"L’intitulé cite la commune : « Investissement dans des équipements de production de savon liquide en écorecharge, avec réutilisation des eaux usées et installation de PV à Peyruis (04) »",v2.0
+18635828,2024,confirmer,84080,Monteux,titre,L’intitulé cite la commune : « Création d'une ligne de bus urbain à Monteux »,v2.0
+18646083,2024,confirmer,83050,Draguignan,titre,"L’intitulé cite la commune : « Investissement dans la fabrication à l'échelle industrielle de matériaux en terre crue bas carbone pour le bâtiment, à Draguignan (83) »",v2.0
+18650504,2024,confirmer,84129,Sorgues,titre,"L’intitulé cite la commune : « Renaturation de l’entrée de Ville Sud, avenue d’Avignon - Commune de Sorgues (dans le cadre du projet de Requalification de l'Avenue d'Avignon) »",v2.0
+18823839,2024,confirmer,83023,Brignoles,titre,L’intitulé cite la commune : « ACTION 45 : Programme de prévention des inondations à Brignoles »,v2.0
+18833920,2024,confirmer,06088,Nice,titre,L’intitulé cite la commune : « Etude pour la Connexion Electrique des Navires à Quai (CENAQ) du Port de Nice »,v2.0
+19086093,2024,confirmer,04143,Oraison,titre,"L’intitulé cite la commune : « rénovation énergétique de l’antenne de la Chambre d’agriculture à Oraison, viser la neutralité énergétique »",v2.0
+19170505,2024,confirmer,04112,Manosque,titre,L’intitulé cite la commune : « Aménagement du coeur de projet Alicante/Plantiers dans le cadre du projet de renouvellement urbain (NPNRU) à Manosque »,v2.0
+19371481,2024,confirmer,84138,Valréas,titre,L’intitulé cite la commune : « Travaux de protection de Valréas contre les inondations »,v2.0
+19763108,2024,confirmer,05036,Châteauroux-les-Alpes,titre,L’intitulé cite la commune : « Travaux de confortement du barrage du Rabioux sur la commune de Châteauroux-les-Alpes (05) »,v2.0
+20096128,2024,confirmer,05006,L'Argentière-la-Bessée,titre,L’intitulé cite la commune : « Entretien de végétation des torrents du Fournel et du Riou Sec à L'Argentière-La Bessée »,v2.0
+20153187,2024,confirmer,83049,Cuers,titre,L’intitulé cite la commune : « Projet de ligne de covoiturage Toulon – Cuers : financement de l’aménagement de l'arrêt ZAE des Bousquets (CCMPM) »,v2.0
+20514850,2024,confirmer,05114,Réallon,titre,L’intitulé cite la commune : « Travaux de confortement des ouvrages de protection le long du torrent de la Pisse sur la commune de Réallon »,v2.0
+20657199,2024,confirmer,05027,Cervières,titre,L’intitulé cite la commune : « Cervières - Le Laus : Torrent du Blétonnet - Création d'une zone d'expansion de crue »,v2.0
+20658172,2024,confirmer,05174,Val-des-Prés,titre,L’intitulé cite la commune : « Val des Prés - Torrent des Gamattes - Création d'un ouvrage de protection »,v2.0
+21312641,2024,confirmer,04209,Sisteron,titre,L’intitulé cite la commune : « Amélioration des performances énergetiques du bâtiment situé 32 avenue de la libération à Sisteron »,v2.0
+11737534,2025,confirmer,83033,Carnoules,titre,L’intitulé cite la commune : « 6-9 CARNOULES - Opération globale de restauration de la Font de l'ile »,v2.0
+17396396,2025,confirmer,83097,Pourrières,titre,L’intitulé cite la commune : « POURRIERES RUE DE L HORLOGE ACQUISITION AMELIORATION 3 LLS »,v2.0
+17396408,2025,confirmer,83150,Vinon-sur-Verdon,titre,L’intitulé cite la commune : « VINON SUR VERDON RICHARDSON ACQUISITION AMELIORATION DE 5 LLS »,v2.0
+19612948,2025,confirmer,13028,La Ciotat,résumé,Le résumé cite la commune ; intitulé : « MUT'in France : Fabriquer dans le territoire Sud les solutions de chauffage/climatisation bas carbone de demain en lieu et place de productions actuellement majoritairement asiatiques »,v2.0
+19618433,2025,confirmer,84076,Mirabeau,titre,L’intitulé cite la commune : « Création d un Pole d'Echange multimodal sur Mirabeau »,v2.0
+20677546,2025,confirmer,05061,Gap,titre,L’intitulé cite la commune : « Réhabilitation et rénovation énergétique du collège centre (Dominique VILLARS) à Gap »,v2.0
+20977101,2025,confirmer,13056,Martigues,résumé,Le résumé cite la commune ; intitulé : « Construction d'une usine de production de CSR (Combustibles Solides de Récupération) »,v2.0
+21038405,2025,confirmer,13055,Marseille,titre,"L’intitulé cite la commune : « Le projet ""Ambition Logements"" du Ministère des Armées prévoit la construction de 11 logements neufs à Marseille, combinant besoins résidentiels, approche environnementale avancée, et soutien étatique pour assurer sa viabilité… »",v2.0
+21055397,2025,confirmer,84016,Bédarrides,titre,L’intitulé cite la commune : « RENOVATION ENERGETIQUE DE DEUX LOGEMENTS DE FONCTION DU COLLEGE SAINT EXUPERY A BEDARRIDES »,v2.0
+23038715,2025,confirmer,13055,Marseille,résumé,"Le résumé cite la commune ; intitulé : « Revalorisation d’une friche en un immeuble collectif urbain, personnalisable, évolutif et responsable. »",v2.0
+23090794,2025,confirmer,06158,Villars-sur-Var,résumé,Le résumé cite la commune ; intitulé : « Reconversion du Plan de Lunel en zone d’activité dédiée à l’économie circulaire et à la transition écologique »,v2.0
+23132244,2025,confirmer,84129,Sorgues,titre,"L’intitulé cite la commune : « Opération d'acquisition-amélioration ""LE PARADOU"" en centre ancien de SORGUES »",v2.0
+23371833,2025,confirmer,84129,Sorgues,titre,"L’intitulé cite la commune : « Opération d'acquisition-amélioration ""LE TIVOLI"" en centre-ancien de SORGUES »",v2.0
+23413328,2025,confirmer,13055,Marseille,résumé,Le résumé cite la commune ; intitulé : « Recyclage de la friche industrielle - Lyon 4 5 6 »,v2.0
+23545289,2025,confirmer,05149,Saint-Léger-les-Mélèzes,résumé,Le résumé cite la commune ; intitulé : « Réhabilitation de la friche d'une ancienne piscine olympique pour l'implantation d'activités industrielles et tertiaires »,v2.0
+23589540,2025,confirmer,84035,Cavaillon,titre,L’intitulé cite la commune : « Désimperméabilisation et renaturation de la cour du collège Paul Gauthier à Cavaillon »,v2.0
+23615307,2025,confirmer,04112,Manosque,résumé,Le résumé cite la commune ; intitulé : « NPNRU ARC SERRETS-PLANTIERS-ALIZIERS - COEUR DE PROJET ALICANTE-PLANTIERS »,v2.0
+23823522,2025,confirmer,13005,Aubagne,titre,L’intitulé cite la commune : « Réaménagement des abords du centre de congrès Agora sur la ZI Les Paluds à Aubagne »,v2.0
+23912506,2025,confirmer,06029,Cannes,titre,L’intitulé cite la commune : « Suivi et de prévision de la qualité de l’eau en baie de Cannes »,v2.0
+23945340,2025,confirmer,83019,Bormes-les-Mimosas,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+23968414,2025,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « ZAC ST LOUIS - RECYCLAGE DE TROIS PARCELLES EN FRICHE SUR L'EMPLACEMENT DES ANCIENS ABATTOIRS DE LA VILLE DE MARSEILLE »,v2.0
+24045284,2025,confirmer,84129,Sorgues,titre,L’intitulé cite la commune : « Modernisation de l’atelier de sérigraphie textile IKONE à Sorgues (84). »,v2.0
+24105937,2025,confirmer,13007,Auriol,titre,"L’intitulé cite la commune : « Valorisation paysagère de l'Huveaune, amélioration de la mobilité et création d’un parking pour l’Espace de la Confluence à Auriol »",v2.0
+24153169,2025,confirmer,83050,Draguignan,résumé,Le résumé cite la commune ; intitulé : « Création d'un batiment tertiaire à vocation médicale »,v2.0
+24184516,2025,confirmer,84132,Le Thor,résumé,Le résumé cite la commune ; intitulé : « ADELE FOUCHER »,v2.0
+24299699,2025,confirmer,13055,Marseille,résumé,Le résumé cite la commune ; intitulé : « Place de la Providence »,v2.0
+24301079,2025,confirmer,05093,Névache,titre,L’intitulé cite la commune : « Etude de faisabilité pour la création d'un pôle d'échange multimodal rural au Roubion à Névache et aménagements connexes »,v2.0
+24381359,2025,confirmer,13055,Marseille,résumé,Le résumé cite la commune ; intitulé : « Désimperméabilisation du Parc Chanot »,v2.0
+24423561,2025,confirmer,05122,La Roche-de-Rame,titre,L’intitulé cite la commune : « Entretien de la végétation du torrent du Bouchouse à la Roche de Rame »,v2.0
+24438822,2025,confirmer,84019,Bollène,titre,L’intitulé cite la commune : « Réhabilitation partielle et extension de l’Espace Départemental des Solidarités (EDeS) de Bollène »,v2.0
+24604483,2025,confirmer,04163,Revest-du-Bion,résumé,Le résumé cite la commune ; intitulé : « Diversification et compétitivité de Tossolia »,v2.0
+24670872,2025,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « Volet école du plan Marseille en Grand »,v2.0
+24839596,2025,confirmer,13055,Marseille,titre,"L’intitulé cite la commune : « Rénovation des écoles, volet du plan Marseille en Grand »",v2.0
+24901270,2025,confirmer,13055,Marseille,titre,"L’intitulé cite la commune : « Rénovation des écoles, volet du plan Marseille en Grand »",v2.0
+24951303,2025,confirmer,83071,La Londe-les-Maures,résumé,Le résumé cite la commune ; intitulé : « Acquisitions foncières pour le programme Maravenne »,v2.0
+25017638,2025,confirmer,83129,Six-Fours-les-Plages,résumé,"Le résumé cite la commune ; intitulé : « Accélérer la relocalisation industrielle de LASER SOCMEL et diviser son empreinte carbone, en modernisant un parc de machines d’usinage et de découpe ultra-précises pour une réindustrialisation décarbonée. »",v2.0
+25435336,2025,confirmer,83050,Draguignan,titre,L’intitulé cite la commune : « Renaturation de la cour du Collège Jean Rostand à Draguignan »,v2.0
+26387349,2025,confirmer,13055,Marseille,titre,L’intitulé cite la commune : « OIN Euroméditerranée Marseille »,v2.0
+24250871,2025,exclure,,,titre + résumé,"Projet porté depuis Saint-Pierre-Quiberon (Morbihan) : interface numérique destinée à « tous les usagers de la mer », sans lieu d’investissement en Provence-Alpes-Côte d’Azur",v2.0
+11522514,2023,relocaliser,13097,Saint-Martin-de-Crau,titre + toponyme,"L’intitulé cite le Mas des Pernes et l’étang des Aulnes, situés à Saint-Martin-de-Crau ; la source indiquait Marseille",v2.0
+12365111,2023,relocaliser,83126,La Seyne-sur-Mer,titre + toponyme,"L’intitulé cite Brégaillon, à La Seyne-sur-Mer : « Enlèvement épave du navire REAPER - port de Toulon - La Seyne Bregaillon » ; la source indiquait Toulon",v2.0
+12649293,2023,territorial,06053,Daluis,titre + toponyme,Réserve naturelle régionale étendue sur Guillaumes et Daluis ; cercle placé à Daluis ; la source indiquait Hyères,v2.0
+12968222,2023,relocaliser,83048,La Croix-Valmer,titre,L’intitulé cite la commune : « Lutte contre le mimosa argenté sur les sites protégés - Commune La Croix Valmer » ; la source indiquait Hyères,v2.0
+11338517,2024,relocaliser,83098,Le Pradet,titre,L’intitulé de la première ligne du dossier et le résumé des deux lignes citent la commune : « Travaux de dépollution - Ancienne station service - Le Pradet (83) » ; la source indiquait Marseille,v1.0
+11731205,2024,territorial,83071,La Londe-les-Maures,résumé,Plan de gestion des berges à l’échelle du programme d’actions et chantier pilote sur le Maravenne ; cercle placé à La Londe-les-Maures,v2.0
+11816303,2024,relocaliser,83061,Fréjus,résumé,Le résumé désigne Fréjus ; intitulé : « ACTION 62 : Aménagement hydraulique du site de la Palud contre les inondations » ; la source indiquait Draguignan,v2.0
+11816713,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « Expérimentation d'une ligne de covoiturage à haut niveau de service entre Toulon et Cuers » ; cercle placé à Toulon ; la source indiquait Marseille,v2.0
+11833121,2024,territorial,83019,Bormes-les-Mimosas,titre + toponyme,"Travaux sur le Batailler, cours d’eau commun à Bormes-les-Mimosas et au Lavandou ; cercle placé à Bormes-les-Mimosas",v2.0
+11833196,2024,territorial,83019,Bormes-les-Mimosas,titre + toponyme,"Travaux sur le Batailler, cours d’eau commun à Bormes-les-Mimosas et au Lavandou ; cercle placé à Bormes-les-Mimosas",v2.0
+11833274,2024,relocaliser,83070,Le Lavandou,source en ligne,Embouchure du Batailler au Lavandou ; la source indiquait Le Tholonet (https://www.nicematin.com/societe/vie-locale/derniere-ligne-droite-pour-les-travaux-de-securisation-a-l-embouchure-de-la-riviere-le-batailler-au-lavandou-978023),v2.0
+11833617,2024,relocaliser,83071,La Londe-les-Maures,résumé,"Le résumé désigne La Londe-les-Maures ; intitulé : « PAPI Côtiers des Maures, action 7.1b :Reprendre les ouvrages d'art pour limiter les effets de verrou hydraulique (Pansard - Ducournau) » ; la source indiquait Le Tholonet",v2.0
+11833649,2024,relocaliser,83071,La Londe-les-Maures,résumé,Le résumé désigne La Londe-les-Maures ; intitulé : « PAPI Côtiers des Maures action 7.2b : Homogénéiser les capacités des cours d'eau (Pansard) » ; la source indiquait Le Tholonet,v2.0
+11833674,2024,relocaliser,83071,La Londe-les-Maures,résumé,"Même programme de travaux sur le Pansard que les dossiers 11833617, 11833649 et 11833705, dont le résumé désigne La Londe-les-Maures ; la source indiquait Le Tholonet",v2.0
+11833705,2024,relocaliser,83071,La Londe-les-Maures,résumé,"Le résumé désigne La Londe-les-Maures ; intitulé : « PAPI Côtiers des Maures, action 7.4b : Favoriser l'exutoire à la mer par la création d'un ouvrage estuaire de dérivation du Maravenne aval » ; la source indiquait Le Tholonet",v2.0
+12243740,2024,relocaliser,84065,Lauris,titre,L’intitulé cite la commune : « REALISATION DES TRAVAUX DE RESTRUCTURATION ET DE CONFORTEMENT DE LA DIGUE DE LAURIS TRANCHE 3 » ; la source indiquait Avignon,v2.0
+12266018,2024,relocaliser,06099,Puget-Théniers,titre,L’intitulé cite la commune : « Travaux de confortement des Digues de Puget-Théniers - Période N° 4 et 5 » ; la source indiquait Nice,v1.8
+12267155,2024,relocaliser,06062,Fontan,titre,L’intitulé cite la commune : « STEPRIM CARF Action 7.1.a Reconstruction des berges de la Roya dans la traversée de ville Commune de Fontan (06540) » ; la source indiquait Nice,v1.7
+12345200,2024,relocaliser,84054,L'Isle-sur-la-Sorgue,titre,L’intitulé cite la commune : « CREATION D'UNE AIRE DE COVOITURAGE - L'ISLE SUR LA SORGUE - CARREFOUR GIRATOIRE - RD900/RD938 » ; la source indiquait Avignon,v1.8
+12701298,2024,territorial,13100,Saint-Rémy-de-Provence,résumé,"Bâtiments situés à Fontvieille, Mouriès et Maussane-les-Alpilles ; cercle placé dans la commune indiquée par la source",v1.7
+13014757,2024,relocaliser,06095,Peymeinade,résumé,Le résumé désigne Peymeinade ; intitulé : « Recyclage foncier de l'ESPACE LEBON » ; la source indiquait La Garde,v2.0
+14026700,2024,relocaliser,04049,Château-Arnoux-Saint-Auban,résumé,Le résumé désigne Château-Arnoux-Saint-Auban ; intitulé : « Résidence LAPIE » ; la source indiquait Marseille,v1.0
+14719608,2024,relocaliser,13054,Marignane,titre,L’intitulé cite la commune : « Foncière Logement - DIGNEO et la Reconquête du Centre Ancien de Marignane » ; la source indiquait Paris,v1.0
+14838831,2024,relocaliser,84069,Malaucène,titre,L’intitulé cite la commune : « MALAUCENE - LE CENTENAIRE » ; la source indiquait Avignon,v1.7
+15010870,2024,relocaliser,83009,Bandol,résumé,Le résumé désigne Bandol ; intitulé : « CLOS SAINT MARC » ; la source indiquait Saint-Cyr-sur-Mer,v2.0
+15728266,2024,relocaliser,04245,Volx,titre,L’intitulé cite la commune : « Volx Cave Coopérative » ; la source indiquait Aix-en-Provence,v1.0
+15737322,2024,relocaliser,13092,Saint-Chamas,titre,L’intitulé cite la commune : « SAINT-CHAMAS EXTENSION ZAE LES PLAINES SUD - RECYCLAGE FRICHE BARNEOUD » ; la source indiquait Marseille,v1.8
+15737517,2024,relocaliser,13117,Vitrolles,titre,L’intitulé cite la commune : « Résorption d’un ilot d’habitat dégradé et d’une friche dans la zone d’activités de l’Anjoly à Vitrolles » ; la source indiquait Marseille,v1.7
+15986429,2024,relocaliser,04160,Reillanne,résumé,"Le résumé désigne Reillanne ; intitulé : « Réhabilitation immeuble de la place dit ""Mairif"" » ; la source indiquait Mane",v2.0
+16217229,2024,relocaliser,13063,Miramas,résumé,Le résumé désigne Miramas ; intitulé : « Végétalisation et projet d'agriculture urbaine Maille 1 Mercure » ; la source indiquait Marseille,v2.0
+16448120,2024,relocaliser,13063,Miramas,titre,L’intitulé cite la commune : « ECOQUARTIER OASIS MIRAMAS » ; la source indiquait Marseille,v1.8
+16474025,2024,relocaliser,04112,Manosque,titre,L’intitulé cite la commune : « RÉHABILITATION DU LYCÉE FÉLIX ESCLANGON – MANOSQUE – Alpes-de-Haute-Provence » ; la source indiquait Marseille,v1.0
+16574608,2024,relocaliser,13055,Marseille,résumé,"Le résumé désigne Marseille ; intitulé : « Travaux de réduction de la vulnérabilité, de restauration de l'Huveaune et de sa valorisation » ; la source indiquait Aubagne",v2.0
+16650379,2024,relocaliser,84023,Buoux,titre,L’intitulé cite la commune : « Rénovation énergétique du Château de l'environnement à Buoux - Tranche 1 - 2024 » ; la source indiquait Apt,v2.0
+16726781,2024,territorial,84087,Orange,titre,"Site internet d’un syndicat interdépartemental dont le siège est à Nyons (Drôme) ; cercle placé à Orange, commune du bassin de l’Eygues",v2.0
+16954930,2024,relocaliser,06083,Menton,titre,L’intitulé cite la commune : « Rénovation de l'internat et de l'enveloppe de l'externat au Lycée Pierre et Marie CURIE à MENTON (06) » ; la source indiquait Marseille,v1.0
+16956116,2024,relocaliser,13001,Aix-en-Provence,titre,L’intitulé cite la commune : « Rénovation de l'internat du lycée Paul Cézanne à Aix en Provence » ; la source indiquait Marseille,v1.8
+17018906,2024,relocaliser,83121,Salernes,titre,L’intitulé cite la commune : « Opération de renouvellement urbain de l'ancienne école de garçons et d'une maison de village mitoyenne en contrebas à Salernes » ; la source indiquait Draguignan,v1.7
+17029299,2024,non_localise,13001,Aix-en-Provence,Sirene,"Aucune commune citée par l’intitulé ; projet laissé à Aix-en-Provence, commune du siège du porteur",v2.0
+17074097,2024,relocaliser,05164,Savines-le-Lac,titre,L’intitulé cite la commune : « Travaux de restauration du torrent de Réallon à Savines-le-Lac - La Paroisse » ; la source indiquait Embrun,v1.7
+17181030,2024,relocaliser,83143,Le Val,titre,L’intitulé cite la commune : « LE VAL LA BERGERIE CONTRUCTION NEUVE DE 8 LOGEMENTS SOCIAUX ET 7 STATIONNEMENTS » ; la source indiquait La Valette-du-Var,v1.8
+17295556,2024,relocaliser,04204,Senez,règle porteur communal,Projet porté par la commune de Senez ; la source indiquait Estoublon,v2.0
+17377604,2024,relocaliser,04136,La Mure-Argens,règle porteur communal,Projet porté par la commune de La Mure-Argens ; la source indiquait Thorame-Haute,v2.0
+17457171,2024,relocaliser,04143,Oraison,titre,L’intitulé cite la commune : « Recyclage foncier du site Lacroix à Oraison en vue d'une opération mixte de logements » ; la source indiquait Marseille,v1.0
+17556692,2024,relocaliser,06099,Puget-Théniers,titre,L’intitulé cite la commune : « PAPI VAR 3 Action n°6.6 - Etude de la continuité sédimentaire des torrents du Gralet et du Naudié à Puget-Théniers » ; la source indiquait Nice,v1.8
+17574680,2024,relocaliser,06085,Mougins,titre,L’intitulé cite la commune : « Construction de 22 logements locatifs sociaux sis 847 chemin de l'Espagnol à Mougins (06) » ; la source indiquait Nancy,v1.0
+17963893,2024,relocaliser,06088,Nice,titre,L’intitulé cite la commune : « Requalification de l'Ilot Jean Médecin à NICE » ; la source indiquait Marseille,v1.0
+18083236,2024,relocaliser,06073,Isola,titre,L’intitulé cite la commune : « Rénovation énergétique du centre AQUAVALLEE d'Isola (06420) » ; la source indiquait Nice,v2.0
+18113567,2024,relocaliser,13077,Port-de-Bouc,titre,L’intitulé cite la commune : « Etudes de dépollution - Friche Azur Chimie - Port de Bouc (13) » ; la source indiquait Lyon,v1.0
+18171529,2024,relocaliser,05140,Saint-Étienne-le-Laus,titre,L’intitulé cite la commune : « Travaux d'urgence de confortement et d'aménagement d’une protection de berge existante suite aux intempéries de décembre 2023 pour la sécurisation des réseaux d’assainissement et de la STEP de Saint-Etienne-Le-Laus » ; la source indiquait La Bâtie-Neuve,v2.0
+18214898,2024,territorial,84007,Avignon,titre,"Canaux répartis sur plusieurs communes ; cercle placé à Avignon, siège du porteur",v2.0
+18248856,2024,relocaliser,05001,Abriès-Ristolas,titre (commune déléguée),"L’intitulé cite Ristolas, commune déléguée d’Abriès-Ristolas depuis 2019 ; la source indiquait Arvieux",v2.0
+18390963,2024,relocaliser,13037,La Fare-les-Oliviers,titre,L’intitulé cite la commune : « TECSE - FORET - Travaux de création et mise aux normes de la piste Piémont sur 4 070 ml - commune de La Fare les Oliviers – Massif des Collines de Lançon » ; la source indiquait Marseille,v1.7
+18448644,2024,territorial,06031,Cantaron,résumé,Piste cyclable entre Cantaron et Drap ; cercle placé à Cantaron ; la source indiquait Nice,v2.0
+18735327,2024,relocaliser,83023,Brignoles,titre,L’intitulé cite la commune : « ACTION 45 : Programme de prévention des inondations à Brignoles » ; la source indiquait Draguignan,v1.7
+19174475,2024,relocaliser,05177,Vars,titre,"L’intitulé cite la commune : « Travaux de protection de berges du torrent du Chagne sur la route des Sagnes à Vars Sainte-Marie, Tranche 2 » ; la source indiquait Guillestre",v1.7
+19438394,2024,relocaliser,06109,La Roquette-sur-Var,titre,L’intitulé cite la commune : « Ferme départementale - Rénovation énergétique de l'habitation du terrain de La Roquette-sur-Var » ; la source indiquait Nice,v2.0
+19905814,2024,relocaliser,83150,Vinon-sur-Verdon,titre,L’intitulé cite la commune : « Etude de maitrise d’œuvre et établissement des autorisations pour les travaux de confortement des digues à Vinon-sur-Verdon » ; la source indiquait Moustiers-Sainte-Marie,v2.0
+20572793,2024,relocaliser,05055,La Faurie,titre,L’intitulé cite la commune : « Elargissement du Buëch à la Faurie » ; la source indiquait Veynes,v2.0
+20655843,2024,relocaliser,05063,La Grave,titre,L’intitulé cite la commune : « La Grave : Confortement de la berge de la déchetterie » ; la source indiquait Briançon,v2.0
+21205328,2024,relocaliser,83054,La Farlède,titre,L’intitulé cite la commune : « RENOVATION EN LED DE L’ECLAIRAGE PUBLIC DES ZONES D’ACTIVITES COMMUNAUTAIRES SITUEES A LA FARLEDE » ; la source indiquait Solliès-Pont,v1.8
+21423272,2025,relocaliser,84023,Buoux,titre,L’intitulé cite la commune : « Rénovation énergétique du Château de l'environnement à Buoux - Tranche 2 » ; la source indiquait Apt,v2.0
+23254914,2025,relocaliser,13022,Cassis,titre,"L’intitulé cite la commune : « Aménagement d’un sentier littoral afin de sécuriser l’accès au fond de la Calanque de Port-Miou, sur la commune de Cassis (13) » ; la source indiquait Rochefort",v2.0
+23873971,2025,relocaliser,83129,Six-Fours-les-Plages,titre + toponyme,"L’intitulé cite le port du Brusc, à Six-Fours-les-Plages ; la source indiquait Toulon",v2.0
+11504438,2023,territorial,05065,Guillestre,titre,Pas de lieu unique : « Vers une finalisation du maillage du compostage de proximité (stratégie biodéchets 2023-2028) »,v2.0
+11579892,2023,territorial,13004,Arles,titre,"Pas de lieu unique : « Nettoyage, dépollution et renaturation de sites naturels en rives de l’étang du Vaccarès »",v2.0
+12235866,2023,confirmer,83111,Sainte-Anastasie-sur-Issole,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+12938885,2023,territorial,84017,Bédoin,titre,"Pas de lieu unique : « Soutenir l'ingénierie du parc du Mont-Ventoux pour favoriser la transition énergétique et climatique du territoire » ; cercle placé à Bédoin, commune du parc",v2.0
+12967442,2023,territorial,84003,Apt,titre,Pas de lieu unique : « Favoriser la transition énergétique et climatique du territoire du parc naturel régional du Luberon »,v2.0
+17560605,2024,territorial,06152,Valbonne,titre,Pas de lieu unique : « Programme départemental de rénovation du parc d'éclairage public des communes des Alpes-Maritimes adhérentes au SICTIAM - TRANCHE 2 »,v2.0
+23111290,2025,territorial,05084,Montgardin,titre,Pas de lieu unique : « Entretien de la végétation des systèmes d'endiguement »,v2.0
+23834172,2025,territorial,84106,Sainte-Cécile-les-Vignes,titre,"Pas de lieu unique : « Animation du projet ""Hauts de Provence Rhodanienne"" »",v2.0
+24778133,2025,territorial,83115,Sainte-Maxime,titre,Pas de lieu unique : « ANIMATION DU PAPI - ACTION 0.2 »,v2.0
+24805940,2025,territorial,05023,Briançon,titre,Pas de lieu unique : « Horizon 2030 Accélération de la trajectoire du PCAET à travers un CRTE en territoire de montagne »,v2.0
+24914081,2025,territorial,13095,Saint-Marc-Jaumegarde,titre,Pas de lieu unique : « Acquisition d'une solution de détection des départs de feux sur la Sainte-Victoire »,v2.0
+24937016,2025,territorial,83036,Cavalaire-sur-Mer,titre,"Pas de lieu unique : « Etude et campagne de sensibilisation ""prévention des feux de forêt"" »",v2.0
+24964521,2025,territorial,13036,Eyragues,titre,Pas de lieu unique : « Reconquête des friches agricoles dans les Bouches-du-Rhône Plan d’Actions Coordonnées Animation foncière et stratégie de stockage et d’échanges des terres »,v2.0
+25138013,2025,territorial,83137,Toulon,titre,Pas de lieu unique : « Plan de reconquête agricole varois »,v2.0
+25262746,2025,territorial,04061,Colmars,titre,"Pas de lieu unique : « Conception et réalisation de stations hydrométriques, pluviométriques et surveillance par caméra sur le bassin versant du Verdon »",v2.0
+25471390,2025,territorial,83148,Vidauban,titre,Pas de lieu unique : « Accompagnement des agriculteurs varois face aux aléas climatiques »,v2.0
+25940891,2025,territorial,83137,Toulon,titre,Pas de lieu unique : « APPROVISIONNEMENT LOCAL DE LA RESTAURATION COLLECTIVE DANS LE VAR : appui à l’animation de la feuille de route départementale et préfiguration opérationnelle d’une plateforme d’approvisionnement »,v2.0
+25962935,2025,territorial,83137,Toulon,titre,Pas de lieu unique : « APPROVISIONNEMENT LOCAL DE LA RESTAURATION COLLECTIVE DANS LE VAR Appui à l’animation de la feuille de route départementale et préfiguration opérationnelle d’une plateforme d’approvisionnement »,v2.0
+11321744,2023,territorial,06029,Cannes,titre,Pas de lieu unique : « PAPI 0.1 : Animation du PAPI Cannes Lerins »,v2.0
+11365653,2023,territorial,05017,La Bâtie-Neuve,titre,Pas de lieu unique : « Aménagement des aires de covoiturage multimodales de Rousset et La Bâtie Neuve »,v2.0
+11367543,2023,territorial,84080,Monteux,titre,"Éclairage public intercommunal, sans lieu précisé par l’intitulé ; cercle placé à Monteux, siège du porteur",v2.0
+11414128,2023,territorial,05116,Réotier,titre,Pas de lieu unique : « Innovation dans le cadre du remplacement de l'éclairage public des 19 communes du SIGDEP »,v2.0
+11476262,2023,confirmer,13054,Marignane,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11483223,2023,confirmer,13004,Arles,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11488916,2023,confirmer,13004,Arles,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11490116,2023,confirmer,13106,Septèmes-les-Vallons,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11494148,2023,confirmer,13117,Vitrolles,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11497324,2023,relocaliser,13096,Saintes-Maries-de-la-Mer,titre + toponyme,"L’intitulé cite le phare de la Gacholle, situé aux Saintes-Maries-de-la-Mer (coordonnées du phare rapportées aux limites communales) ; la source indiquait Arles",v2.0
+11501927,2023,territorial,83050,Draguignan,titre,Pas de lieu unique : « ACTION 35 : Aménagement de la Nartuby médiane dans la traversée urbaine de Draguignan et de Trans-en-Provence » ; ligne sans commune placée à Draguignan,v2.0
+11561642,2023,confirmer,84003,Apt,titre,L’intitulé cite la commune : « Cité mixte Charles de Gaulle à Apt : rénovation énergétique globale »,v2.0
+11577167,2023,territorial,04135,Moustiers-Sainte-Marie,titre,Pas de lieu unique : « 2023 - Poste d'animation du PAPI (Chargée de projet risque inondation) »,v2.0
+11595047,2023,confirmer,84016,Bédarrides,titre,L’intitulé cite la commune : « Travaux d’entretien de la végétation des digues – Travaux et maitrise d’œuvre de la pose de clapets anti retour sur l’Ouvèze dans l’emprise des digues sur la commune de Bédarrides »,v2.0
+11637591,2023,confirmer,06030,Le Cannet,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11653741,2023,territorial,13039,Fos-sur-Mer,titre,"Pas de lieu unique : « Rénovation énergétique des bâtiments des 2 pépinières d'entreprises du secteur Ouest Métropole (Fos-sur-Mer, Istres) » ; cercle placé à Fos-sur-Mer",v2.0
+11674030,2023,relocaliser,04201,Saumane,bénéficiaire (SIREN),Projet porté par la commune de Saumane (Alpes-de-Haute-Provence) ; la source indiquait Saumane-de-Vaucluse,v2.0
+11692596,2023,confirmer,83126,La Seyne-sur-Mer,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11693639,2023,confirmer,06027,Cagnes-sur-Mer,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11710874,2023,confirmer,13106,Septèmes-les-Vallons,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11752364,2023,territorial,05017,La Bâtie-Neuve,titre,Pas de lieu unique : « Etudes nécessaires à la déclaration initiale des systèmes d'endiguement de la CCSPVA »,v2.0
+11772640,2023,confirmer,83129,Six-Fours-les-Plages,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11790871,2023,territorial,05017,La Bâtie-Neuve,titre,Pas de lieu unique : « Entretien courant des ouvrages des sytèmes d'endiguement de la CCSPVA »,v2.0
+11801139,2023,territorial,13107,Simiane-Collongue,titre,Pas de lieu unique : « Animer la démarche PEP et assurer le suivi et l'évaluation »,v2.0
+11811689,2023,territorial,13107,Simiane-Collongue,titre,Pas de lieu unique : « Assistance à maîtrise d’ouvrage pour la constitution du dossier PAPI complet »,v2.0
+11811725,2023,confirmer,84035,Cavaillon,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11812430,2023,confirmer,83027,La Cadière-d'Azur,titre,L’intitulé désigne la commune : « Rénovation du parc éclairage public - La Cadière »,v2.0
+11813111,2023,territorial,05017,La Bâtie-Neuve,titre,Pas de lieu unique : « Modernisation du parc d’éclairage public de 16 communes membres de la CCSPVA »,v2.0
+11826618,2023,territorial,13107,Simiane-Collongue,titre,Pas de lieu unique : « Réaliser un recensement et un état des lieux des ouvrages hydrauliques structurants »,v2.0
+11832369,2023,confirmer,83019,Bormes-les-Mimosas,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11833553,2023,confirmer,83071,La Londe-les-Maures,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11840178,2023,confirmer,04096,Jausiers,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+11843231,2023,territorial,13005,Aubagne,titre,Pas de lieu unique : « Animation du PAPI Huveaune Aygalades »,v2.0
+11880225,2023,territorial,05065,Guillestre,titre,"Pas de lieu unique : « Animation du CRTE et concertation sur la politique énergétique du territoire du Briançonnais, des Ecrins, et du Guilestrois-Queyras »",v2.0
+11891579,2023,territorial,05007,Arvieux,titre,Pas de lieu unique : « Poste d'animation du PAPI du Guil »,v2.0
+11908307,2023,territorial,05108,Puy-Saint-Eusèbe,titre,Pas de lieu unique : « Travaux sur le parc éclairage public des 15 communes membres du syndicat d'éclairage public de l'Embrunais-Savinois »,v2.0
+11936149,2023,confirmer,83030,Camps-la-Source,titre,L’intitulé désigne la commune : « Rénovation du parc éclairage public - Camps »,v2.0
+11958332,2023,confirmer,83057,Flassans-sur-Issole,titre,L’intitulé désigne la commune : « Rénovation du parc éclairage public - Flassans »,v2.0
+12005974,2023,confirmer,84088,Pernes-les-Fontaines,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+12022362,2023,territorial,05179,Veynes,titre,Pas de lieu unique : « Animation du PAPI d'intention - année 2023 »,v2.0
+12099559,2023,confirmer,83114,Saint-Martin-de-Pallières,titre,L’intitulé désigne la commune : « Rénovation du parc éclairage public - St Martin »,v2.0
+12189226,2023,territorial,84029,Camaret-sur-Aigues,titre,Pas de lieu unique : « Rénovation éclairage public des zones d'activités par des candélabres solaires »,v2.0
+12220071,2023,confirmer,05058,Freissinières,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+12228726,2023,territorial,83086,Le Muy,source en ligne,"Forêt domaniale de la Colle du Rouet, étendue sur plusieurs communes du Var ; cercle placé au Muy (https://www.onf.fr/vivre-la-foret/%2B/263a::reserve-biologique-dirigee-de-la-mare-de-catcheou.html)",v2.0
+12239508,2023,territorial,83031,Le Cannet-des-Maures,titre,Pas de lieu unique : « Elaboration et mise en œuvre de documents de gestion - Réserve naturelle national de la Plaine des Maures (post-incendie) »,v2.0
+12270990,2023,confirmer,83152,Rayol-Canadel-sur-Mer,titre,L’intitulé désigne la commune : « Rénovation du parc éclairage public - Le Rayol Canadel »,v2.0
+12446845,2023,territorial,84078,Mondragon,titre,Pas de lieu unique : « Restauration d’habitats à enjeux de la RNCFS de Donzère-Mondragon »,v2.0
+12502277,2023,confirmer,06130,Saint-Vallier-de-Thiey,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+12642122,2023,territorial,84007,Avignon,titre,"Digues gérées par un syndicat, sans lieu précisé par l’intitulé ; cercle placé à Avignon, siège du porteur",v2.0
+12757466,2023,territorial,04173,Saint-André-les-Alpes,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" »",v2.0
+13025712,2023,territorial,04070,Digne-les-Bains,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" »",v2.0
+13454254,2023,territorial,84092,Le Pontet,titre,Pas de lieu unique : « Appui en ingénierie sur la stratégie de transition écologique des territoires du département de Vaucluse en matière de sobriété foncière et d’accélération des énergies renouvelables »,v2.0
+13532353,2023,relocaliser,05118,Val Buëch-Méouge,source en ligne,"Maison forestière du Brusq, à Val Buëch-Méouge, dans les Hautes-Alpes (https://www.onf.fr/vivre-la-foret/%2B/221c::fonds-vert-conservation-et-preservation-dune-population-de-petits-rhinolophes-hautes-alpes.html) ; la source indiquait Aix-en-Provence",v2.0
+13631927,2023,territorial,04070,Digne-les-Bains,titre,"Digues gérées par un syndicat, sans lieu précisé par l’intitulé ; cercle placé au chef-lieu du département",v2.0
+14189389,2023,confirmer,06062,Fontan,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+13641376,2024,confirmer,13106,Septèmes-les-Vallons,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+17349427,2024,confirmer,83138,Tourrettes,résumé,Le résumé cite le site de Tourrettes ; intitulé : « Investissement dans la modernisation d'une ligne de production et d'assemblage de luminaires peu énergivores »,v2.0
+19350612,2024,confirmer,13096,Saintes-Maries-de-la-Mer,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+19419442,2024,territorial,05119,Risoul,titre,Pas de lieu unique : « Travaux d'aménagement de protection des crues du torrent du Palps sur son cône de déjection - première phase / Communes de Risoul et Guillestre »,v2.0
+23112683,2025,territorial,84016,Bédarrides,résumé,Pas de lieu unique : « Travaux de réhabilitation des systèmes d'endiguement par gestion de la végétation »,v2.0
+23289629,2025,confirmer,06090,Pégomas,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+23557862,2025,confirmer,84007,Avignon,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+23732435,2025,confirmer,83126,La Seyne-sur-Mer,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24119316,2025,confirmer,13054,Marignane,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24355832,2025,confirmer,06069,Grasse,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24496546,2025,confirmer,06025,Le Broc,titre,L’intitulé cite la commune : « Habitat inclusif pour personnes âgées et en situation de handicap au sein du village du Broc »,v2.0
+24718516,2025,confirmer,83129,Six-Fours-les-Plages,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24781274,2025,confirmer,83068,Grimaud,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24815443,2025,confirmer,83068,Grimaud,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+25143218,2025,confirmer,04096,Jausiers,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+25261579,2025,confirmer,83062,La Garde,titre,L’intitulé cite la commune : « Renaturation de la cour du Collège Jacques-Yves Cousteau à la Garde »,v2.0
+26343503,2025,territorial,83129,Six-Fours-les-Plages,résumé,Pas de lieu unique : « Ce projet est localisé sur deux communes à savoir : La Seyne-sur-Mer et Six-Fours-les-Plages »,v2.0
+11473676,2023,confirmer,83054,La Farlède,source en ligne,Centre de tri situé à La Farlède (https://www.sittomat.fr/le-sittomat/nos-installations/le-centre-de-tri-le-reganas/),v2.0
+11589180,2023,confirmer,13001,Aix-en-Provence,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+23268007,2025,confirmer,13117,Vitrolles,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24641517,2025,confirmer,83153,Saint-Mandrier-sur-Mer,commune de la source,"Commune indiquée par la source, distincte de celle du siège du porteur",v2.0
+24999852,2025,territorial,83069,Hyères,titre,"Plateforme logicielle, sans lieu unique ; cercle placé dans la commune indiquée par la source",v2.0
+25525695,2025,territorial,06065,La Gaude,titre,Quatre opérations dont l’emplacement n’est pas précisé ; cercle placé dans la commune indiquée par la source,v2.0
+26120745,2025,territorial,05121,Rochebrune,titre,"Travaux sur deux cours d’eau distincts, le ravin des Gorges et la rase de Jean-Pastre ; cercle placé dans la commune indiquée par la source",v2.0
+17396325,2024,relocaliser,83152,Rayol-Canadel-sur-Mer,titre,L’intitulé désigne la commune : « LE RAYOL CANADEL COEUR VILLAGE 14LLS-13BRS-16 LGT SENIORS-1 PARKING PUBLIC-COMMERCES-ESPLANADE » ; la source indiquait La Valette-du-Var,v2.0
+20694699,2024,relocaliser,05079,Le Monêtier-les-Bains,titre,L’intitulé désigne la commune : « Monêtier-les-Bains : Travaux d'urgence et Etudes de protection de la zone artisanale des Sables » ; la source indiquait Briançon,v2.0
+17026435,2024,confirmer,05046,Embrun,titre,L’intitulé cite la commune : « Travaux de confortement des ouvrages dans le torrent de Sainte-Marthe sur la commune d’Embrun »,v2.0
+24669366,2025,confirmer,83098,Le Pradet,titre,L’intitulé cite la commune : « Développement industriel et écologique de la production cosmétique des Laboratoires NOVACOS au Pradet (83) »,v2.0
+17103639,2024,confirmer,05006,L'Argentière-la-Bessée,titre,L’intitulé cite la commune : « Construction d’une aire de covoiturage/mobilité multiservices à l’Argentière-La Bessée »,v2.0
+18045007,2024,territorial,05065,Guillestre,titre,Pas de lieu unique : « Travaux d’aménagement du cône de déjection du torrent du Chalps suite à la crue de décembre 2023 - Communes de Guillestre et Risoul »,v2.0
+20162783,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « Ligne de covoiturage Toulon-Cuers »,v2.0
+14325274,2023,territorial,04088,Forcalquier,titre,"Ingénierie intercommunale, sans lieu unique ; cercle placé à Forcalquier, siège du porteur",v2.0
+19077674,2024,territorial,04018,Banon,titre,Pas de lieu unique : « DEFENSE INCENDIE- INSTALLATION DE 4 POTEAUX INCENDIES SUR LES COMMUNES DE AUBIGNOSC-SIMIANE LA ROTONE ET VACHERES »,v2.0
+17052969,2024,territorial,05046,Embrun,titre,Pas de lieu unique : « Travaux de restauration du torrent de Vachères entre Baratier et Embrun »,v2.0
+17054505,2024,territorial,05046,Embrun,titre,Pas de lieu unique : « Travaux de restauration du torrent de Bramafan entre Embrun et Châteauroux-les-Alpes (tranche 1) »,v2.0
+23981315,2025,territorial,13055,Marseille,titre,Pas de lieu unique : « Etude des exutoires pluviaux de la Côte Bleue du Rove à Martigues »,v2.0
+18168425,2024,territorial,05017,La Bâtie-Neuve,titre,Pas de lieu unique : « Travaux d'urgence de remise en état de la digue de protection contre les inondations et des merlons fusibles de la base de loisirs des Trois Lacs endommagés lors des intempéries de début décembre 2023 (Communes de Rochebrune et Piégut) »,v2.0
+16672604,2024,territorial,84132,Le Thor,titre,Pas de lieu unique : « Adaptation des territoires vauclusiens aux risques d'incendies de forêt et de végétation ; programme de travaux Massif Bollène-Uchaux »,v2.0
+13075487,2023,confirmer,05037,Châteauvieux,source en ligne,"Falaise de Lettret, située sur le territoire de Châteauvieux (https://www.ledauphine.com/politique/2024/07/01/securisation-de-la-falaise-de-lettret-travaux-enfin-en-vue)",v2.0
+12939923,2024,territorial,84007,Avignon,résumé,Travaux à Avignon et à Saint-Saturnin-lès-Avignon ; cercle placé dans la commune indiquée par la source,v2.0
+16841421,2024,territorial,84007,Avignon,résumé,Travaux à Avignon et à Entraigues-sur-la-Sorgue ; cercle placé dans la commune indiquée par la source,v2.0
+11816772,2024,territorial,13004,Arles,résumé,Travaux dans des zones d’activités de plusieurs communes ; cercle placé dans la commune indiquée par la source,v2.0
+12820138,2023,territorial,13097,Saint-Martin-de-Crau,titre,"Regroupement d’associations d’arrosants, sans lieu unique ; cercle placé à Saint-Martin-de-Crau",v2.0
+11586033,2023,confirmer,05012,Baratier,titre + toponyme,"L’intitulé cite Les Auches, lieu-dit de Baratier",v2.0
+15213400,2024,confirmer,13028,La Ciotat,résumé,"Le résumé cite la commune ; intitulé : « Réhabilitation des Nefs A, B et C »",v2.0
+17731942,2024,confirmer,05061,Gap,résumé,Le résumé cite la commune ; intitulé : « Relocalisation d'une unité de production agroalimentaire contribuant au développement des filières alimentaires locales et à la réduction des déchets »,v2.0
+18217729,2024,confirmer,84019,Bollène,résumé,Le résumé cite la commune ; intitulé : « Opération de renouvellement urbain du site Moulard-Autoroute »,v2.0
+19449299,2024,confirmer,06088,Nice,résumé,Le résumé cite la commune ; intitulé : « Renaturation GEANT DU PNEU »,v2.0
+19452087,2024,confirmer,06088,Nice,résumé,Le résumé cite la commune ; intitulé : « Renaturation - Parcelle Ubaldi »,v2.0
+24870299,2025,confirmer,84007,Avignon,résumé,Le résumé cite la commune ; intitulé : « Confluences Cœur de projet “ Préfiguration de l’axe civique ” »,v2.0
+12066236,2024,confirmer,84003,Apt,titre,L’intitulé cite la commune : « REHABILITATION ET RENOVATION ENERGETIQUE DE LA BASE NAUTIQUE ET DU BLOC SANITAIRE DE LA ZONE DE LOISIRS DU PLAN D'EAU DE LA RIAILLE A APT »,v2.0
+17198257,2025,relocaliser,06123,Saint-Laurent-du-Var,source en ligne,"Square Bènes, à Saint-Laurent-du-Var (https://saintlaurentduvar.fr/news/le-square-benes-votre-nouvel-espace-de-vie-au-coeur-de-la-ville/) ; la source indiquait Nice",v2.0
+13606099,2023,relocaliser,13065,Mouriès,source en ligne,"Site de Vaudoret, à Mouriès (https://www.parc-alpilles.fr/projet/renaturation-de-vaudoret/) ; la source indiquait Saint-Rémy-de-Provence",v2.0
+12857518,2024,relocaliser,13112,Velaux,source en ligne,"Centre de formation du SDIS 13, à Velaux (https://mesinfos.fr/13880-velaux/feux-de-foret-a-velaux-le-debroussaillement-servi-sur-un-plateau-220014.html) ; la source indiquait Marseille",v2.0
+11895303,2023,territorial,13104,Sausset-les-Pins,source en ligne,"Zone humide de Boumandariel, entre Sausset-les-Pins et Martigues ; cercle placé à Sausset-les-Pins ; la source indiquait Aubagne (https://www.epagehuca.fr/actions/projets-et-realisations/commune/sausset-les-pins/)",v2.0
+11858742,2023,relocaliser,06163,Tende,titre + toponyme,"L’intitulé cite la Valmasque, vallée située à Tende ; la source indiquait Nice",v2.0
+16286501,2024,relocaliser,13096,Saintes-Maries-de-la-Mer,résumé + toponyme,Le résumé cite la Maison de Ginès ; le lieu-dit Ginès se trouve aux Saintes-Maries-de-la-Mer ; la source indiquait Arles,v2.0
+11757998,2023,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite les Aygalades, quartier de Marseille",v2.0
+11684740,2023,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite la Savine, quartier de Marseille",v2.0
+11685231,2023,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite la Capelette, quartier de Marseille",v2.0
+12192422,2023,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite la calanque de Sugiton, à Marseille",v2.0
+15812918,2024,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite la copropriété Kallisté, à Marseille",v2.0
+18342364,2024,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite le quartier Cazemajou, à Marseille",v2.0
+18361448,2024,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite le mont Carpiagne, à Marseille",v2.0
+24298793,2025,confirmer,13055,Marseille,titre + toponyme,"L’intitulé cite le mont Carpiagne, à Marseille",v2.0
+18342245,2024,confirmer,13055,Marseille,titre,"L’intitulé cite Euroméditerranée, opération d’aménagement située à Marseille",v2.0
+11570713,2023,confirmer,13055,Marseille,source en ligne,"Écoquartier des Fabriques, à Marseille (https://madeinmarseille.net/154685-distribution-gratuite-de-plantes-mediterraneennes-sur-euromediterranee)",v2.0
+11520403,2023,confirmer,13055,Marseille,source en ligne,"Tiers-lieu « Le 15 », aux Chutes-Lavie, à Marseille (https://madeinmarseille.net/societe/104452-tiers-lieu-transition-sociale-numerique-ecologique-chute-lavie-appel-interet/)",v2.0
+12983154,2023,confirmer,13055,Marseille,source en ligne,"Branchement électrique à quai des navires de croisière, à Marseille (https://www.tourmag.com/Croisieres-les-travaux-pour-le-branchement-a-quai-ont-debute-a-Marseille_a117076.html)",v2.0
+16842518,2024,confirmer,13055,Marseille,résumé + toponyme,"Le résumé cite Mourepiane, quartier de Marseille",v2.0
+11332971,2023,confirmer,06088,Nice,titre + toponyme,"L’intitulé cite la promenade du Paillon et le secteur Barla, à Nice",v2.0
+11841914,2023,confirmer,06088,Nice,titre + toponyme,"L’intitulé cite Tzarewitch, nom d’un boulevard de Nice",v2.0
+18249483,2025,confirmer,06029,Cannes,source en ligne,"Friche « Picolo », zone des Tourrades, à Cannes (https://www.nicematin.com/environnement/cette-ville-azureenne-va-installer-une-nouvelle-dechetterie-10653007)",v2.0
+11641006,2023,confirmer,06029,Cannes,source en ligne,"Aménagement de la Frayère aval, à Cannes ; commune non renseignée dans la source (https://www.dre.provence-alpes-cote-d-azur.developpement-durable.gouv.fr/IMG/pdf/f09324p0321_ap.pdf)",v2.0
+13275664,2023,confirmer,83137,Toulon,titre + toponyme,"Collège George Sand, à Toulon",v2.0
+12097039,2023,confirmer,84007,Avignon,titre + toponyme,"L’intitulé cite Fontcouverte, zone d’activité d’Avignon",v2.0
+11999986,2023,confirmer,84019,Bollène,source en ligne,"Accueil de loisirs Saint-Ferréol, à Bollène (https://ville-bollene.fr/fr/services/65/alsh-st-ferreol)",v2.0
+11997369,2023,confirmer,84019,Bollène,source en ligne,"Accueil de loisirs Curie, à Bollène (https://ville-bollene.fr/fr/services/67/acm-curie-3-5-ans)",v2.0
+21453428,2025,confirmer,84019,Bollène,source en ligne,"Espace aquatique intercommunal, à Bollène (https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/espace-aquatique-intercommunal-bollene-fr-3026002/)",v2.0
+11429599,2023,confirmer,04070,Digne-les-Bains,titre,"Locaux du syndicat, à Digne-les-Bains",v2.0
+11888269,2023,confirmer,04070,Digne-les-Bains,titre,"Siège de la chambre d’agriculture, à Digne-les-Bains",v2.0
+19576501,2024,confirmer,13001,Aix-en-Provence,titre,"Bâtiments de la chambre d’agriculture, à Aix-en-Provence",v2.0
+23878207,2025,confirmer,84031,Carpentras,titre,"Hôtel de communauté, siège de l’intercommunalité, à Carpentras",v2.0
+13024404,2024,confirmer,04070,Digne-les-Bains,résumé,Le résumé situe le projet dans le « coeur de ville dignois »,v2.0
+12093981,2023,confirmer,04019,Barcelonnette,titre + toponyme,"Torrent de Gaudissard, à Barcelonnette",v2.0
+11319762,2023,confirmer,05023,Briançon,source en ligne,"Cité administrative dans l’ancienne caserne Berwick, à Briançon (https://aasarchitecture.com/2022/12/cite-administrative-in-briancon-by-garces-de-seta-bonet-arquitectes/)",v2.0
+11314421,2023,confirmer,04019,Barcelonnette,source en ligne,"École artistique de l’Ubaye, à Barcelonnette (https://www.ville-barcelonnette.fr/l-ecole-artistique.html)",v2.0
+12483608,2024,confirmer,05006,L'Argentière-la-Bessée,source en ligne,"École de musique intercommunale, à L’Argentière-la-Bessée (https://www.alpes-et-midi.fr/actualite-10636-inauguration-de-l-ecole-de-musique-intercommunale)",v2.0
+24382372,2025,confirmer,05142,Saint-Firmin,source en ligne,"Filature du Valgaudemar, à Saint-Firmin (https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/visite-de-la-filature-du-valgaudemar-saint-firmin-en-3698989)",v2.0
+17133584,2024,confirmer,06127,Saint-Martin-Vésubie,source en ligne,Brasserie située à Saint-Martin-Vésubie (https://www.explorenicecotedazur.com/producteur/brasserie-du-comte/),v2.0
+12507665,2023,confirmer,13004,Arles,titre + toponyme,"L’intitulé cite Raphèle, localité de la commune d’Arles",v2.0
+12620097,2023,confirmer,13004,Arles,titre + toponyme,"L’intitulé cite Meyranne, à Arles",v2.0
+11774695,2023,confirmer,83118,Saint-Raphaël,titre + toponyme,"L’intitulé cite l’Aspé, à Saint-Raphaël",v2.0
+11740172,2023,confirmer,83050,Draguignan,source en ligne,"Ancien cinéma Eldorado, place René-Cassin à Draguignan (https://www.ville-draguignan.fr/download/1049/appels-a-projet/103410/aap-eldorado-2-place-cassin-draguignan)",v2.0
+11323336,2023,confirmer,83033,Carnoules,titre + toponyme,"Village des tortues, à Carnoules",v2.0
+15306438,2025,confirmer,06069,Grasse,source en ligne,"Jardin de pluie de la gare, à Grasse (https://presseagence.fr/grasse-ecologie-urbaine-pose-de-la-premiere-pierre-du-jardin-de-pluie-de-la-gare-sncf/)",v2.0
+24583810,2025,confirmer,13047,Istres,résumé + toponyme,"Le résumé cite un site d’Istres",v2.0
+11915841,2023,confirmer,83069,Hyères,titre + toponyme,"L’intitulé cite la route des forts, sur l’île de Port-Cros, à Hyères",v2.0
+12109207,2023,confirmer,83069,Hyères,titre + toponyme,"Les îles de Port-Cros et de Porquerolles, cœurs du parc national, font partie de la commune d’Hyères",v2.0
+16528624,2024,relocaliser,05087,Montmaur,source en ligne,"Aire de covoiturage du Boutariq, à Montmaur (https://www.ledauphine.com/environnement/2025/12/01/l-aire-de-covoiturage-au-boutariq-a-ete-inauguree) ; la source indiquait Veynes",v2.0
+11707874,2023,confirmer,06088,Nice,source en ligne,Zone à faibles émissions délimitée dans la commune de Nice ; commune non renseignée dans la source (https://www.nice.fr/demarches/circuler-dans-la-zfe-vignette-critair/),v2.0
+16729834,2025,territorial,06029,Cannes,source en ligne,"Lieu-dit Carimaï, à Cannes et au Cannet ; cercle placé à Cannes (https://www.dre.provence-alpes-cote-d-azur.developpement-durable.gouv.fr/IMG/pdf/f09324p0321_ap.pdf)",v2.0
+11628380,2023,territorial,83062,La Garde,titre + toponyme,"Cours d’eau de la Planquette, à La Garde et à La Valette-du-Var ; cercle placé à La Garde",v2.0
+11815434,2023,territorial,83115,Sainte-Maxime,titre + toponyme,"Cours d’eau de la Garonnette, à Sainte-Maxime et à Roquebrune-sur-Argens ; cercle placé à Sainte-Maxime",v2.0
+16607903,2024,territorial,83115,Sainte-Maxime,titre + toponyme,"Cours d’eau de la Garonnette, à Sainte-Maxime et à Roquebrune-sur-Argens ; cercle placé à Sainte-Maxime",v2.0
+11508602,2024,territorial,04112,Manosque,résumé,"Éclairage public d’Oraison et de Valensole ; cercle placé à Manosque, siège du porteur",v2.0
+12603551,2024,territorial,83050,Draguignan,résumé,"Stades de Taradeau et de Lorgues ; cercle placé à Draguignan, siège du porteur",v2.0
+12605663,2023,territorial,13001,Aix-en-Provence,titre,"Réserve naturelle étendue sur plusieurs communes de la Crau ; cercle placé à Aix-en-Provence, siège du porteur",v2.0
+19879599,2024,territorial,13004,Arles,résumé,"Ouvrages distincts de Camargue ; cercle placé à Arles, siège du porteur",v2.0
+16042108,2024,territorial,13004,Arles,titre,"Réseau d’irrigation, sans lieu unique ; cercle placé à Arles, siège du porteur",v2.0
+19771211,2024,territorial,13004,Arles,titre,"Réseau d’irrigation, sans lieu unique ; cercle placé à Arles, siège du porteur",v2.0
+11317771,2023,territorial,04088,Forcalquier,titre,Pas de lieu unique : « Projet d'optimisation de l'éclairage public : relampage et relanternage du réseau d'éclairage public » ; commune non renseignée dans la source,v2.0
+11320157,2023,territorial,05023,Briançon,titre,Pas de lieu unique : « Généralisation du tri à la source des biodéchets sur le territoire de la CCB »,v2.0
+11323035,2023,territorial,04008,Annot,titre,Pas de lieu unique : « Plan d’économie d’énergie des réseaux d’éclairage public (SIERT Annot-Entrevaux) » ; commune non renseignée dans la source,v2.0
+11323109,2023,territorial,04019,Barcelonnette,titre,Pas de lieu unique : « Montage de la candidature et animation du STePRiM d'intention / Transition appel à projet GIRN - STePRiM d'intention » ; commune non renseignée dans la source,v2.0
+11326607,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Travaux relatifs aux plans de prévention des risques naturels prévisibles d'incendies de forêt (PPRIF) » ; commune non renseignée dans la source,v2.0
+11378094,2023,territorial,05017,La Bâtie-Neuve,titre,"Pas de lieu unique : « Développement, pérennisation et évaluation du tri à la source des biodéchets sur le territoire de la CCSPVA »",v2.0
+11395310,2023,territorial,04209,Sisteron,titre,Pas de lieu unique : « Modernisation de l'éclairage public des zones d'activités situées sur le département des Alpes-de-Haute-Provence » ; commune non renseignée dans la source,v2.0
+11412371,2023,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Mise en œuvre du débroussaillement initial relatif aux OLD sur les routes départementales des Alpes de Haute-Provence » ; commune non renseignée dans la source,v2.0
+11481857,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Accélérer la rénovation du parc éclairage public en Vaucluse » ; commune non renseignée dans la source,v2.0
+11516803,2023,territorial,83069,Hyères,titre,Pas de lieu unique : « Arrachage des plantes exotiques envahissantes sur le territoire de parc national de Port Cros »,v2.0
+11528572,2023,territorial,84044,Entrechaux,titre,Pas de lieu unique : « Animation de la démarche PAPI de l'Ouvèze provençale pour la période 2023-2024 »,v2.0
+11556907,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Réalisation d’une étude de faisabilité et de potentiel pour la création à titre expérimental d’un service de covoiturage d’intérêt régional » ; commune non renseignée dans la source,v2.0
+11579812,2023,territorial,13001,Aix-en-Provence,titre,Pas de lieu unique : « Arrachage des plantes exotiques envahissantes sur les aires protégées du CEN »,v2.0
+11589240,2023,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Acquisition de caméras de détection des départs de feux de forêts et de végétation » ; commune non renseignée dans la source,v2.0
+11591003,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Travaux de remplacement de 1.000 lanternes énergivores » ; commune non renseignée dans la source,v2.0
+11603591,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Sensibilisation au tri des biodéchets et équipement des ménages en composteur »,v2.0
+11605029,2023,territorial,83137,Toulon,titre,"Pas de lieu unique : « Action 0-1: assurer la réalisation coordonnée, animer la concertation et la communication autour du PAPI PCT »",v2.0
+11612682,2023,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Rénovation de l’éclairage public 2023-2024 »,v2.0
+11625957,2023,territorial,06029,Cannes,titre,Pas de lieu unique : « Soutien au développement d’un réseau de covoiturage sur le territoire de la CACPL » ; commune non renseignée dans la source,v2.0
+11627717,2023,territorial,83023,Brignoles,titre,Pas de lieu unique : « Création et aménagement des aires de covoiturage sur le territoire de la Provence verte »,v2.0
+11649838,2023,territorial,83091,Pierrefeu-du-Var,titre,Pas de lieu unique : « 0-1- Animer le PAPI Gapeau et superviser la mise en oeuvre des actions »,v2.0
+11671858,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Etude d'extension de la ZFE de la métropole Nice Côte d'Azur et monitoring environnemental » ; commune non renseignée dans la source,v2.0
+11676177,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Etude pour déployer un système de vidéoverbalisation (études) » ; commune non renseignée dans la source,v2.0
+11676334,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Création d'un guichet d'information ZFE par numéro vert » ; commune non renseignée dans la source,v2.0
+11683445,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Réseau express vélo (études et achat d’équipements) »,v2.0
+11684143,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Rénovation de l'éclairage public métropolitain » ; commune non renseignée dans la source,v2.0
+11684329,2023,territorial,84003,Apt,titre,Pas de lieu unique : « Mise en place du tri à la source des biodéchets sur le territoire du SIRTOM de la région d'Apt »,v2.0
+11685986,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Développement d'un service de covoiturage » ; commune non renseignée dans la source,v2.0
+11708312,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Guichet de la ZFE de la métropole Nice Côte d'Azur » ; commune non renseignée dans la source,v2.0
+11711661,2023,territorial,83042,Cogolin,titre,Pas de lieu unique : « Animation du PAPI - Action 0.2 Animation »,v2.0
+11712168,2023,territorial,83071,La Londe-les-Maures,titre,Pas de lieu unique : « Animer et superviser le PAPI Côtiers des Maures »,v2.0
+11713250,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Plan de protection de la biodiversité sur le térritoire de la MAMP »,v2.0
+11713931,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Reconquête de friches agricoles en zones DFCI et sylvopastoralisme » ; commune non renseignée dans la source,v2.0
+11717083,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Cartographie et évaluation de l'état de conservation des alpages prioritaires »,v2.0
+11723947,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Evaluation de la gestion de l'aire protégée du parc national des Calanques »,v2.0
+11728921,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Généralisation du tri à la source des biodéchets sur le territoire de la métropole Aix Marseille Provence »,v2.0
+11737233,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Rénovation de l’éclairage public sur l’ensemble du territoire » ; commune non renseignée dans la source,v2.0
+11826836,2023,territorial,13036,Eyragues,titre,Pas de lieu unique : « Travaux de modernisation de l'éclairage public des zones d'activité »,v2.0
+11830850,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Dispositif de surveillance des feux de forêt et de mesure des surfaces brûlées en lien direct avec le centre opérationnel départemental » ; commune non renseignée dans la source,v2.0
+11838024,2023,territorial,84035,Cavaillon,titre,Pas de lieu unique : « Etude préalable à la mise en oeuvre du tri à la source des biodéchets »,v2.0
+11838488,2023,territorial,84054,L'Isle-sur-la-Sorgue,titre,Pas de lieu unique : « Rénovation du parc de luminaires d'éclairage public intercommunal » ; commune non renseignée dans la source,v2.0
+11841588,2023,territorial,05046,Embrun,titre,Pas de lieu unique : « Action 2.2 : Dispositif de surveillance des crues et des pluies intenses » ; commune non renseignée dans la source,v2.0
+11841986,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Etude relative à la mise en place du schéma de traitement des biodéchets collectés séparément sur le périmètre du SITTOMAT »,v2.0
+11842826,2023,territorial,83027,La Cadière-d'Azur,titre,Pas de lieu unique : « Etude préalable à l'instauration d'un tri à la source des biodéchets »,v2.0
+11890823,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Programme départemental de rénovation du parc d'éclairage public des communes des Alpes-Maritimes adhérentes au SICTIAM » ; commune non renseignée dans la source,v2.0
+11969687,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Modernisation du parc d'éclairage public - Programme 2023-2025 » ; commune non renseignée dans la source,v2.0
+11970029,2023,territorial,04178,Saint-Étienne-les-Orgues,titre,"Pas de lieu unique : « Création d'une mallette pédagogique ""connaitre et protéger les chauves souris"" »",v2.0
+11970049,2023,territorial,04178,Saint-Étienne-les-Orgues,titre,Pas de lieu unique : « Création de 2 réserves naturelles régionales en faveur des chiroptères »,v2.0
+11972709,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Enlèvement d'épaves sur le littoral du département des Alpes Maritimes »,v2.0
+11973678,2023,territorial,13001,Aix-en-Provence,titre,Pas de lieu unique : « Actualisation des plans de gestions des sites du conservatoire d'espaces naturels »,v2.0
+11988617,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Luttes contre les espèces exotiques envahissantes (EEE) sur les parcs naturels départementaux »,v2.0
+11995468,2023,territorial,06088,Nice,titre,"Pas de lieu unique : « Détection précoce des départs de feux, surveillance » ; commune non renseignée dans la source",v2.0
+12004892,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Amélioration des connaissances sur les habitats des chauves-souris »,v2.0
+12011959,2023,territorial,83023,Brignoles,titre,Pas de lieu unique : « Accompagnement à la définition des zones d'accélération pour la production d'énergies renouvelables et renforcement de l’ingénierie du syndicat mixte Provence verte Verdon pour la mise en œuvre de la stratégie de transition… » ; commune non renseignée dans la source,v2.0
+12016109,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Actions en faveur du covoiturage » ; commune non renseignée dans la source,v2.0
+12062967,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Acquisition de système de surveillance (5 caméras de levée de doute) et de détection précoce (6 drones) des départs de feux pour le service départemental d’incendie et de secours des Bouches-du-Rhône (SDIS 13) » ; commune non renseignée dans la source,v2.0
+12066954,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage avec Klaxit » ; commune non renseignée dans la source,v2.0
+12109540,2023,territorial,83050,Draguignan,titre,Pas de lieu unique : « Schéma directeur intercommunal de gestion des eaux pluviales (SDIGEP) » ; commune non renseignée dans la source,v2.0
+12110346,2023,territorial,84003,Apt,titre,Pas de lieu unique : « Réhabilitation du parc d'éclairage public de la CCPAL » ; commune non renseignée dans la source,v2.0
+12116042,2023,territorial,84080,Monteux,titre,Pas de lieu unique : « Mise en place de solutions de tri à la source des biodéchets sur la communauté d’agglomération Les Sorgues du Comtat (CASC) 2023-2025 »,v2.0
+12137803,2023,territorial,84138,Valréas,titre,Pas de lieu unique : « Evolution du système d'alerte local (SDAL) et renforcement des moyens de la cellule de crise SMBVL »,v2.0
+12155121,2023,territorial,06004,Antibes,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage sur le territoire de la CASA avec Klaxit » ; commune non renseignée dans la source,v2.0
+12161642,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Opération coup de point sur l'ambroisie à épis lisse (EvEE) »,v2.0
+12194839,2023,territorial,13004,Arles,titre,"Pas de lieu unique : « Animation et pilotage de l'observatoire de l'eau, des zones humides et de la salinité »",v2.0
+12235717,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Acquisition d’un système de réception satellite afin de disposer des données rentrant dans la prévention et de la lutte contre les incendies » ; commune non renseignée dans la source,v2.0
+12244410,2023,territorial,06088,Nice,titre,"Pas de lieu unique : « PAPI Var 3 Action n° 0.1 Pilotage, coordination et suivi du PAPI Var 3 » ; commune non renseignée dans la source",v2.0
+12248938,2023,territorial,84123,Sault,titre,Pas de lieu unique : « Renforcement de la protection et défense incendie de zone locale et sécurisation des réserves en eau sur le territoire du SIAEPA de la région de Sault »,v2.0
+12252414,2023,territorial,05061,Gap,titre,"Pas de lieu unique : « Outils de surveillance, suivi scientifique et de connaissances du parc national des Ecrins »",v2.0
+12261967,2023,territorial,06088,Nice,titre,"Pas de lieu unique : « PEP SIAGNE Action n° 0.1 Pilotage, coordination et suivi du PAPI d’intention » ; commune non renseignée dans la source",v2.0
+12265149,2023,territorial,05046,Embrun,titre,Pas de lieu unique : « Entretien des systèmes d'endiguement de la CCSP » ; commune non renseignée dans la source,v2.0
+12274721,2023,territorial,04178,Saint-Étienne-les-Orgues,titre,Pas de lieu unique : « Intégration des chiroptères dans les pratiques agricoles »,v2.0
+12279169,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Acquisition de drones pour les actions de prévention des feux de forêt » ; commune non renseignée dans la source,v2.0
+12284395,2023,territorial,84003,Apt,titre,Pas de lieu unique : « Animation du PAPI Calavon »,v2.0
+12354631,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Défense extérieure contre incendie (DECI) - Travaux » ; commune non renseignée dans la source,v2.0
+12413424,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Etude de préfiguration d'une zone à faible émission mobilité sur le Grand Avignon » ; commune non renseignée dans la source,v2.0
+12505043,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Rénovation énergétique des équipements thermiques de 19 collèges (contrat performance énergétique) » ; commune non renseignée dans la source,v2.0
+12507625,2023,territorial,06099,Puget-Théniers,titre,Pas de lieu unique : « Mise en œuvre de la politique déchets-climat et transition d'Alpes d'Azur » ; commune non renseignée dans la source,v2.0
+12512203,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Reverdissement des collèges » ; commune non renseignée dans la source,v2.0
+12566529,2023,territorial,13001,Aix-en-Provence,titre,Pas de lieu unique : « Création d'une base de données sur les gites des chiroptères »,v2.0
+12586236,2023,territorial,83069,Hyères,titre,Pas de lieu unique : « Mise en oeuvre d'actions de conservation et de restauration d'espèces végétales menacées »,v2.0
+12589421,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Plan d'actions territorial - Stratégie nationale pour les aires protégées »,v2.0
+12619357,2023,territorial,13001,Aix-en-Provence,titre,Pas de lieu unique : « Animation et concertation pour la mise en place de zones de protection forte »,v2.0
+12628120,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Etude sur la conservation par translocation du Triton crêté en région Sud »,v2.0
+12676850,2023,territorial,05132,Saint-Bonnet-en-Champsaur,titre,Pas de lieu unique : « Outil de prévision/surveillance des risques et veille hydrométéorologique sur le territoire du Drac amont »,v2.0
+12731165,2023,territorial,84007,Avignon,titre,Pas de lieu unique : « Acquisition et mise en place de caméras levée de doute dans la gestion des feux de forêt » ; commune non renseignée dans la source,v2.0
+12771535,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Assistance à l'aide à la décision des projets des collectivités dans le cadre de l'axe 1 et l'axe 3 du fonds vert » ; commune non renseignée dans la source,v2.0
+12818143,2023,territorial,06069,Grasse,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage avec Klaxit sur le territoire de la communauté d'agglomération du Pays de Grasse » ; commune non renseignée dans la source,v2.0
+12840928,2023,territorial,04019,Barcelonnette,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" » ; commune non renseignée dans la source",v2.0
+13068937,2023,territorial,13004,Arles,titre,Pas de lieu unique : « Etude pour la cartographie locale de l exposition au recul du trait de côte à horizon 30 et 100 ans (loi Climat et Résilience) » ; commune non renseignée dans la source,v2.0
+13187646,2023,territorial,04209,Sisteron,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" » ; commune non renseignée dans la source",v2.0
+13310743,2023,territorial,83137,Toulon,titre,Pas de lieu unique : « Végétalisation et desimperméabilisation des cours des collèges » ; commune non renseignée dans la source,v2.0
+13443300,2023,territorial,83043,Collobrières,titre,"Pas de lieu unique : « Etablir le programme prioritaire d’intervention, incluant une étude de faisabilité contre les espèces végétales exotiques envahissantes à l’échelle du massif des Maures » ; commune non renseignée dans la source",v2.0
+13481083,2023,territorial,83043,Collobrières,titre,Pas de lieu unique : « Diagnostic de vulnérabilité du Massif des Maures » ; commune non renseignée dans la source,v2.0
+13495192,2023,territorial,06099,Puget-Théniers,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage avec Klaxit » ; commune non renseignée dans la source,v2.0
+13506679,2023,territorial,13055,Marseille,titre,Pas de lieu unique : « Schéma directeur départemental pour l'hydrauliques agricole dans les Bouches-du-Rhône » ; commune non renseignée dans la source,v2.0
+14179447,2023,territorial,06088,Nice,titre,"Pas de lieu unique : « Détection précoce des départs de feux de forêt, surveillance » ; commune non renseignée dans la source",v2.0
+14194550,2023,territorial,06088,Nice,titre,Pas de lieu unique : « Installation de citernes et retenues collinaires DFCI » ; commune non renseignée dans la source,v2.0
+14500893,2023,territorial,04070,Digne-les-Bains,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" » ; commune non renseignée dans la source",v2.0
+14708813,2023,territorial,05007,Arvieux,titre,Pas de lieu unique : « Poste d’animateur de la transition écologique et de l’adaptation au changement climatique »,v2.0
+14973525,2023,territorial,05061,Gap,titre,Pas de lieu unique : « Renforcements d'équipes en ingénierie et en conseil à destination des collectivités »,v2.0
+15107445,2023,territorial,04112,Manosque,titre,"Pas de lieu unique : « Appui au recrutement d’un chargé de mission ""Village d'avenir 04"" » ; commune non renseignée dans la source",v2.0
+11479627,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Acquisition de véhicules de patrouilles préventives armées CCF léger »,v2.0
+11579050,2024,territorial,83086,Le Muy,titre,"Pas de lieu unique : « Detection précoce des départs de feux,surveillance »",v2.0
+11799403,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « Déploiement de la collecte séparée des biodéchets sur le territoire MTPM »,v2.0
+12021791,2024,territorial,84138,Valréas,titre,Pas de lieu unique : « Mise en œuvre d'un modèle hydraulique et d'un modèle pluie/débit sur le bassin versant du Lez »,v2.0
+12138996,2024,territorial,84080,Monteux,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage avec BlablaCar Daily »,v2.0
+12143091,2024,territorial,84138,Valréas,titre,Pas de lieu unique : « Animation du Programme d'Actions de Prévention des Inondations du Lez »,v2.0
+12156069,2024,territorial,84138,Valréas,titre,Pas de lieu unique : « Plan de communication sur le risque et actions de sensibilisation »,v2.0
+12162346,2024,territorial,84138,Valréas,titre,Pas de lieu unique : « Financement des études de danger des systèmes d'endiguement »,v2.0
+12505159,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « Création d'un outil SIG renforçant la réalisation des obligations légales de débroussaillement du Département du Var »,v2.0
+12854014,2024,territorial,83118,Saint-Raphaël,titre,Pas de lieu unique : « Incitation à la pratique du covoiturage sur le territoire d'Estérel Côte d'Azur Agglomération »,v2.0
+12936191,2024,territorial,04149,Peyruis,titre,Pas de lieu unique : « Développement complémentaire du compostage de proximité pour la CCJLVD et la CCPFML (04) »,v2.0
+13182676,2024,territorial,84031,Carpentras,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage avec Klaxit »,v2.0
+13322674,2024,territorial,84007,Avignon,titre,Pas de lieu unique : « Plan intercommunal de sauvegarde (PICS) du Grand Avignon »,v2.0
+13407621,2024,territorial,84132,Le Thor,titre,Pas de lieu unique : « Adaptation des territoires vauclusiens aux risques d'incendies de forêt et de végétation ; programme pluriannuel de travaux et d'actions de prévention »,v2.0
+13489850,2024,territorial,04112,Manosque,titre,Pas de lieu unique : « Co-voiturage en DLVAgglo »,v2.0
+13733283,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Réalisation d’une analyse régionale des continuités écologiques dans la perspective de résorption de points noirs et de renaturation d’espaces à enjeux écologiques. »,v2.0
+13772090,2024,territorial,83145,Varages,titre,Pas de lieu unique : « Covoiturage en Provence Verdon »,v2.0
+14209220,2024,territorial,06088,Nice,titre,Pas de lieu unique : « PEP SIAGNE 6.2: Définition du programme d’aménagement prioritaire pour la réduction du risque inondation et la restauration des fonctionnalités naturelles des sous-bassins de la Frayère et de la Mourachonne »,v2.0
+14268095,2024,territorial,13041,Gardanne,titre,Pas de lieu unique : « Application prévention feux de forêts : Action prévention »,v2.0
+14384206,2024,territorial,83027,La Cadière-d'Azur,titre,Pas de lieu unique : « Déploiement du tri à la source des biodéchets sur le territoire de la CASSB (83) »,v2.0
+14665234,2024,territorial,84138,Valréas,titre,Pas de lieu unique : « Déploiement du tri à la source des biodéchets sur le territoire de la CCEPPG »,v2.0
+14998683,2024,territorial,04112,Manosque,titre,Pas de lieu unique : « Accompagnement du milieu économique à la transition énergétique et écologique »,v2.0
+15125930,2024,territorial,83091,Pierrefeu-du-Var,titre,Pas de lieu unique : « Animer le PAPI Gapeau et superviser la mise en oeuvre des actions-Année 2024 »,v2.0
+15198502,2024,territorial,04112,Manosque,titre,Pas de lieu unique : « Phase complémentaire de déploiement du tri à la source des biodéchets sur le territoire de DLVA »,v2.0
+15441612,2024,territorial,04135,Moustiers-Sainte-Marie,titre,Pas de lieu unique : « Animation du PAPI Verdon Année 2024 »,v2.0
+15739329,2024,territorial,05065,Guillestre,titre,"Pas de lieu unique : « Mise en place d'une solution d'autostop organisé avec points d'arrêts physiques, accompagnée d'une plateforme de covoiturage »",v2.0
+15751400,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « ETUDE D'OPPORTUNITE FONCIERE DE PARCS-RELAIS »,v2.0
+15807704,2024,territorial,84123,Sault,titre,Pas de lieu unique : « Accompagnement complémentaire au tri à la source et à la valorisation des biodéchets sur le territoire de la CCVS »,v2.0
+15896561,2024,territorial,83050,Draguignan,titre,Pas de lieu unique : « Définition du document cadre sur les projets photovoltaïques au sol – relatif à la Loi sur l’accélération des EnR »,v2.0
+15904873,2024,territorial,06088,Nice,titre,"Pas de lieu unique : « PEP/PAPI SIAGNE Action n° 0.1 Pilotage, coordination et suivi du PAPI d’intention - Année 4 (2024) »",v2.0
+15936689,2024,territorial,83118,Saint-Raphaël,titre,"Pas de lieu unique : « Réalisation d’une étude complémentaire de définition des travaux sur les sous-bassins versants du Pédégal, Valescure et Garonne -Phase 2- action 44 B du PAPI de l’Argens »",v2.0
+15966166,2024,territorial,83073,Le Luc,titre,Pas de lieu unique : « Élaborer un schéma des mobilités actives à l'échelle de la Communauté de Communes Coeur du Var »,v2.0
+16005424,2024,territorial,84044,Entrechaux,titre,Pas de lieu unique : « Animation et coordination de la compétence GEMAPI à l’échelle du bassin versant de l’Ouvèze provençale la période 2024-2025 »,v2.0
+16141565,2024,territorial,06088,Nice,titre,Pas de lieu unique : « PEP/PAPI SIAGNE 6.1 : Définition du programme d’aménagement prioritaire du val de Siagne pour la réduction des inondations et la restauration des fonctionnalités naturelles des milieux aquatiques »,v2.0
+16142296,2024,territorial,05046,Embrun,titre,Pas de lieu unique : « Etude de solutions de mobilité pour les communes de la CCSP non desservies par des lignes régulières à l'année »,v2.0
+16158207,2024,territorial,83050,Draguignan,titre,Pas de lieu unique : « Mise en place d’un réseau d’acteurs sur la thématique de l’économie de l’eau en agriculture. »,v2.0
+16273180,2024,territorial,06004,Antibes,titre,Pas de lieu unique : « Incitations financières à la pratique du covoiturage sur le territoire de la CASA avec Comuto »,v2.0
+16332039,2024,territorial,05108,Puy-Saint-Eusèbe,titre,Pas de lieu unique : « Mise aux normes et performances énergétiques sur le parc éclairage public des 15 communes membres du syndicat »,v2.0
+16345727,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Aménagements de véhicules dévidoirs »,v2.0
+16395987,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « Animation du PAPI PCT et coordination de la mise en œuvre des opérations (année 1-2024) »,v2.0
+16396553,2024,territorial,83137,Toulon,titre,Pas de lieu unique : « MAILLAGE DU TERRITOIRE PAR DES CAPTEURS PLUVIOMETRIQUES EN TEMPS REEL »,v2.0
+16398976,2024,territorial,04209,Sisteron,titre,Pas de lieu unique : « Mise en oeuvre et animation du PCAET »,v2.0
+16443847,2024,territorial,84129,Sorgues,titre,Pas de lieu unique : « Accélérer la rénovation du parc éclairage public en Vaucluse en 2024 »,v2.0
+16555919,2024,territorial,83042,Cogolin,titre,Pas de lieu unique : « ANIMATION DU PAPI - ACTION 0.2 Animation »,v2.0
+16584411,2024,territorial,83145,Varages,titre,Pas de lieu unique : « Elaboration d'un Plan de Mobilité Simplifié (PDMS) »,v2.0
+16669855,2024,territorial,84132,Le Thor,titre,Pas de lieu unique : « Adaptation des territoires vauclusiens aux risques d'incendies de forêt et de végétation ; programme de travaux Massif des Monts de Vaucluse »,v2.0
+16673559,2024,territorial,84132,Le Thor,titre,Pas de lieu unique : « Adaptation des territoires vauclusiens aux risques d'incendies de forêt et de végétation ; Diagnostic des OLD linéaires des communes et des zones de friches »,v2.0
+16685141,2024,territorial,84035,Cavaillon,titre,Pas de lieu unique : « Développement du covoiturage sur le territoire de LMV »,v2.0
+16706496,2024,territorial,05132,Saint-Bonnet-en-Champsaur,titre,Pas de lieu unique : « Déploiement de solutions de tri à la source des biodéchets sur le territoire de la CCCV (05) »,v2.0
+16712789,2024,territorial,05065,Guillestre,titre,Pas de lieu unique : « Elaboration d'un plan de mobilité simplifié »,v2.0
+16763046,2024,territorial,83090,Ollioules,titre,Pas de lieu unique : « accélérer la transition écologique dans les territoires du Var par une offre en ingénierie amplifiée »,v2.0
+16784086,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Poursuite du service Lecovoiturage Volet 7 »,v2.0
+16788014,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Poursuite du service Lecovoiturage Volet 8 »,v2.0
+16916962,2024,territorial,05040,Chorges,titre,Pas de lieu unique : « Mise en œuvre du schéma directeur d'aménagement lumière sur les communes adhérentes à la compétence éclairage public de Territoire d'énergie Hautes Alpes »,v2.0
+16988584,2024,territorial,84044,Entrechaux,titre,Pas de lieu unique : « Travaux d’entretien de la végétation des systèmes d’endiguement - Visites Techniques Approfondies post-crue des ouvrages de protection du système d’endiguement de classe B de l’Ouvèze »,v2.0
+17041924,2024,territorial,06029,Cannes,titre,Pas de lieu unique : « SOUTIEN AU DEVELOPPEMENT D’UN RESEAU DE COVOITURAGE SUR LE TERRITOIRE DE LA C.A.C.P.L. »,v2.0
+17060303,2024,territorial,84133,La Tour-d'Aigues,titre,Pas de lieu unique : « Déploiement du covoiturage »,v2.0
+17223554,2024,territorial,06088,Nice,titre,"Pas de lieu unique : « PAPI VAR 3 Action n° 0.1 Pilotage, coordination et suivi du PAPI Var 3 - Année 2024 »",v2.0
+17245092,2024,territorial,04209,Sisteron,titre,Pas de lieu unique : « RENOVATION ET TRANSFORMATION ECOLOGIQUE DU PARC D'ECLAIRAGE PUBLIC »,v2.0
+17270693,2024,territorial,84137,Vaison-la-Romaine,titre,"Pas de lieu unique : « Covoiturons ensemble de façon solidaire, tous les jours et à tout âge ! »",v2.0
+17476331,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Subvention Travaux vigies 2024 »,v2.0
+17672867,2024,territorial,84035,Cavaillon,titre,Pas de lieu unique : « Mise en œuvre du tri à la source et de la valorisation des biodéchets sur le territoire de LMVA »,v2.0
+17752625,2024,territorial,13001,Aix-en-Provence,titre,Pas de lieu unique : « Définition du document cadre pour les installations photovoltaïques au sol dans les Bouches-du-Rhône relatif à la Loi sur l’accélération des EnR »,v2.0
+17781520,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Elaboration d’un schéma régional des aires et points d’arrêt de covoiturage »,v2.0
+17917362,2024,territorial,84054,L'Isle-sur-la-Sorgue,titre,Pas de lieu unique : « Mise en place d'une collecte séparée des biodéchets sur le territoire de la CCPSMV »,v2.0
+18039835,2024,territorial,05061,Gap,titre,Pas de lieu unique : « Mise en place du tri à la source des biodéchets sur le territoire de la CAGTD (05) »,v2.0
+18081546,2024,territorial,06019,Blausasc,titre,Pas de lieu unique : « Mise en place d'un dispositif de tri à la source des biodéchets »,v2.0
+18252648,2024,territorial,83093,Plan-d'Aups-Sainte-Baume,titre,Pas de lieu unique : « Renaturation des villes et villages de la Sainte-Baume »,v2.0
+18255511,2024,territorial,05179,Veynes,titre,Pas de lieu unique : « Recrutement d'un chargé de projet mobilités sur 2 ans »,v2.0
+18454452,2024,territorial,04209,Sisteron,titre,Pas de lieu unique : « Dernière phase de déploiement du tri à la source des biodéchets sur le territoire de la CCSB (04) »,v2.0
+18504340,2024,territorial,84007,Avignon,titre,Pas de lieu unique : « Renforcement de la politique de gestion des biodéchets sur le territoire de la COGA »,v2.0
+18836094,2024,territorial,04019,Barcelonnette,titre,Pas de lieu unique : « Phase II du déploiement du tri à la source des biodéchets sur le territoire de la CCVUSP »,v2.0
+18915478,2024,territorial,13055,Marseille,titre,Pas de lieu unique : « Déploiement et animation du réseau de l'accompagnement des territoires sur la biodiversité et appui au montage de projets »,v2.0
+19176802,2024,territorial,05061,Gap,titre,Pas de lieu unique : « DEFINITION DU DOCUMENT CADRE PHOTOVOLTAÏQUE AU SOL »,v2.0
+19236327,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Acquisition d’un drone multifonctions pour les opérations de secours et de planification »,v2.0
+19254986,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Acquisition de caméra de détection des départs de feux de forêts et de végétation »,v2.0
+19333851,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Des dispositifs vertueux et inédits visant à proscrire l’usage de l’eau potable lors des reconditionnements des véhicules de lutte et lors de la réalisation d’exercices en caserne »,v2.0
+19339471,2024,territorial,04173,Saint-André-les-Alpes,titre,Pas de lieu unique : « Déploiement et animation d'un service de mobilité »,v2.0
+19601703,2024,territorial,04173,Saint-André-les-Alpes,titre,Pas de lieu unique : « accompagnement en ingénierie de communes rurales labellisées Village d'avenir et engagées dans un projet communal d'aménagement global et structurant »,v2.0
+19646616,2024,territorial,13004,Arles,titre,Pas de lieu unique : « Réflexion autour des conséquences du changement climatique sur la Camargue et notamment sur le niveau de salinité »,v2.0
+19744838,2024,territorial,84133,La Tour-d'Aigues,titre,Pas de lieu unique : « Réalisation du Plan Intercommunal de Sauvegarde de la Communauté de Communes Sud Luberon »,v2.0
+19770019,2024,territorial,13004,Arles,titre,"Pas de lieu unique : « Feuille de route ""Construire l'avenir de la Camargue avec le sel ?"" - Développement de solution d’intégration de données facilitant l’alimentation de la BDD du SIT Eau de façon durable »",v2.0
+19878706,2024,territorial,13100,Saint-Rémy-de-Provence,titre,Pas de lieu unique : « Dispositif de gratification du covoiturage sur le territoire intercommunal de la CCVBA »,v2.0
+19912850,2024,territorial,04135,Moustiers-Sainte-Marie,titre,Pas de lieu unique : « Travaux d’urgence sur le bassin du haut-Verdon suite à la crue des 1er et 2 décembre 2023 »,v2.0
+20094525,2024,territorial,83055,Fayence,titre,Pas de lieu unique : « Élaboration du Plan de Mobilité Simplifié (PDMS) du Pays de Fayence »,v2.0
+20229848,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Formation et entrainement des élus à la gestion de crise »,v2.0
+20384421,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Financement du poste de chargé de mission Villages d'avenir - Année 2 »,v2.0
+20450575,2024,territorial,05023,Briançon,titre,Pas de lieu unique : « Installation de 3 stations de mesures sur la Guisane et la Romanche et frais de fonctionnement sur 2 ans »,v2.0
+21524268,2024,territorial,04173,Saint-André-les-Alpes,titre,Pas de lieu unique : « Chargé de mission Village d'Avenir »,v2.0
+21540402,2024,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Demande de renfort en ingénierie pour la mise en œuvre du programme “ Villages d'Avenir ” »,v2.0
+14903684,2025,territorial,06088,Nice,titre,Pas de lieu unique : « Travaux relatifs aux plans de prévention des risques naturels prévisibles d'incendies de forêt (PPRIF) 2025 »,v2.0
+20196975,2025,territorial,04019,Barcelonnette,titre,Pas de lieu unique : « Service de mobilité fine en Ubaye »,v2.0
+20251313,2025,territorial,06088,Nice,titre,Pas de lieu unique : « Développement du covoiturage sur le territoire »,v2.0
+20657421,2025,territorial,05023,Briançon,titre,Pas de lieu unique : « Mise en place d’un service de location de vélos électriques longue durée »,v2.0
+20901326,2025,territorial,04070,Digne-les-Bains,titre,Pas de lieu unique : « Mise en place d’un service de covoiturage incitatif sur le territoire de Provence Alpes Agglomération »,v2.0
+21353740,2025,territorial,83042,Cogolin,titre,Pas de lieu unique : « Elaboration de la carte locale d'exposition au recul du trait de côte pour les 9 communes littorales du territoire »,v2.0
+21383213,2025,territorial,83091,Pierrefeu-du-Var,titre,Pas de lieu unique : « ACTION 0.1 PAPI - ANNEE 2025- Animer le PAPI Gapeau et superviser la mise en œuvre des actions »,v2.0
+21466681,2025,territorial,83023,Brignoles,titre,Pas de lieu unique : « Appui à l’animation de la stratégie de transition énergétique du territoire Provence Verte Verdon et à la mise en œuvre de son programme d’actions »,v2.0
+21539022,2025,territorial,04135,Moustiers-Sainte-Marie,titre,Pas de lieu unique : « Animation du PAPI Verdon Année 2025 »,v2.0
+23048158,2025,territorial,84044,Entrechaux,titre,Pas de lieu unique : « Animation et coordination de la compétence GEMAPI à l’échelle du bassin versant de l’Ouvèze provençale la période 2025-2026 »,v2.0
+23279338,2025,territorial,83071,La Londe-les-Maures,titre,Pas de lieu unique : « Elaboration des cartes locales d'exposition au recul du trait de côte des communes du littoral communautaire de la CCMPM »,v2.0
+24541198,2025,territorial,05061,Gap,titre,Pas de lieu unique : « Chargé.e de mission dans le cadre du renfort à la mise en œuvre du plan d'actions des Assises de l'eau »,v2.0
+24543621,2025,territorial,05061,Gap,titre,Pas de lieu unique : « Étude d’opportunité relative à la création d’une structure de portage foncier/immobilier dédiée à des projets d’habitat sur le territoire du Département des Hautes-Alpes »,v2.0
+24684808,2025,territorial,83137,Toulon,titre,Pas de lieu unique : « Animation du PAPI PCT et coordination de la mise en œuvre des opérations (année 2- 2025) »,v2.0
+25221093,2025,territorial,84007,Avignon,titre,Pas de lieu unique : « Collaboration pour un logement économe et sain »,v2.0
+25659109,2025,territorial,04209,Sisteron,titre,Pas de lieu unique : « OFFRE D’INGENIERIE AUX COMMUNES HABITAT/LOGEMENT »,v2.0
+27445459,2025,territorial,83043,Collobrières,titre,Pas de lieu unique : « Projet de résilience agroécologique et économique du Massif des Maures 2026-2028. »,v2.0
+27587654,2025,territorial,05023,Briançon,titre,Pas de lieu unique : « Adaptation du plan de mobilité simplifié de la communauté de communes du Briançonnais aux enjeux induits par les JOP 2030 »,v2.0

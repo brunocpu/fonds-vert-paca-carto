@@ -1,0 +1,11 @@
+# Fichiers générés par la chaîne de traitement : fins de ligne LF sur toutes les plateformes, afin que
+# la régénération produise des fichiers identiques sous Windows et sous Linux (contrôle de l'intégration continue)
+data.js text eol=lf linguist-generated
+sources.html text eol=lf linguist-generated
+data/paca_*_map_data.json text eol=lf linguist-generated
+data/registre_localisation.csv text eol=lf linguist-generated
+data/*.json text eol=lf
+data/*.geojson text eol=lf
+
+# Extraits régionaux des fichiers sources du ministère (extraire_sources.py) : sans comparaison textuelle
+data/fonds_vert_*_source.csv -diff linguist-vendored

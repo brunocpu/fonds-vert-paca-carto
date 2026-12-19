@@ -1,0 +1,5303 @@
+[
+  {
+    "code": "13055",
+    "commune": "Marseille",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 15122827.95,
+    "count": 18,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Recyclage de la friche industrielle - Lyon 4 5 6",
+        "montant": 2779082.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "ETAB PUBLIC AMENAGEMENT EUROMEDITERRANEE",
+        "siren": "404132292",
+        "dossier": "23413328",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Rénovation globale du Groupe scolaire la Rouguière",
+        "montant": 2000000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MARSEILLE",
+        "siren": "211300553",
+        "dossier": "17890766",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Rénovation des écoles, volet du plan Marseille en Grand",
+        "montant": 1800000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "SOCIETE PUBLIQUE DES ECOLES MARSEILLAISES",
+        "siren": "200097673",
+        "dossier": "24839596",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Volet école du plan Marseille en Grand",
+        "montant": 1700000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "SOCIETE PUBLIQUE DES ECOLES MARSEILLAISES",
+        "siren": "200097673",
+        "dossier": "24670872",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Rénovation des écoles, volet du plan Marseille en Grand",
+        "montant": 1700000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "SOCIETE PUBLIQUE DES ECOLES MARSEILLAISES",
+        "siren": "200097673",
+        "dossier": "24901270",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Médiathèque Loubon - Pôle de cultures et de pratiques artisitiques citoyennes",
+        "montant": 1500000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE MARSEILLE",
+        "siren": "211300553",
+        "dossier": "23217326",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Place de la Providence",
+        "montant": 863608.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "SOCIETE LOCALE D'EQUIPEMENT ET D'AMENAGEMENT DE L'AIRE METROPOLITAINE (AIX-MARSEILLE-PROVENCE)",
+        "siren": "524460888",
+        "dossier": "24299699",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Sollicitation de l'aide aux maires bâtisseurs - Programmation prévisionnelle de 423 logements sociaux PLAI ou PLUS en acquisition-amélioration",
+        "montant": 708000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE MARSEILLE",
+        "siren": "211300553",
+        "dossier": "26275983",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "ZAC ST LOUIS - RECYCLAGE DE TROIS PARCELLES EN FRICHE SUR L'EMPLACEMENT DES ANCIENS ABATTOIRS DE LA VILLE DE MARSEILLE",
+        "montant": 572000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "SOCIETE LOCALE D'EQUIPEMENT ET D'AMENAGEMENT DE L'AIRE METROPOLITAINE (AIX-MARSEILLE-PROVENCE)",
+        "siren": "524460888",
+        "dossier": "23968414",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Renaturation du jardin zoologique du parc Longchamp",
+        "montant": 466400.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE MARSEILLE",
+        "siren": "211300553",
+        "dossier": "23721112",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Le projet \"Ambition Logements\" du Ministère des Armées prévoit la construction de 11 logements neufs à Marseille, combinant besoins résidentiels, approche environnementale avancée, et soutien étatique pour assurer sa viabilité économique",
+        "montant": 250000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "NOVE",
+        "siren": "907451918",
+        "dossier": "21038405",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Revalorisation d’une friche en un immeuble collectif urbain, personnalisable, évolutif et responsable.",
+        "montant": 200000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "ORGANISME FONCIER SOLIDAIRE PROCIVIS SUD (OFS PROCIVIS SUD)",
+        "siren": "910134311",
+        "dossier": "23038715",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "OIN Euroméditerranée Marseille",
+        "montant": 192000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "ETAB PUBLIC AMENAGEMENT EUROMEDITERRANEE",
+        "siren": "404132292",
+        "dossier": "26387349",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Re-Tex Sud met en place un écosystème intégré et une chaîne de valeur complète et circulaire à Aix-Marseille Métropole, en réutilisant, recyclant et revalorisant les textiles en fin de vie. Nous transformons ces matériaux en nouveaux produits de haute qualité, réduisant ainsi les déchets et créant des solutions innovantes et en proposant un service clé en main aux entreprises concernées.",
+        "montant": 146553.95,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "13 A'TIPIK",
+        "siren": "538666215",
+        "dossier": "18493645",
+        "loc": "siege",
+        "motif": "siege"
+      },
+      {
+        "nom": "Désimperméabilisation du Parc Chanot",
+        "montant": 103684.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "MARSEILLE EVENTS",
+        "siren": "938861895",
+        "dossier": "24381359",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Vigie sur le mont Carpiagne - Mise en place d'un dispositif de surveillance DFCI et d'autonomie énergétique",
+        "montant": 56000.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "METROPOLE D'AIX-MARSEILLE-PROVENCE",
+        "siren": "200054807",
+        "dossier": "24298793",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Gestion durable et efficiente des mouillages de plongée et de plaisance",
+        "montant": 48000.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "COMMUNE DE MARSEILLE",
+        "siren": "211300553",
+        "dossier": "24263130",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Etude des exutoires pluviaux de la Côte Bleue du Rove à Martigues",
+        "montant": 37500.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "METROPOLE D'AIX-MARSEILLE-PROVENCE",
+        "siren": "200054807",
+        "dossier": "23981315",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.2803,
+    "lng": 5.3806,
+    "population": 886040
+  },
+  {
+    "code": "13047",
+    "commune": "Istres",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 3500000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation et réaménagement d'un site industriel aéronautique",
+        "montant": 3500000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "POLE AERONAUTIQUE ISTRES - ETANG DE BERRE",
+        "siren": "813190303",
+        "dossier": "24583810",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.5455,
+    "lng": 4.9477,
+    "population": 44292
+  },
+  {
+    "code": "06088",
+    "commune": "Nice",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 3158474.0,
+    "count": 5,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Travaux relatifs aux plans de prévention des risques naturels prévisibles d'incendies de forêt (PPRIF) 2025",
+        "montant": 2500000.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "METROPOLE NICE COTE D AZUR",
+        "siren": "200030195",
+        "dossier": "14903684",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Agrandissement de l'EcoParc - Plaine du Var",
+        "montant": 335307.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE NICE",
+        "siren": "210600888",
+        "dossier": "19205527",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "BASE DE VIE SENTINELLE PLAINE DU VAR - REHABILITATION VESTIARE SUD & ANCIEN CENTRE FORMATION OGC NICE",
+        "montant": 229167.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE NICE",
+        "siren": "210600888",
+        "dossier": "24052032",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Développement du covoiturage sur le territoire",
+        "montant": 70000.0,
+        "demarche_short": "Covoiturage",
+        "beneficiaire": "METROPOLE NICE COTE D AZUR",
+        "siren": "200030195",
+        "dossier": "20251313",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Programmation de 3 opérations pour un total de 75 logements dont 32 logements sociaux PLAI - PLUS en acquisition-amélioration",
+        "montant": 24000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE NICE",
+        "siren": "210600888",
+        "dossier": "26119870",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7032,
+    "lng": 7.2528,
+    "population": 357737
+  },
+  {
+    "code": "04070",
+    "commune": "Digne-les-Bains",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 2228377.0,
+    "count": 3,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Ilot Pied de Ville / Curaterie (RHI / THIRORI) et Axe médiéval sud (requalification des espaces publics)",
+        "montant": 2131561.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE DIGNE LES BAINS",
+        "siren": "210400701",
+        "dossier": "23273959",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Création d'un parc de logements locatifs sociaux / Ilot Pied de Ville Curaterie",
+        "montant": 80000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE DIGNE LES BAINS",
+        "siren": "210400701",
+        "dossier": "26449198",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Mise en place d’un service de covoiturage incitatif sur le territoire de Provence Alpes Agglomération",
+        "montant": 16816.0,
+        "demarche_short": "Covoiturage",
+        "beneficiaire": "CA PROVENCE-ALPES-AGGLOMERATION",
+        "siren": "200067437",
+        "dossier": "20901326",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 44.0954,
+    "lng": 6.2495,
+    "population": 17979
+  },
+  {
+    "code": "06029",
+    "commune": "Cannes",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 1831772.0,
+    "count": 5,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "REQUALIFICATION DE LA FRICHE PICOLO",
+        "montant": 1094927.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNAUTE D'AGGLOMERATION CANNES PAYS DE LERINS",
+        "siren": "200039915",
+        "dossier": "18249483",
+        "loc": "commune",
+        "motif": "source_en_ligne"
+      },
+      {
+        "nom": "Action 6-3 PAPI Cannes Lérins \"Travaux d'aménagement d'un ouvrage de rétention au lieu-dit Carimaï\"",
+        "montant": 570000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE D'AGGLOMERATION CANNES PAYS DE LERINS",
+        "siren": "200039915",
+        "dossier": "16729834",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Suivi et de prévision de la qualité de l’eau en baie de Cannes",
+        "montant": 69720.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "COMMUNAUTE D'AGGLOMERATION CANNES PAYS DE LERINS",
+        "siren": "200039915",
+        "dossier": "23912506",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Plan fraîcheur dans les écoles : l'école Bocca Verrerie",
+        "montant": 53125.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE CANNES",
+        "siren": "210600292",
+        "dossier": "21533602",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Création de 11 logements sociaux en PLAI/ PLUS en acquisition-amélioration sur le quartier Prado république",
+        "montant": 44000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE CANNES",
+        "siren": "210600292",
+        "dossier": "26284349",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5454,
+    "lng": 7.0152,
+    "population": 74350
+  },
+  {
+    "code": "06069",
+    "commune": "Grasse",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 1700597.0,
+    "count": 4,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation de 2 anciennes maison de retrait ayant arrêté leur activité en 2013",
+        "montant": 800000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "3F SUD SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+        "siren": "415750868",
+        "dossier": "24355832",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "Restructuration d’un parking totalement imperméabilisé en jardin de pluie",
+        "montant": 572597.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "CA DU PAYS DE GRASSE",
+        "siren": "200039857",
+        "dossier": "15306438",
+        "loc": "commune",
+        "motif": "source_en_ligne"
+      },
+      {
+        "nom": "Projet Machine à laver MAL16",
+        "montant": 300000.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "TOURNAIRE SA",
+        "siren": "415550110",
+        "dossier": "24155084",
+        "loc": "siege",
+        "motif": "siege"
+      },
+      {
+        "nom": "Opération en acquisition-amélioration de 7 logements PLUS",
+        "montant": 28000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE GRASSE",
+        "siren": "210600698",
+        "dossier": "26283916",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.656,
+    "lng": 6.937,
+    "population": 50970
+  },
+  {
+    "code": "83050",
+    "commune": "Draguignan",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 1544956.0,
+    "count": 5,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Action 52B-1 du PAPI Complet de l'Argens et des Côtiers de l'Estérel",
+        "montant": 894270.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNE DE DRAGUIGNAN",
+        "siren": "218300507",
+        "dossier": "11856937",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Création d'un batiment tertiaire à vocation médicale",
+        "montant": 290746.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "SA ECO MIXTE CONSTRUCTION DRAGUIGNAN",
+        "siren": "722850229",
+        "dossier": "24153169",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "PROGRAMMATION DE 4 OPERATIONS POUR UN TOTAL DE 236 LOGEMENTS (DONT 42 LOGEMENTS PLAI, 47 logements plus et 3 logements PLS)",
+        "montant": 128000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE DRAGUIGNAN",
+        "siren": "218300507",
+        "dossier": "27028664",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Mise en place de systèmes de suivi hydrologique et d'équipements de mise en vigilance inondation/ruissellement",
+        "montant": 125000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNE DE DRAGUIGNAN",
+        "siren": "218300507",
+        "dossier": "25277504",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Renaturation de la cour du Collège Jean Rostand à Draguignan",
+        "montant": 106940.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "DEPARTEMENT DU VAR",
+        "siren": "228300018",
+        "dossier": "25435336",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.5346,
+    "lng": 6.4651,
+    "population": 40826
+  },
+  {
+    "code": "83126",
+    "commune": "La Seyne-sur-Mer",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 1416604.5,
+    "count": 3,
+    "demarche_short": "Zones à faibles émissions (ZFE)",
+    "projets": [
+      {
+        "nom": "Connexion électrique des navires de commerce à quai sur le môle nord et sud",
+        "montant": 1000000.0,
+        "demarche_short": "Zones à faibles émissions (ZFE)",
+        "beneficiaire": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+        "siren": "248300543",
+        "dossier": "23732435",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "Programmation de 3 opérations pour un total de 216 logements dont     PLAI, 14 PLAI ADAPTÉ,",
+        "montant": 264000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE LA SEYNE SUR MER",
+        "siren": "218301265",
+        "dossier": "26859884",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "RENOVATION ENERGETIQUE DU GROUPE SCOLAIRE MALSERT / DE PIERREPONT",
+        "montant": 152604.5,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LA SEYNE SUR MER",
+        "siren": "218301265",
+        "dossier": "19781115",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.0837,
+    "lng": 5.8789,
+    "population": 63732
+  },
+  {
+    "code": "83137",
+    "commune": "Toulon",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 1376928.0,
+    "count": 5,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Demande de soutien financier auprès de l’Etat dans le cadre du dispositif Fonds Vert venant en aide aux maires bâtisseurs",
+        "montant": 868000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE TOULON",
+        "siren": "218301372",
+        "dossier": "26891719",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Plan de reconquête agricole varois",
+        "montant": 419824.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "CHAMBRE DEP D AGRICULTURE DU VAR",
+        "siren": "188300024",
+        "dossier": "25138013",
+        "loc": "siege",
+        "motif": "territorial"
+      },
+      {
+        "nom": "APPROVISIONNEMENT LOCAL DE LA RESTAURATION COLLECTIVE DANS LE VAR : appui à l’animation de la feuille de route départementale et préfiguration opérationnelle d’une plateforme d’approvisionnement",
+        "montant": 44800.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "AGENCE URBANISME AIRE TOULONNAISE",
+        "siren": "451476899",
+        "dossier": "25940891",
+        "loc": "siege",
+        "motif": "territorial"
+      },
+      {
+        "nom": "Animation du PAPI PCT et coordination de la mise en œuvre des opérations (année 2- 2025)",
+        "montant": 26000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+        "siren": "248300543",
+        "dossier": "24684808",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "APPROVISIONNEMENT LOCAL DE LA RESTAURATION COLLECTIVE DANS LE VAR Appui à l’animation de la feuille de route départementale et préfiguration opérationnelle d’une plateforme d’approvisionnement",
+        "montant": 18304.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "CHAMBRE DEP D AGRICULTURE DU VAR",
+        "siren": "188300024",
+        "dossier": "25962935",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.1364,
+    "lng": 5.9334,
+    "population": 179116
+  },
+  {
+    "code": "04112",
+    "commune": "Manosque",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 1300000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "NPNRU ARC SERRETS-PLANTIERS-ALIZIERS - COEUR DE PROJET ALICANTE-PLANTIERS",
+        "montant": 1300000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "DURANCE LUBERON VERDON AGGLOMERATION",
+        "siren": "200034700",
+        "dossier": "23615307",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.8293,
+    "lng": 5.7896,
+    "population": 22718
+  },
+  {
+    "code": "13103",
+    "commune": "Salon-de-Provence",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 1284469.0,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation du centre nautique municipal en faveur des économies en eau",
+        "montant": 1164469.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE SALON DE PROVENCE",
+        "siren": "211301031",
+        "dossier": "23229402",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "ADAMAL / projet Rose des vents : aménagement d'un hôtel en 20 logements de pension de famille et 10 logements sociaux en résidence sociale, tous financés par le PLAI",
+        "montant": 120000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SALON DE PROVENCE",
+        "siren": "211301031",
+        "dossier": "26371890",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.643,
+    "lng": 5.049,
+    "population": 44194
+  },
+  {
+    "code": "06094",
+    "commune": "Péone",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 1102541.96,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation bâtiment communal le Depéri",
+        "montant": 1102541.96,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE PEONE",
+        "siren": "210600946",
+        "dossier": "24385987",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1333,
+    "lng": 6.925,
+    "population": 1094
+  },
+  {
+    "code": "13063",
+    "commune": "Miramas",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 1100000.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "REHABILITATION ET RENOVATION ENERGETIQUE DU GROUPE SCOLAIRE LA CARRAIRE",
+        "montant": 1100000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MIRAMAS",
+        "siren": "211300637",
+        "dossier": "24779874",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5841,
+    "lng": 5.0148,
+    "population": 26203
+  },
+  {
+    "code": "84129",
+    "commune": "Sorgues",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 1047685.0,
+    "count": 5,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Opération d'acquisition-amélioration \"LE PARADOU\"  en centre ancien de SORGUES",
+        "montant": 306454.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "SOCIETE D'ECONOMIE MIXTE DE SORGUES",
+        "siren": "612620211",
+        "dossier": "23132244",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Développement et renouvellement du parc Machines + réhabilitation du bâtiment",
+        "montant": 290000.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "REATECH",
+        "siren": "431326990",
+        "dossier": "24243430",
+        "loc": "siege",
+        "motif": "siege"
+      },
+      {
+        "nom": "Opération d'acquisition-amélioration \"LE TIVOLI\" en centre-ancien de SORGUES",
+        "montant": 227631.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "SOCIETE D'ECONOMIE MIXTE DE SORGUES",
+        "siren": "612620211",
+        "dossier": "23371833",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Modernisation de l’atelier de sérigraphie textile IKONE à Sorgues (84).",
+        "montant": 183600.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "IKONE",
+        "siren": "853067155",
+        "dossier": "24045284",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Programmation de l'opération le TIVOLI, La CALADE et le PARADOU à Sorgues pour un total de 29 logements sociaux.",
+        "montant": 40000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SORGUES",
+        "siren": "218401297",
+        "dossier": "25686228",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.016,
+    "lng": 4.8555,
+    "population": 19006
+  },
+  {
+    "code": "06102",
+    "commune": "Rimplas",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 1046751.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation des anciennes casernes Caussade",
+        "montant": 1046751.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE RIMPLAS",
+        "siren": "210601027",
+        "dossier": "23306540",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0997,
+    "lng": 7.1449,
+    "population": 156
+  },
+  {
+    "code": "05096",
+    "commune": "Orcières",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 1000000.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation du Palais des Sports - Tranche 2 rénovation énergétique",
+        "montant": 1000000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D ORCIERES",
+        "siren": "210500963",
+        "dossier": "23418421",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.6849,
+    "lng": 6.3532,
+    "population": 651
+  },
+  {
+    "code": "05061",
+    "commune": "Gap",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 972980.56,
+    "count": 4,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation et rénovation énergétique du collège centre (Dominique VILLARS) à Gap",
+        "montant": 608106.8,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "DEPARTEMENT DES HAUTES ALPES",
+        "siren": "220500011",
+        "dossier": "20677546",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Amélioration et rénovation de l'école Paul-Emile Victor élémentaire",
+        "montant": 303740.33,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE GAP",
+        "siren": "210500617",
+        "dossier": "23085246",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Chargé.e de mission dans le cadre du renfort à la mise en œuvre du plan d'actions des Assises de l'eau",
+        "montant": 44100.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "DEPARTEMENT DES HAUTES ALPES",
+        "siren": "220500011",
+        "dossier": "24541198",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Étude d’opportunité relative à la création d’une structure de portage foncier/immobilier dédiée à des projets d’habitat sur le territoire du Département des Hautes-Alpes",
+        "montant": 17033.43,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "DEPARTEMENT DES HAUTES ALPES",
+        "siren": "220500011",
+        "dossier": "24543621",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 44.5797,
+    "lng": 6.0616,
+    "population": 41293
+  },
+  {
+    "code": "13001",
+    "commune": "Aix-en-Provence",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 883571.11,
+    "count": 6,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Bien vivre à l'école : Rénovation thermique de l'école maternelle Peisson",
+        "montant": 198000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "24104782",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Bien vivre à l'école : Rénovation thermique de l'école élementaire Daudet",
+        "montant": 174680.9,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "23914354",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Rénovation des Parcs et Végétalisation",
+        "montant": 164090.21,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "17860316",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Bien vivre à l'école : Rénovation thermique de l'école élementaire Peisson",
+        "montant": 150800.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "24102107",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Réalisation de logements vertueux dans le cadre d'opérations d'acquisition-amélioration",
+        "montant": 124000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "25738108",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Amélioration de la défendabilité des zones urbanisés exposées au danger de feu de forêt (Hydrants)",
+        "montant": 72000.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE D AIX EN PROVENCE",
+        "siren": "211300017",
+        "dossier": "23923426",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.536,
+    "lng": 5.3879,
+    "population": 149695
+  },
+  {
+    "code": "84007",
+    "commune": "Avignon",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 766226.23,
+    "count": 4,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "ilot MONCLAR",
+        "montant": 300000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "VALORCITIM",
+        "siren": "921039467",
+        "dossier": "23557862",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "Rénovation de la piscine Pierre REYNE",
+        "montant": 238275.91,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AVIGNON",
+        "siren": "218400075",
+        "dossier": "12153960",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Confluences Cœur de projet  « Préfiguration de l’axe civique »",
+        "montant": 187950.32,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "SPL GRAND AVIGNON AMENAGEMENT",
+        "siren": "902738301",
+        "dossier": "24870299",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Collaboration pour un logement économe et sain",
+        "montant": 40000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "DEPARTEMENT DU VAUCLUSE",
+        "siren": "228400016",
+        "dossier": "25221093",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 43.9416,
+    "lng": 4.8333,
+    "population": 92188
+  },
+  {
+    "code": "83007",
+    "commune": "Aups",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 738660.0,
+    "count": 2,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation ancienne cave vinicole en coopérative Agri-Culturelle",
+        "montant": 573180.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE D AUPS",
+        "siren": "218300077",
+        "dossier": "23556139",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "rénovation energétique de deux établissements scolaires de la commune d'Aups",
+        "montant": 165480.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AUPS",
+        "siren": "218300077",
+        "dossier": "17543076",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.6283,
+    "lng": 6.2139,
+    "population": 2192
+  },
+  {
+    "code": "04244",
+    "commune": "Volonne",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 732165.4,
+    "count": 3,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique de l'école élémentaire de Volonne",
+        "montant": 495365.4,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE VOLONNE",
+        "siren": "210402442",
+        "dossier": "23791276",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "RENATURATION DES 4 ENTREES DU CENTRE ANCIEN",
+        "montant": 132000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE VOLONNE",
+        "siren": "210402442",
+        "dossier": "23009408",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Défense incendie Centre Ancien",
+        "montant": 104800.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE VOLONNE",
+        "siren": "210402442",
+        "dossier": "23706084",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1232,
+    "lng": 6.0333,
+    "population": 1633
+  },
+  {
+    "code": "06083",
+    "commune": "Menton",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 714900.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation du Chouchou en centre d’accueil d'auteurs de violence",
+        "montant": 714900.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MENTON",
+        "siren": "210600839",
+        "dossier": "24824244",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7961,
+    "lng": 7.498,
+    "population": 30604
+  },
+  {
+    "code": "04039",
+    "commune": "Castellane",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 685486.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Acquisition-démolition de l'ancien hôpital de Castellane et construction du nouveau Centre d'Incendie et de Secours",
+        "montant": 685486.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE CASTELLANE",
+        "siren": "210400396",
+        "dossier": "23167559",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8485,
+    "lng": 6.4871,
+    "population": 1472
+  },
+  {
+    "code": "06004",
+    "commune": "Antibes",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 606220.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "ANTIBES - SECTEUR DES COMBES  - REALISATION D'UNE CRECHE",
+        "montant": 606220.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE D'ANTIBES",
+        "siren": "210600045",
+        "dossier": "16351519",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5823,
+    "lng": 7.1048,
+    "population": 77637
+  },
+  {
+    "code": "06123",
+    "commune": "Saint-Laurent-du-Var",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 564837.25,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "REQUALIFICATION DE L'AVENUE DU GENERAL DE GAULLE",
+        "montant": 499538.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT LAURENT DU VAR",
+        "siren": "210601233",
+        "dossier": "19656631",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Aménagement des espaces publics du Square Bènes",
+        "montant": 65299.25,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "SOCIETE PUBLIQUE LOCALE COTE D'AZUR AMENAGEMENT",
+        "siren": "798982583",
+        "dossier": "17198257",
+        "commune_source": "Nice",
+        "loc": "commune",
+        "motif": "source_en_ligne"
+      }
+    ],
+    "lat": 43.6865,
+    "lng": 7.1822,
+    "population": 32172
+  },
+  {
+    "code": "06129",
+    "commune": "Saint-Sauveur-sur-Tinée",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 544563.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation de la Bâtisse des Eaux et Forêts en Maison de Pays, Centre d'Accueil, Parc National du Mercantour",
+        "montant": 544563.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE SAINT SAUVEUR SUR TINEE",
+        "siren": "210601290",
+        "dossier": "24006569",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1163,
+    "lng": 7.1226,
+    "population": 290
+  },
+  {
+    "code": "05050",
+    "commune": "Espinasses",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 539582.44,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation de 14 logements sociaux, restructuration passive BDM OR",
+        "montant": 539582.44,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D ESPINASSES",
+        "siren": "210500500",
+        "dossier": "23839776",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.4902,
+    "lng": 6.2371,
+    "population": 777
+  },
+  {
+    "code": "83115",
+    "commune": "Sainte-Maxime",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 528448.7,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Espace Louis Blanc - Rénovation énergétique de l’ancienne poste",
+        "montant": 502448.7,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE SAINTE MAXIME",
+        "siren": "218301158",
+        "dossier": "15176295",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "ANIMATION DU PAPI - ACTION 0.2",
+        "montant": 26000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES DU GOLFE DE SAINT-TROPEZ",
+        "siren": "200036077",
+        "dossier": "24778133",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 43.3584,
+    "lng": 6.6139,
+    "population": 14118
+  },
+  {
+    "code": "13028",
+    "commune": "La Ciotat",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 523358.74,
+    "count": 2,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "MUT'in France : Fabriquer dans le territoire Sud les solutions de chauffage/climatisation bas carbone de demain en lieu et place de productions actuellement majoritairement asiatiques",
+        "montant": 298108.74,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "EUREVIA",
+        "siren": "502266562",
+        "dossier": "19612948",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Décarbonation d'un navire support de plongée destiné à un usage professionnel et une pratique soutenue.",
+        "montant": 225250.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "GROUPEMENT DE PECHE ET ETUDE SOUS MARINE",
+        "siren": "401026893",
+        "dossier": "24014786",
+        "loc": "siege",
+        "motif": "siege"
+      }
+    ],
+    "lat": 43.1882,
+    "lng": 5.6175,
+    "population": 38477
+  },
+  {
+    "code": "83129",
+    "commune": "Six-Fours-les-Plages",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 507302.48,
+    "count": 4,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Accélérer la relocalisation industrielle de LASER SOCMEL et diviser son empreinte carbone, en modernisant un parc de machines d’usinage et de découpe ultra-précises pour une réindustrialisation décarbonée.",
+        "montant": 260400.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "LASER SOCMEL",
+        "siren": "950013276",
+        "dossier": "25017638",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Aménagement paysagé de la Plage du Cros",
+        "montant": 114933.88,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+        "siren": "248300543",
+        "dossier": "24718516",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "Mise au gabarit des voies d'accès de desserte - Massif du Cap Sicié",
+        "montant": 109528.6,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+        "siren": "248300543",
+        "dossier": "26343503",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "MISE EN PLACE D’UNE CUVE DE RECUPERATION DES EAUX DE PLUIE – AIRE DE CARENAGE - PORT DU BRUSC",
+        "montant": 22440.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "METROPOLE TOULON-PROVENCE-MEDITERRANEE",
+        "siren": "248300543",
+        "dossier": "23873971",
+        "commune_source": "Toulon",
+        "loc": "commune",
+        "motif": "relocalise"
+      }
+    ],
+    "lat": 43.0843,
+    "lng": 5.8079,
+    "population": 37109
+  },
+  {
+    "code": "84019",
+    "commune": "Bollène",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 500948.26,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation partielle et extension de l’Espace Départemental des Solidarités (EDeS) de Bollène",
+        "montant": 400880.06,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "DEPARTEMENT DU VAUCLUSE",
+        "siren": "228400016",
+        "dossier": "24438822",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Rénovation de la toiture de l'Espace Aquatique Intercommunal",
+        "montant": 100068.2,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "CC RHONE LEZ PROVENCE",
+        "siren": "200000628",
+        "dossier": "21453428",
+        "loc": "commune",
+        "motif": "source_en_ligne"
+      }
+    ],
+    "lat": 44.2885,
+    "lng": 4.751,
+    "population": 14024
+  },
+  {
+    "code": "84070",
+    "commune": "Malemort-du-Comtat",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 499960.89,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "REHABILITATION DE L'HÔTEL DE VILLE / RENOVATION EN TOTALITE DU BATIMENT AVEC UNE SPECIFICITE DE RENOVATION ENERGETIQUE GLOBALE DU BATMENT DANS LE BUT D'OBTENIR LE LABEL BBC RENOVATION, MISE EN CONFORMITE DE L'ACCESSIBILITE AUX PMR ET SERVICES DE PLAIN PIED.",
+        "montant": 499960.89,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MALEMORT DU COMTAT",
+        "siren": "218400703",
+        "dossier": "16361294",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0171,
+    "lng": 5.1646,
+    "population": 1969
+  },
+  {
+    "code": "84068",
+    "commune": "Lourmarin",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 428005.71,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation du Four à Chaux: création ALSH, MAM et Logement locatif",
+        "montant": 428005.71,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LOURMARIN",
+        "siren": "218400687",
+        "dossier": "20652997",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7785,
+    "lng": 5.3625,
+    "population": 1020
+  },
+  {
+    "code": "83033",
+    "commune": "Carnoules",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 417145.22,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation de l'ancien centre technique municipal en pôle social",
+        "montant": 244745.22,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CARNOULES",
+        "siren": "218300333",
+        "dossier": "17328901",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "6-9 CARNOULES - Opération globale de restauration de la Font de l'ile",
+        "montant": 172400.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "SYNDICAT MIXTE BASSIN VERSANT DU GAPEAU",
+        "siren": "200046795",
+        "dossier": "11737534",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.2921,
+    "lng": 6.1978,
+    "population": 4388
+  },
+  {
+    "code": "13005",
+    "commune": "Aubagne",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 415750.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Réaménagement des abords du centre de congrès Agora sur la ZI Les Paluds à Aubagne",
+        "montant": 415750.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "METROPOLE D'AIX-MARSEILLE-PROVENCE",
+        "siren": "200054807",
+        "dossier": "23823522",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.2904,
+    "lng": 5.5643,
+    "population": 47529
+  },
+  {
+    "code": "84076",
+    "commune": "Mirabeau",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 400103.75,
+    "count": 1,
+    "demarche_short": "Zones à faibles émissions (ZFE)",
+    "projets": [
+      {
+        "nom": "Création d un Pole d'Echange multimodal sur  Mirabeau",
+        "montant": 400103.75,
+        "demarche_short": "Zones à faibles émissions (ZFE)",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES SUD LUBERON",
+        "siren": "248400285",
+        "dossier": "19618433",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.7035,
+    "lng": 5.6482,
+    "population": 1450
+  },
+  {
+    "code": "13078",
+    "commune": "Port-Saint-Louis-du-Rhône",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 399059.0,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique d'un bâtiment communal \"Salle Marcel Pagnol\"",
+        "montant": 217959.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE PORT SAINT LOUIS DU RHONE",
+        "siren": "211300785",
+        "dossier": "23986786",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "PONTONS ANTI-BATILLAGE EXEMPLAIRES EN TERME DE TRANSITION ENERGETIQUE AFIN DE PRESERVER LE TRAIT DE COTE DANS UNE COMMUNE IMPACTEE PAR UN DOUBLE PPRI INONDATIONS, SOUTENIR UN USAGE DURABLE DU LITTORAL ET CREER DE NOUVEAUX ILOTS DE BIODIVERSITE SOUS-MARINS",
+        "montant": 181100.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "NAUTISME MER DEVELOPPEMENT PORT-SAINT-LOUIS-PROVENCE",
+        "siren": "815152681",
+        "dossier": "24457602",
+        "loc": "siege",
+        "motif": "siege"
+      }
+    ],
+    "lat": 43.4066,
+    "lng": 4.826,
+    "population": 8573
+  },
+  {
+    "code": "04162",
+    "commune": "Revest-des-Brousses",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 380000.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Création d'un écoquartier labelisé de 5 logements passifs avec aménagements extérieurs vertueux en centre ancien",
+        "montant": 380000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE REVEST DES BROUSSES",
+        "siren": "210401626",
+        "dossier": "21423420",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9805,
+    "lng": 5.6742,
+    "population": 267
+  },
+  {
+    "code": "83071",
+    "commune": "La Londe-les-Maures",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 340000.0,
+    "count": 3,
+    "demarche_short": "Recul du trait de côte",
+    "projets": [
+      {
+        "nom": "Elaboration des cartes locales d'exposition au recul du trait de côte des communes du littoral communautaire de la CCMPM",
+        "montant": 120000.0,
+        "demarche_short": "Recul du trait de côte",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES MEDITERRANEE PORTE DES MAURES",
+        "siren": "200027100",
+        "dossier": "23279338",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Acquisitions foncières pour le programme Maravenne",
+        "montant": 120000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES MEDITERRANEE PORTE DES MAURES",
+        "siren": "200027100",
+        "dossier": "24951303",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "REHABILITATION DU FRONT DE MER",
+        "montant": 100000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE LA LONDE LES MAURES",
+        "siren": "218300713",
+        "dossier": "21102196",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.1641,
+    "lng": 6.2417,
+    "population": 10584
+  },
+  {
+    "code": "83121",
+    "commune": "Salernes",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 337244.25,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "rénovation énergétique de l'école la communale Jean Courtin",
+        "montant": 337244.25,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE SALERNES",
+        "siren": "218301216",
+        "dossier": "21511827",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5646,
+    "lng": 6.2379,
+    "population": 4019
+  },
+  {
+    "code": "84069",
+    "commune": "Malaucène",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 325998.14,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique des bâtiments du groupe scolaire la Rebeyrade avec le recours d'une solution de géothermie sur sondes",
+        "montant": 249998.14,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MALAUCENE",
+        "siren": "218400695",
+        "dossier": "19976648",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Progammation de deux opérations de réhabilitation d'immeubles situés dans le centre bourg de Malaucène, totalisant une production de 21 logements locatifs sociaux en 2027.",
+        "montant": 76000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE MALAUCENE",
+        "siren": "218400695",
+        "dossier": "26316610",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1804,
+    "lng": 5.1559,
+    "population": 2758
+  },
+  {
+    "code": "04152",
+    "commune": "Pierrevert",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 311371.02,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Travaux de réhabilitation, extension, mise aux normes et rénovation énergétique de la mairie",
+        "montant": 299931.02,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE PIERREVERT",
+        "siren": "210401527",
+        "dossier": "24103496",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Réalisation d’un diagnostic complémentaire sur la totalité de la falaise surplombant l’Avenue du Barri lié à la Résorption de l’Habitat Insalubre (RHI) de l’îlot de du Barri",
+        "montant": 11440.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE PIERREVERT",
+        "siren": "210401527",
+        "dossier": "24038124",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.808,
+    "lng": 5.725,
+    "population": 3945
+  },
+  {
+    "code": "84023",
+    "commune": "Buoux",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 302110.2,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique du Château de l'environnement à Buoux - Tranche 2",
+        "montant": 302110.2,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "SM DU PARC NATUREL REGIONAL DU LUBERON",
+        "siren": "258402346",
+        "dossier": "21423272",
+        "commune_source": "Apt",
+        "loc": "commune",
+        "motif": "relocalise"
+      }
+    ],
+    "lat": 43.8207,
+    "lng": 5.3745,
+    "population": 104
+  },
+  {
+    "code": "13056",
+    "commune": "Martigues",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 300000.0,
+    "count": 1,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Construction d'une usine de production de CSR (Combustibles Solides de Récupération)",
+        "montant": 300000.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "ALTERENATIVE",
+        "siren": "903658540",
+        "dossier": "20977101",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.3839,
+    "lng": 5.0451,
+    "population": 48298
+  },
+  {
+    "code": "13117",
+    "commune": "Vitrolles",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 300000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Résidence LES HERMES - Réhabilitation d'un bâtiment vacant pour la création d'un habitat inclusif",
+        "montant": 300000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "LOGIS MEDITERRANEE",
+        "siren": "314046004",
+        "dossier": "23268007",
+        "loc": "commune",
+        "motif": "hors_siege"
+      }
+    ],
+    "lat": 43.4509,
+    "lng": 5.2656,
+    "population": 36758
+  },
+  {
+    "code": "13054",
+    "commune": "Marignane",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 300000.0,
+    "count": 1,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "PROJET FONCIER NOUVELLE USINE",
+        "montant": 300000.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "ATELIER TRAVAUX ELECTROMECANIQUES MIDI",
+        "siren": "312086697",
+        "dossier": "24119316",
+        "loc": "commune",
+        "motif": "hors_siege"
+      }
+    ],
+    "lat": 43.4218,
+    "lng": 5.2178,
+    "population": 33692
+  },
+  {
+    "code": "06025",
+    "commune": "Le Broc",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 300000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Habitat inclusif pour personnes âgées et en situation de handicap au sein du village du Broc",
+        "montant": 300000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "URBAN SOLIDARITE INVESTISSEMENT",
+        "siren": "844290338",
+        "dossier": "24496546",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.8146,
+    "lng": 7.1621,
+    "population": 1446
+  },
+  {
+    "code": "06065",
+    "commune": "La Gaude",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 300000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Programmation de 4 opérations pour un total de 377 logements dont 47 PLAI, 64 PLUS et 5PLS.",
+        "montant": 300000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "ETABLISSEMENT PUBLIC D'AMENAGEMENT ECOVALLEE - PLAINE DU VAR",
+        "siren": "508858883",
+        "dossier": "25525695",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.7177,
+    "lng": 7.1605,
+    "population": 7265
+  },
+  {
+    "code": "84092",
+    "commune": "Le Pontet",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 299972.69,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Aménagement des abords de l'école élémentaire Pergaud et du parc public quartier Joffre",
+        "montant": 299972.69,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DU PONTET",
+        "siren": "218400927",
+        "dossier": "18931763",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9707,
+    "lng": 4.8614,
+    "population": 18386
+  },
+  {
+    "code": "06090",
+    "commune": "Pégomas",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 298389.0,
+    "count": 2,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Réindustrialisation de La Miroiterie",
+        "montant": 286389.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "LA MIROITERIE",
+        "siren": "812937506",
+        "dossier": "23289629",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "création de 3 logements sociaux en acquisition-amélioration",
+        "montant": 12000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE PEGOMAS",
+        "siren": "210600904",
+        "dossier": "25126950",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5886,
+    "lng": 6.9213,
+    "population": 8240
+  },
+  {
+    "code": "83123",
+    "commune": "Sanary-sur-Mer",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 292000.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Création d'une cour Oasis à l'Ecole de la Vernette : requalification, végétalisation et désimperméabilisation des sols",
+        "montant": 292000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SANARY SUR MER",
+        "siren": "218301232",
+        "dossier": "21323819",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.1374,
+    "lng": 5.7951,
+    "population": 18538
+  },
+  {
+    "code": "05142",
+    "commune": "Saint-Firmin",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 288546.6,
+    "count": 1,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Projet d'industrialisation et de développement de la filature Laines du Valgaudemar",
+        "montant": 288546.6,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "LAINES DU VALGAUDEMAR",
+        "siren": "892036070",
+        "dossier": "24382372",
+        "loc": "commune",
+        "motif": "source_en_ligne"
+      }
+    ],
+    "lat": 44.7962,
+    "lng": 6.0204,
+    "population": 468
+  },
+  {
+    "code": "83019",
+    "commune": "Bormes-les-Mimosas",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 284362.25,
+    "count": 2,
+    "demarche_short": "Transition écologique maritime",
+    "projets": [
+      {
+        "nom": "Restauration écologique et paysagère du Cap Bénat",
+        "montant": 150000.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES",
+        "siren": "180005019",
+        "dossier": "23945340",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "PROJET DE RENOVATION DE L'ECOLE MATERNELLE DE BORMES-LES-MIMOSAS",
+        "montant": 134362.25,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BORMES LES MIMOSAS",
+        "siren": "218300192",
+        "dossier": "23091910",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.1575,
+    "lng": 6.3615,
+    "population": 8545
+  },
+  {
+    "code": "04022",
+    "commune": "Barrême",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 283570.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation de la Place François Beraud",
+        "montant": 283570.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE BARREME",
+        "siren": "210400222",
+        "dossier": "24095409",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9467,
+    "lng": 6.386,
+    "population": 413
+  },
+  {
+    "code": "06155",
+    "commune": "Vallauris",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 280417.29,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation Énergétique de l'école Marie-Louise GACHON",
+        "montant": 280417.29,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE VALLAURIS",
+        "siren": "210601555",
+        "dossier": "23477593",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5787,
+    "lng": 7.0604,
+    "population": 29259
+  },
+  {
+    "code": "84016",
+    "commune": "Bédarrides",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 271523.91,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION ENERGETIQUE DE DEUX LOGEMENTS DE FONCTION DU COLLEGE SAINT EXUPERY A BEDARRIDES",
+        "montant": 251523.91,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "DEPARTEMENT DU VAUCLUSE",
+        "siren": "228400016",
+        "dossier": "21055397",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Travaux de réhabilitation  des systèmes d'endiguement par gestion de la végétation",
+        "montant": 20000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "SYNDICAT MIXTE DE L'OUVEZE PROVENCALE",
+        "siren": "200044402",
+        "dossier": "23112683",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 44.0478,
+    "lng": 4.9029,
+    "population": 5671
+  },
+  {
+    "code": "13007",
+    "commune": "Auriol",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 266165.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Valorisation paysagère de l'Huveaune, amélioration de la mobilité et création d’un parking pour l’Espace de la Confluence à Auriol",
+        "montant": 266165.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "METROPOLE D'AIX-MARSEILLE-PROVENCE",
+        "siren": "200054807",
+        "dossier": "24105937",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.3594,
+    "lng": 5.6559,
+    "population": 13037
+  },
+  {
+    "code": "84086",
+    "commune": "Oppède",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 266100.7,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique et agrandissement de l'épicerie, restructuration de l'accessibilité PMR - Création d'un restaurant",
+        "montant": 266100.7,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D OPPEDE",
+        "siren": "218400869",
+        "dossier": "23166310",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8331,
+    "lng": 5.1707,
+    "population": 1285
+  },
+  {
+    "code": "13071",
+    "commune": "Les Pennes-Mirabeau",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 265600.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "TRAVAUX DE RÉNOVATION ENERGETIQUE DU GROUPE SCOLAIRE RENARDIERE",
+        "montant": 265600.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE LES PENNES MIRABEAU",
+        "siren": "211300710",
+        "dossier": "23757607",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.4005,
+    "lng": 5.3222,
+    "population": 22537
+  },
+  {
+    "code": "83153",
+    "commune": "Saint-Mandrier-sur-Mer",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 260302.75,
+    "count": 1,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Implantation du centre d'innovation et de production fabrication additive, en particulier  l’atelier industriel",
+        "montant": 260302.75,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "ORIGINAL CUSTOM COMPONENTS",
+        "siren": "879910594",
+        "dossier": "24641517",
+        "loc": "commune",
+        "motif": "hors_siege"
+      }
+    ],
+    "lat": 43.0762,
+    "lng": 5.9272,
+    "population": 6000
+  },
+  {
+    "code": "83097",
+    "commune": "Pourrières",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 258678.81,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique du groupe scolaire Antoine de Saint-Exupéry",
+        "montant": 199098.81,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE POURRIERES",
+        "siren": "218300978",
+        "dossier": "16503889",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "POURRIERES RUE DE L HORLOGE ACQUISITION AMELIORATION 3 LLS",
+        "montant": 59580.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "OFFICE PUBLIC DE L'HABITAT DU VAR",
+        "siren": "479904732",
+        "dossier": "17396396",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.487,
+    "lng": 5.7432,
+    "population": 5642
+  },
+  {
+    "code": "04026",
+    "commune": "Bellaffaire",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 256050.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation de 2 logements - ancienne école communale",
+        "montant": 256050.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BELLAFFAIRE",
+        "siren": "210400263",
+        "dossier": "24378358",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.4074,
+    "lng": 6.1947,
+    "population": 159
+  },
+  {
+    "code": "05149",
+    "commune": "Saint-Léger-les-Mélèzes",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 250000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Réhabilitation de la friche d'une ancienne piscine olympique pour l'implantation d'activités industrielles et tertiaires",
+        "montant": 250000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "GUILLAUMETTE",
+        "siren": "522966415",
+        "dossier": "23545289",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 44.6476,
+    "lng": 6.2144,
+    "population": 373
+  },
+  {
+    "code": "13036",
+    "commune": "Eyragues",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 250000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Reconquête des friches agricoles dans les Bouches-du-Rhône Plan d’Actions Coordonnées  Animation foncière et stratégie de stockage et d’échanges des terres",
+        "montant": 250000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "SOCIETE AMENAGEMENT FONCIER ET ETABLISSEMENT RURAL PROVENCE ALPES COTE D AZUR",
+        "siren": "707350112",
+        "dossier": "24964521",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.8414,
+    "lng": 4.8423,
+    "population": 4298
+  },
+  {
+    "code": "83098",
+    "commune": "Le Pradet",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 243427.95,
+    "count": 1,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Développement industriel et écologique de la production cosmétique des Laboratoires NOVACOS au Pradet (83)",
+        "montant": 243427.95,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "LABORATOIRES NOVACOS",
+        "siren": "920465432",
+        "dossier": "24669366",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.0984,
+    "lng": 6.0214,
+    "population": 10933
+  },
+  {
+    "code": "06157",
+    "commune": "Vence",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 241718.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Recyclage de la friche du Pra de Julian",
+        "montant": 241718.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE VENCE",
+        "siren": "210601571",
+        "dossier": "11921370",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7373,
+    "lng": 7.0995,
+    "population": 19917
+  },
+  {
+    "code": "05171",
+    "commune": "Théus",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 232745.0,
+    "count": 2,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "CREATION DE 4 LOGEMENTS  A LOYERS MODERES",
+        "montant": 216745.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE THEUS",
+        "siren": "210501714",
+        "dossier": "21403270",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "CREATION DE 4 LOGEMENTS A LOYERS MODERES",
+        "montant": 16000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE THEUS",
+        "siren": "210501714",
+        "dossier": "25467434",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.4863,
+    "lng": 6.1951,
+    "population": 232
+  },
+  {
+    "code": "13118",
+    "commune": "Coudoux",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 225159.46,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "rénovation énergétique de l'école élémentaire D GERMOND",
+        "montant": 225159.46,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE COUDOUX",
+        "siren": "211301189",
+        "dossier": "17753621",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5587,
+    "lng": 5.2559,
+    "population": 3825
+  },
+  {
+    "code": "04151",
+    "commune": "Pierrerue",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 217506.67,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "REQUALIFICATION ET RENOVATION ENERGETIQUE D'UNE VILLA EN EQUIPEMENT COMMUNAL DEDIE A L'ENFANCE",
+        "montant": 217506.67,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE PIERRERUE",
+        "siren": "210401519",
+        "dossier": "23216436",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9645,
+    "lng": 5.8394,
+    "population": 529
+  },
+  {
+    "code": "13091",
+    "commune": "Saint-Cannat",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 213900.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation énergétique et environnementale de la salle du 4 septembre",
+        "montant": 213900.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE SAINT CANNAT",
+        "siren": "211300918",
+        "dossier": "23242898",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.6155,
+    "lng": 5.3108,
+    "population": 6097
+  },
+  {
+    "code": "84132",
+    "commune": "Le Thor",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 210000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "ADELE FOUCHER",
+        "montant": 210000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "UNICIL SOCIETE ANONYME D'HABITATION A LOYER MODERE",
+        "siren": "573620754",
+        "dossier": "24184516",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.9236,
+    "lng": 4.9939,
+    "population": 8882
+  },
+  {
+    "code": "83150",
+    "commune": "Vinon-sur-Verdon",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 200000.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "VINON SUR VERDON RICHARDSON ACQUISITION AMELIORATION DE 5 LLS",
+        "montant": 200000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "OFFICE PUBLIC DE L'HABITAT DU VAR",
+        "siren": "479904732",
+        "dossier": "17396408",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.7214,
+    "lng": 5.8017,
+    "population": 4464
+  },
+  {
+    "code": "84012",
+    "commune": "Beaumes-de-Venise",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 199955.38,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "TRAVAUX ENERGETIQUE  DES BATIMENTS MAIRIE ET CENTRE CULTUREL",
+        "montant": 199955.38,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BEAUMES DE VENISE",
+        "siren": "218400125",
+        "dossier": "17372361",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1224,
+    "lng": 5.0279,
+    "population": 2442
+  },
+  {
+    "code": "83092",
+    "commune": "Pignans",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 199532.31,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation et modernisation de l'Hôtel de Ville",
+        "montant": 199532.31,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE PIGNANS",
+        "siren": "218300929",
+        "dossier": "17452468",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.2997,
+    "lng": 6.2625,
+    "population": 4838
+  },
+  {
+    "code": "04163",
+    "commune": "Revest-du-Bion",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 190390.0,
+    "count": 2,
+    "demarche_short": "Territoires d'industrie",
+    "projets": [
+      {
+        "nom": "Diversification et compétitivité de Tossolia",
+        "montant": 155000.0,
+        "demarche_short": "Territoires d'industrie",
+        "beneficiaire": "TOSSOLIA",
+        "siren": "379512163",
+        "dossier": "24604483",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "ETUDES COMPLEMENTAIRES DES BATIMENTS COMMUNAUX - PROGRAMME \"LES BASTIDES ST-CLAIR\"",
+        "montant": 35390.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE REVEST DU BION",
+        "siren": "210401634",
+        "dossier": "26122989",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1024,
+    "lng": 5.5439,
+    "population": 480
+  },
+  {
+    "code": "04209",
+    "commune": "Sisteron",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 188485.32,
+    "count": 3,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Amélioration énergétique de six logements communaux, du gymnase et de l'Hôtel de Ville",
+        "montant": 107337.8,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE SISTERON",
+        "siren": "210402095",
+        "dossier": "21256705",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "OFFRE D’INGENIERIE AUX COMMUNES HABITAT/LOGEMENT",
+        "montant": 49147.52,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "CC DU SISTERONAIS-BUECH",
+        "siren": "200068765",
+        "dossier": "25659109",
+        "loc": "siege",
+        "motif": "territorial"
+      },
+      {
+        "nom": "8 logements au total, 6 dans l'immeuble Chatrain (3 PLUS, 3 PLA-I) et 2 rue Saunerie en PLA-I",
+        "montant": 32000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SISTERON",
+        "siren": "210402095",
+        "dossier": "26788855",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1993,
+    "lng": 5.9276,
+    "population": 7850
+  },
+  {
+    "code": "83069",
+    "commune": "Hyères",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 180000.0,
+    "count": 1,
+    "demarche_short": "Transition écologique maritime",
+    "projets": [
+      {
+        "nom": "Plateforme de Numérisation 3D des infrastructures portuaires émergées et  des fondations sous-marines,",
+        "montant": 180000.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "AQUAGENUS BUILDING INFORMATION MODELING",
+        "siren": "845384114",
+        "dossier": "24999852",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.1139,
+    "lng": 6.2357,
+    "population": 55858
+  },
+  {
+    "code": "83148",
+    "commune": "Vidauban",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 173120.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Accompagnement des agriculteurs varois face aux aléas climatiques",
+        "montant": 173120.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "CHAMBRE DEP D AGRICULTURE DU VAR",
+        "siren": "188300024",
+        "dossier": "25471390",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.4071,
+    "lng": 6.4599,
+    "population": 12608
+  },
+  {
+    "code": "04190",
+    "commune": "Saint-Martin-les-Eaux",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 172077.2,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation thermique du bâtiment communal de la mairie",
+        "montant": 172077.2,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE ST MARTIN LES EAUX",
+        "siren": "210401907",
+        "dossier": "15933739",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8693,
+    "lng": 5.7429,
+    "population": 120
+  },
+  {
+    "code": "13003",
+    "commune": "Alleins",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 167404.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation des avenues De Lattre de Tassigny et Clémenceau",
+        "montant": 167404.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE D ALLEINS",
+        "siren": "211300033",
+        "dossier": "23630297",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7098,
+    "lng": 5.1558,
+    "population": 2852
+  },
+  {
+    "code": "83043",
+    "commune": "Collobrières",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 166145.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Projet de résilience agroécologique et économique du Massif des Maures 2026-2028.",
+        "montant": 166145.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "SYNDICAT MIXTE DU MASSIF DES MAURES",
+        "siren": "200046944",
+        "dossier": "27445459",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.2446,
+    "lng": 6.3454,
+    "population": 1870
+  },
+  {
+    "code": "06048",
+    "commune": "Contes",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 165025.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation thermique du bâtiment de la mairie de Contes",
+        "montant": 165025.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CONTES",
+        "siren": "210600482",
+        "dossier": "19606990",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8133,
+    "lng": 7.3263,
+    "population": 7897
+  },
+  {
+    "code": "84006",
+    "commune": "Auribeau",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 162500.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION ENERGETIQUE DU LOGEMENT COMMUNAL RUE SAINT PIERRE",
+        "montant": 162500.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AURIBEAU",
+        "siren": "218400067",
+        "dossier": "23143044",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8275,
+    "lng": 5.4444,
+    "population": 68
+  },
+  {
+    "code": "13089",
+    "commune": "Saint-Andiol",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 162211.27,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "DESIMPERMEABILISATION DES COURS D'ECOLES - GROUPE SCOLAIRE JEAN MOULIN",
+        "montant": 162211.27,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT ANDIOL",
+        "siren": "211300892",
+        "dossier": "23816079",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8327,
+    "lng": 4.9498,
+    "population": 3353
+  },
+  {
+    "code": "04175",
+    "commune": "Sainte-Croix-à-Lauze",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 159334.0,
+    "count": 2,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "REVITALISATION DU CŒUR DU VILLAGE Réhabilitation de 3 immeubles en Résorption d'Habitat Insalubre (RHI)",
+        "montant": 151334.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE SAINTE CROIX A LAUZE",
+        "siren": "210401758",
+        "dossier": "23396305",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Création de 2 logements sociaux",
+        "montant": 8000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SAINTE CROIX A LAUZE",
+        "siren": "210401758",
+        "dossier": "26287894",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9054,
+    "lng": 5.6152,
+    "population": 87
+  },
+  {
+    "code": "84084",
+    "commune": "La Motte-d'Aigues",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 158013.5,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Aménagement de la place du temple et connexion entre le bas et haut du village de La Motte d'Aigues",
+        "montant": 158013.5,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE LA MOTTE D AIGUES",
+        "siren": "218400844",
+        "dossier": "24926094",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7817,
+    "lng": 5.5237,
+    "population": 1438
+  },
+  {
+    "code": "83109",
+    "commune": "La Roque-Esclapon",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 156813.75,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION DURABLE DES BATIMENTS PUBLICS LOCAUX - GITE \"LE PRESBYTERE\"",
+        "montant": 156813.75,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LA ROQUE ESCLAPON",
+        "siren": "218301091",
+        "dossier": "19522736",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.721,
+    "lng": 6.6479,
+    "population": 261
+  },
+  {
+    "code": "84038",
+    "commune": "Cheval-Blanc",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 150369.9,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "AMÉNAGEMENT DE LA PLACE DE LA FÊTE",
+        "montant": 120392.93,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE CHEVAL BLANC",
+        "siren": "218400380",
+        "dossier": "24320105",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Désimperméabilisation et renaturation de la cour du groupe scolaire Marius André – Commune de Cheval-Blanc",
+        "montant": 29976.97,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE CHEVAL BLANC",
+        "siren": "218400380",
+        "dossier": "24037771",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7875,
+    "lng": 5.1204,
+    "population": 4362
+  },
+  {
+    "code": "83042",
+    "commune": "Cogolin",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 150000.0,
+    "count": 1,
+    "demarche_short": "Recul du trait de côte",
+    "projets": [
+      {
+        "nom": "Elaboration de la carte locale d'exposition au recul du trait de côte pour les 9 communes littorales du territoire",
+        "montant": 150000.0,
+        "demarche_short": "Recul du trait de côte",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES DU GOLFE DE SAINT-TROPEZ",
+        "siren": "200036077",
+        "dossier": "21353740",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 43.2406,
+    "lng": 6.5319,
+    "population": 12301
+  },
+  {
+    "code": "13009",
+    "commune": "La Barben",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 150000.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique du batiment public \"La TOULOUBRE\" et création de huit logements accessibles pour des jeunes et jeunes couples",
+        "montant": 150000.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE LA BARBEN",
+        "siren": "211300090",
+        "dossier": "24538942",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.6189,
+    "lng": 5.2123,
+    "population": 868
+  },
+  {
+    "code": "83133",
+    "commune": "Tanneron",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 146400.0,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "REMPLACEMENT DU SURPRESSEUR DE PEYGROS EXISTANT ET RENFORCEMENT DU RESEAU EN FONTE DE 150 MM POUR SECURISER LA DESENSE INCENDIE DU QUARTIER",
+        "montant": 146400.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE TANNERON",
+        "siren": "218301331",
+        "dossier": "14146252",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5732,
+    "lng": 6.8538,
+    "population": 1750
+  },
+  {
+    "code": "05023",
+    "commune": "Briançon",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 146000.0,
+    "count": 3,
+    "demarche_short": "Mobilités durables en zones rurales",
+    "projets": [
+      {
+        "nom": "Mise en place d’un service de location de vélos électriques longue durée",
+        "montant": 70000.0,
+        "demarche_short": "Mobilités durables en zones rurales",
+        "beneficiaire": "COMMUNAUTE COMMUNES DU BRIANCONNAIS",
+        "siren": "240500439",
+        "dossier": "20657421",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Horizon 2030 Accélération de la trajectoire du PCAET à travers un CRTE en territoire de montagne",
+        "montant": 44000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "PETR DU BRIANCONNAIS, DES ECRINS, DU GUILLESTROIS ET DU QUEYRAS",
+        "siren": "200052801",
+        "dossier": "24805940",
+        "loc": "siege",
+        "motif": "territorial"
+      },
+      {
+        "nom": "Adaptation du plan de mobilité simplifié de la communauté de communes du Briançonnais aux enjeux induits par les JOP 2030",
+        "montant": 32000.0,
+        "demarche_short": "Mobilités durables en zones rurales",
+        "beneficiaire": "COMMUNAUTE COMMUNES DU BRIANCONNAIS",
+        "siren": "240500439",
+        "dossier": "27587654",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 44.8995,
+    "lng": 6.6536,
+    "population": 11411
+  },
+  {
+    "code": "04088",
+    "commune": "Forcalquier",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 144500.12,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION ENERGETIQUE DE L'APPARTEMENT \"LULU HENRY\"",
+        "montant": 144500.12,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE FORCALQUIER",
+        "siren": "210400883",
+        "dossier": "11624427",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9582,
+    "lng": 5.7842,
+    "population": 5222
+  },
+  {
+    "code": "84031",
+    "commune": "Carpentras",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 137220.0,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "renaturation du parvis de l'hôtel de communauté",
+        "montant": 81220.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNAUTE D'AGGLOMERATION VENTOUX COMTAT VENAISSIN",
+        "siren": "248400053",
+        "dossier": "23878207",
+        "loc": "commune",
+        "motif": "confirme"
+      },
+      {
+        "nom": "Programmation de 2 opérations pour un total de 14 logements dont 3 logements PLAI, 11 logements PLUS.",
+        "montant": 56000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE CARPENTRAS",
+        "siren": "218400315",
+        "dossier": "26156697",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0629,
+    "lng": 5.0584,
+    "population": 31619
+  },
+  {
+    "code": "04061",
+    "commune": "Colmars",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 136528.0,
+    "count": 2,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Conception et réalisation de stations hydrométriques, pluviométriques et surveillance par caméra sur le bassin versant du Verdon",
+        "montant": 100000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "CC ALPES-PROVENCE-VERDON SOURCES DE LUMIERE",
+        "siren": "200068625",
+        "dossier": "25262746",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      },
+      {
+        "nom": "Travaux de sécurisation suite à un glissement de terrain au quartier de Miégessoles",
+        "montant": 36528.0,
+        "demarche_short": "Prévention des risques émergents en montagne",
+        "beneficiaire": "COMMUNE DE COLMARS",
+        "siren": "210400610",
+        "dossier": "25454475",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1602,
+    "lng": 6.6585,
+    "population": 583
+  },
+  {
+    "code": "83116",
+    "commune": "Saint-Maximin-la-Sainte-Baume",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 134639.76,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Déconstruction de l'îlot Rey et création d'un espace vert au cœur de la cité.",
+        "montant": 134639.76,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT MAXIMIN LA SAINTE BAUME",
+        "siren": "218301166",
+        "dossier": "18360649",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.4488,
+    "lng": 5.8603,
+    "population": 17896
+  },
+  {
+    "code": "83035",
+    "commune": "Le Castellet",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 132000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "programmation de 2 opérations réalisées par des bailleurs sociaux pour un total de 90 logements dont 16 PLAI -17 PLUS -29 PLS dont 27 BRS",
+        "montant": 132000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE LE CASTELLET",
+        "siren": "218300358",
+        "dossier": "26251636",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.2148,
+    "lng": 5.7561,
+    "population": 6040
+  },
+  {
+    "code": "83118",
+    "commune": "Saint-Raphaël",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 127695.0,
+    "count": 2,
+    "demarche_short": "Transition écologique maritime",
+    "projets": [
+      {
+        "nom": "TRAVAUX DE SECURISATION, MISE EN ACCESSIBILITE, RENATURATION ET PROTECTION DU SENTIER LITTORAL - PHASE 1 - DU PORT SANTA LUCIA AU PORT DE BOULOURIS",
+        "montant": 93459.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "COMMUNE DE SAINT RAPHAEL",
+        "siren": "218301182",
+        "dossier": "23768182",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "TRAVAUX DE DESIMPERMEABILISATION ET DE VEGETALISATION DE LA COUR DE L'ECOLE DES ARENES",
+        "montant": 34236.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT RAPHAEL",
+        "siren": "218301182",
+        "dossier": "17642119",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.4582,
+    "lng": 6.8483,
+    "population": 37113
+  },
+  {
+    "code": "83032",
+    "commune": "Carcès",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 127533.3,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "REHABILITATION DE LA SALLE POLYVALENTE L'OUSTAOU PER TOUTI",
+        "montant": 127533.3,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CARCES",
+        "siren": "218300325",
+        "dossier": "24824445",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.4738,
+    "lng": 6.1752,
+    "population": 3540
+  },
+  {
+    "code": "83068",
+    "commune": "Grimaud",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 127460.0,
+    "count": 2,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Action 6.10 : Améliorer l’évacuation des crues en améliorant le réseau de drainage de la Garde Mission 2 : Travaux/CSPS du PAPI du Golfe de Saint-Tropez",
+        "montant": 74570.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES DU GOLFE DE SAINT-TROPEZ",
+        "siren": "200036077",
+        "dossier": "24781274",
+        "loc": "commune",
+        "motif": "hors_siege"
+      },
+      {
+        "nom": "l’action 6.7 : Augmenter la capacité hydraulique de la Garde par la création de lits emboîtés et la restauration des fonctionnalités morphologiques (Mission 2 : Travaux/CSPS) du PAPI du Golfe de Saint-Tropez",
+        "montant": 52890.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES DU GOLFE DE SAINT-TROPEZ",
+        "siren": "200036077",
+        "dossier": "24815443",
+        "loc": "commune",
+        "motif": "hors_siege"
+      }
+    ],
+    "lat": 43.2822,
+    "lng": 6.5097,
+    "population": 4587
+  },
+  {
+    "code": "05132",
+    "commune": "Saint-Bonnet-en-Champsaur",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 127248.2,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Aménagement Place du Champ de foire",
+        "montant": 127248.2,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT BONNET EN CHAMPSAUR",
+        "siren": "200034502",
+        "dossier": "24209593",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.692,
+    "lng": 6.0988,
+    "population": 2086
+  },
+  {
+    "code": "84150",
+    "commune": "Visan",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 120600.8,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique de l'Espace Gérard Sautel",
+        "montant": 120600.8,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE VISAN",
+        "siren": "218401503",
+        "dossier": "23837285",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.3288,
+    "lng": 4.9477,
+    "population": 1857
+  },
+  {
+    "code": "04206",
+    "commune": "Sigonce",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 120000.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Aménagement d'un espace public végétalisé",
+        "montant": 120000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SIGONCE",
+        "siren": "210402061",
+        "dossier": "21505560",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0087,
+    "lng": 5.8505,
+    "population": 419
+  },
+  {
+    "code": "84046",
+    "commune": "Flassan",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 119987.2,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION DU BAR RESTAURANT - TRANCHE 1",
+        "montant": 119987.2,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE FLASSAN",
+        "siren": "218400463",
+        "dossier": "21086582",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0995,
+    "lng": 5.2613,
+    "population": 453
+  },
+  {
+    "code": "04130",
+    "commune": "Montlaux",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 118378.48,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation thermique totale d'un logement social - Place du Balaire",
+        "montant": 118378.48,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MONTLAUX",
+        "siren": "210401303",
+        "dossier": "17375598",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0405,
+    "lng": 5.8443,
+    "population": 209
+  },
+  {
+    "code": "13022",
+    "commune": "Cassis",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 114000.0,
+    "count": 2,
+    "demarche_short": "Transition écologique maritime",
+    "projets": [
+      {
+        "nom": "Aménagement d’un sentier littoral afin de sécuriser l’accès au fond de la Calanque de  Port-Miou, sur la commune de Cassis (13)",
+        "montant": 70000.0,
+        "demarche_short": "Transition écologique maritime",
+        "beneficiaire": "CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES",
+        "siren": "180005019",
+        "dossier": "23254914",
+        "commune_source": "Rochefort",
+        "loc": "commune",
+        "motif": "relocalise"
+      },
+      {
+        "nom": "Dans le cadre de sa politique en matière de logements, la ville de Cassis a pour ambition de continuer à créer du logement locatif social via notamment le dispositif de « l’acquis- amélioré ».  Pour permettre la faisabilité de ce projet, la ville s’est rapprochée du bailleur Erillia en vue de réaliser des baux emphytéotiques et à réhabilitation.  Quatre immeubles sont cernés, 11 logements sociaux créés dont 6 plai et 5 plus.  L’objectif est d’obtenir les agréments fin 2025 et que les autorisations d’urbanisme soient déposées premier trimestre 2026.  • Le premier immeuble est situé rue Adolphe Thiers, il s’agit de l’ancienne bibliothèque OCB. Il s’agit d’un immeuble en simple rez-de-chaussée, la commune avait acquis ce bien en 2008 auprès diocèse de Marseille.   Le bâtiment est à usage de local.  Le projet est de créer 3 logements sociaux avec une surélévation en R+1 via un bail emphytéotique.  Les principales caractéristiques sont les suivantes :  Immeuble cadastré CE 278 Programmation : 3 logements créés. T1 de 22 m² en RDC loyer PLAI 1 T1 de 35 m² loyer PLAI 1 T1 de 35 m² loyer PLUS Loyer capitalisé : 82 747 euros (92 m² * 899.42 euros) Durée 75 ans  • Le deuxième immeuble dispose d’une façade rue du Jeune Anarchasis en R+1 avec un bien à usage de local et une deuxième façade en RDC rue Saint-clair avec un bien usage de local.   Cet immeuble appartient à la commune depuis des temps immémoriaux.  Le projet est de créer 2 logements sociaux avec une surélévation via un bail emphytéotique.  Les principales caractéristiques sont les suivantes :  Immeuble cadastré CD 25 Programmation : 2 T2 de 42 m² créés en loyer PLUS et en loyer PLAI. Loyer capitalisé :  75 552 euros (899.42 euros * 84 m²) Durée 75 ans    • Le troisième immeuble est situé rue Pasteur. L’immeuble a été acquis en 1999 suite à la découverte du four à pain par Henri Cosquer.  La façade côté rue Pasteur dudit immeuble comporte 3 logements accessibles par un escalier extérieur.  Le projet consiste à réhabiliter les logements et à réunir deux logements afin que ces derniers puissent offrir une surface habitable satisfaisante aux prochains locataires. Pour ce faire un bail à réhabilitation doit être signé avec la société Erilia.  Les principales caractéristiques sont les suivantes :  Immeuble cadastré CE 172. 1 T1 de 19.60 m² (Plai) 1 T2 de 45.80 m² (Plus) Loyer capitalisé 58 822 euros (65.4 m² * 899.42 euros)   Durée 75 ans   • Le quatrième immeuble est situé rue Abbé Paul Mouton. La commue a acquis ce bien en mai le 22 mai 2025 auprès de l’EPF PACA suite à une préemption dudit établissement.  Le projet consiste en la réhabilitation totale dudit immeuble et en la création de 4 logements locatifs sociaux via un bail à réhabilitation avec la société Erilia.  Les principales caractéristiques sont les suivantes :  Parcelle CH 143 2 T2 de 45 m² (1 PLAI/1 PLUS) 2 T3 de 60 m² (1 PLAI/1 PLUS) Loyer capitalisé : 188 879 euros (210 m² * 899.42 euros)   Durée 75 ans.",
+        "montant": 44000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE CASSIS",
+        "siren": "211300223",
+        "dossier": "26379569",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.2185,
+    "lng": 5.5503,
+    "population": 6661
+  },
+  {
+    "code": "04094",
+    "commune": "Gréoux-les-Bains",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 111375.0,
+    "count": 1,
+    "demarche_short": "Aménagements cyclables",
+    "projets": [
+      {
+        "nom": "Aménagement de la voie douce de l'Oumède le long de la RD 952",
+        "montant": 111375.0,
+        "demarche_short": "Aménagements cyclables",
+        "beneficiaire": "COMMUNE DE GREOUX LES BAINS",
+        "siren": "210400941",
+        "dossier": "23043763",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7628,
+    "lng": 5.8597,
+    "population": 3084
+  },
+  {
+    "code": "04240",
+    "commune": "Villars-Colmars",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 111161.77,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réfection de l'appartement de la Poste",
+        "montant": 111161.77,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE VILLARS COLMARS",
+        "siren": "210402400",
+        "dossier": "24232952",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1952,
+    "lng": 6.5713,
+    "population": 257
+  },
+  {
+    "code": "84044",
+    "commune": "Entrechaux",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 110573.7,
+    "count": 2,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation de l'immeuble Serre - création d'une médiathèque et de deux logements",
+        "montant": 83573.7,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D ENTRECHAUX",
+        "siren": "218400448",
+        "dossier": "23671043",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Animation et coordination de la compétence GEMAPI à l’échelle du bassin versant de l’Ouvèze provençale la période 2025-2026",
+        "montant": 27000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "SYNDICAT MIXTE DE L'OUVEZE PROVENCALE",
+        "siren": "200044402",
+        "dossier": "23048158",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 44.2238,
+    "lng": 5.1364,
+    "population": 1177
+  },
+  {
+    "code": "83023",
+    "commune": "Brignoles",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 110500.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Appui à l’animation de la stratégie de transition énergétique du territoire Provence Verte Verdon et à la mise en œuvre de son programme d’actions",
+        "montant": 110500.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "SM PROVENCE VERTE VERDON",
+        "siren": "200008258",
+        "dossier": "21466681",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.3878,
+    "lng": 6.0759,
+    "population": 17850
+  },
+  {
+    "code": "05032",
+    "commune": "Champoléon",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 107730.0,
+    "count": 1,
+    "demarche_short": "Prévention des risques émergents en montagne",
+    "projets": [
+      {
+        "nom": "TRAVAUX DE SECURISATION DU HAMEAU DES EYRAUDS",
+        "montant": 107730.0,
+        "demarche_short": "Prévention des risques émergents en montagne",
+        "beneficiaire": "COMMUNE DE CHAMPOLEON",
+        "siren": "210500328",
+        "dossier": "25700703",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.7416,
+    "lng": 6.2741,
+    "population": 144
+  },
+  {
+    "code": "84026",
+    "commune": "Cadenet",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 107555.5,
+    "count": 2,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "REHABILITATION DE L ILOT VIVET",
+        "montant": 73000.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE CADENET",
+        "siren": "218400265",
+        "dossier": "23590645",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Rénovation énergétique des bâtiments scolaires",
+        "montant": 34555.5,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CADENET",
+        "siren": "218400265",
+        "dossier": "24683091",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7299,
+    "lng": 5.386,
+    "population": 4363
+  },
+  {
+    "code": "05180",
+    "commune": "Les Vigneaux",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 100306.21,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation technique et énergétique d'un logement communal",
+        "montant": 100306.21,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE LES VIGNEAUX",
+        "siren": "210501805",
+        "dossier": "23848725",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.8246,
+    "lng": 6.5305,
+    "population": 510
+  },
+  {
+    "code": "84029",
+    "commune": "Camaret-sur-Aigues",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 100015.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Désimperméabilisation de la cour de l'école maternelle La Souleïado",
+        "montant": 100015.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE CAMARET SUR AIGUES",
+        "siren": "218400299",
+        "dossier": "23308368",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1551,
+    "lng": 4.8911,
+    "population": 4533
+  },
+  {
+    "code": "06118",
+    "commune": "Saint-Cézaire-sur-Siagne",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 94268.0,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "INVITER LA NATURE AU VILLAGE",
+        "montant": 82268.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT CEZAIRE SUR SIAGNE",
+        "siren": "210601183",
+        "dossier": "20429355",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "3 logements PAI",
+        "montant": 12000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SAINT CEZAIRE SUR SIAGNE",
+        "siren": "210601183",
+        "dossier": "25944596",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.6592,
+    "lng": 6.8049,
+    "population": 4056
+  },
+  {
+    "code": "83055",
+    "commune": "Fayence",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 94000.0,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Protection incendie - Création d'une réserve d'eau incendie quartier de la Péjade",
+        "montant": 94000.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE FAYENCE",
+        "siren": "218300556",
+        "dossier": "17502598",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.6118,
+    "lng": 6.6762,
+    "population": 6157
+  },
+  {
+    "code": "83054",
+    "commune": "La Farlède",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 92453.75,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique de la Mairie",
+        "montant": 92453.75,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LA FARLEDE",
+        "siren": "218300549",
+        "dossier": "21306371",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.164,
+    "lng": 6.0414,
+    "population": 10014
+  },
+  {
+    "code": "04068",
+    "commune": "Dauphin",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 90058.79,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION ENERGIE-REHABILITATION  SALLE POLYVALENTE",
+        "montant": 90058.79,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE DAUPHIN",
+        "siren": "210400685",
+        "dossier": "19831146",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8947,
+    "lng": 5.7765,
+    "population": 838
+  },
+  {
+    "code": "05046",
+    "commune": "Embrun",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 90000.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Projet de renaturation de l'avenue Charles de Gaulle",
+        "montant": 90000.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE D EMBRUN",
+        "siren": "210500468",
+        "dossier": "24010100",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.5806,
+    "lng": 6.475,
+    "population": 6412
+  },
+  {
+    "code": "84017",
+    "commune": "Bédoin",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 89181.8,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "VEGETALISATION DES COURS DE L ECOLE PRIMAIRE",
+        "montant": 79998.6,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE BEDOIN",
+        "siren": "218400174",
+        "dossier": "23011485",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "ETUDE DE DEFINITION DES TRAVAUX DE LUTTE CONTRE L'EROSION EN FORET COMMUNALE",
+        "montant": 9183.2,
+        "demarche_short": "Prévention des risques émergents en montagne",
+        "beneficiaire": "COMMUNE DE BEDOIN",
+        "siren": "218400174",
+        "dossier": "23914805",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1337,
+    "lng": 5.2342,
+    "population": 3106
+  },
+  {
+    "code": "84139",
+    "commune": "Fontaine-de-Vaucluse",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 88565.6,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation de la toiture de l'école communale- Ecole des Filles",
+        "montant": 88565.6,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE FONTAINE DE VAUCLUSE",
+        "siren": "218401396",
+        "dossier": "23426697",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9244,
+    "lng": 5.1307,
+    "population": 585
+  },
+  {
+    "code": "84133",
+    "commune": "La Tour-d'Aigues",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 83196.95,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation de la cour de l'école élémentaire Lucie AUBRAC",
+        "montant": 83196.95,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE LA TOUR D AIGUES",
+        "siren": "218401339",
+        "dossier": "23441802",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7128,
+    "lng": 5.5682,
+    "population": 4405
+  },
+  {
+    "code": "84022",
+    "commune": "Buisson",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 79997.68,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation de la maison Girard: tranche 1: rez de chaussée et façade Ouest",
+        "montant": 79997.68,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BUISSON",
+        "siren": "218400224",
+        "dossier": "23187103",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.2759,
+    "lng": 4.9985,
+    "population": 252
+  },
+  {
+    "code": "84030",
+    "commune": "Caromb",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 79925.44,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "ECOLE MATERNELLE DE CAROMB - MISE EN PLACE D'UNE PRODUCTION DE CHAUFFAGE PAR PAC",
+        "montant": 79925.44,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CAROMB",
+        "siren": "218400307",
+        "dossier": "25089665",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.11,
+    "lng": 5.1078,
+    "population": 3479
+  },
+  {
+    "code": "84011",
+    "commune": "Le Beaucet",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 78449.17,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique des logements communaux",
+        "montant": 78449.17,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE LE BEAUCET",
+        "siren": "218400117",
+        "dossier": "24161329",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9761,
+    "lng": 5.1341,
+    "population": 397
+  },
+  {
+    "code": "83034",
+    "commune": "Carqueiranne",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 74486.75,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "TRAVAUX DE RENOVATION ENERGETIQUE DU POSTE DE POLICE MUNICIPALE",
+        "montant": 74486.75,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CARQUEIRANNE",
+        "siren": "218300341",
+        "dossier": "16065592",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.0975,
+    "lng": 6.0714,
+    "population": 9408
+  },
+  {
+    "code": "84064",
+    "commune": "Lapalud",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 69327.1,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Isolation par l’extérieur d’un bâtiment communal se composant de  deux logements communaux rue des Ecoles à Lapalud",
+        "montant": 69327.1,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LAPALUD",
+        "siren": "218400646",
+        "dossier": "23768996",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.3073,
+    "lng": 4.6821,
+    "population": 3853
+  },
+  {
+    "code": "83025",
+    "commune": "Brue-Auriac",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 66214.44,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "tranche 2 et 3 rénovation énergétique Ecole communale",
+        "montant": 66214.44,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BRUE AURIAC",
+        "siren": "218300259",
+        "dossier": "24083163",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5259,
+    "lng": 5.9402,
+    "population": 1463
+  },
+  {
+    "code": "13108",
+    "commune": "Tarascon",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 64000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "une opération : Ilots Théâtre et Barberin 40 logements sociaux 16 PLUS 13 PLAI 11PLS",
+        "montant": 64000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE TARASCON",
+        "siren": "211301080",
+        "dossier": "26285951",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7972,
+    "lng": 4.6852,
+    "population": 15396
+  },
+  {
+    "code": "84035",
+    "commune": "Cavaillon",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 63450.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Désimperméabilisation et renaturation de la cour du collège Paul Gauthier à Cavaillon",
+        "montant": 63450.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "DEPARTEMENT DU VAUCLUSE",
+        "siren": "228400016",
+        "dossier": "23589540",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.8485,
+    "lng": 5.0333,
+    "population": 25636
+  },
+  {
+    "code": "84099",
+    "commune": "Robion",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 57331.46,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Travaux de rénovation de la toiture de l'école maternelle avec pause de panneaux photovoltaïques",
+        "montant": 57331.46,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE ROBION",
+        "siren": "218400992",
+        "dossier": "23467435",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8429,
+    "lng": 5.1066,
+    "population": 4816
+  },
+  {
+    "code": "13049",
+    "commune": "Lamanon",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 54474.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation énergétique de l’ancienne Poste pour l’aménagement du poste de police municipale",
+        "montant": 54474.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE LAMANON",
+        "siren": "211300496",
+        "dossier": "23198998",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7073,
+    "lng": 5.0898,
+    "population": 2097
+  },
+  {
+    "code": "13013",
+    "commune": "Belcodène",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 49480.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Réhabilitation d'un bâti communal en deux logements sociaux et requalification de l'espace public",
+        "montant": 49480.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BELCODENE",
+        "siren": "211300132",
+        "dossier": "21422842",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.4231,
+    "lng": 5.5846,
+    "population": 2009
+  },
+  {
+    "code": "83044",
+    "commune": "Comps-sur-Artuby",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 49277.67,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Defense incendie du village coté nord- ouest",
+        "montant": 49277.67,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE COMPS SUR ARTUBY",
+        "siren": "218300440",
+        "dossier": "21281489",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7075,
+    "lng": 6.506,
+    "population": 339
+  },
+  {
+    "code": "83100",
+    "commune": "Puget-Ville",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 49188.3,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Végétalisation et désimperméabilisation de la cour de l'école élémentaire",
+        "montant": 49188.3,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE PUGET VILLE",
+        "siren": "218301000",
+        "dossier": "24094896",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.2809,
+    "lng": 6.1646,
+    "population": 4610
+  },
+  {
+    "code": "04135",
+    "commune": "Moustiers-Sainte-Marie",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 48623.0,
+    "count": 2,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Réalisation de diagnostics et de la programmation en vue de la rénovation de la Villa Naegly pour y installer le centre de loisirs",
+        "montant": 37758.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE MOUSTIERS SAINTE MARIE",
+        "siren": "210401352",
+        "dossier": "23837077",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Animation du PAPI Verdon Année 2025",
+        "montant": 10865.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "SM DE GESTION DU PARC NATUREL REGIONAL DU VERDON (SMPNRV)",
+        "siren": "250401072",
+        "dossier": "21539022",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.837,
+    "lng": 6.2289,
+    "population": 683
+  },
+  {
+    "code": "13010",
+    "commune": "Barbentane",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 47546.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Isolation et étanchéité de la toiture et installation d'une pompe à chaleur à la salle des fêtes",
+        "montant": 47546.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE BARBENTANE",
+        "siren": "211300108",
+        "dossier": "16456635",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.891,
+    "lng": 4.7454,
+    "population": 4266
+  },
+  {
+    "code": "05121",
+    "commune": "Rochebrune",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 42925.86,
+    "count": 1,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Travaux de curage d’urgence du ravin des Gorges et de la rase de Jean-Pastre suite aux orages violents de l’été 2025",
+        "montant": 42925.86,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "CC SERRE-PONCON VAL D'AVANCE",
+        "siren": "200067320",
+        "dossier": "26120745",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 44.4506,
+    "lng": 6.1962,
+    "population": 195
+  },
+  {
+    "code": "04019",
+    "commune": "Barcelonnette",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 41500.0,
+    "count": 1,
+    "demarche_short": "Mobilités durables en zones rurales",
+    "projets": [
+      {
+        "nom": "Service de mobilité fine en Ubaye",
+        "montant": 41500.0,
+        "demarche_short": "Mobilités durables en zones rurales",
+        "beneficiaire": "CC VALLEE DE L'UBAYE - SERRE-PONCON",
+        "siren": "200072304",
+        "dossier": "20196975",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 44.3751,
+    "lng": 6.6463,
+    "population": 2518
+  },
+  {
+    "code": "13004",
+    "commune": "Arles",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 39803.0,
+    "count": 1,
+    "demarche_short": "Aménagements cyclables",
+    "projets": [
+      {
+        "nom": "Création d'une Voie Verte",
+        "montant": 39803.0,
+        "demarche_short": "Aménagements cyclables",
+        "beneficiaire": "COMMUNE D ARLES",
+        "siren": "211300041",
+        "dossier": "24071211",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5441,
+    "lng": 4.6513,
+    "population": 51811
+  },
+  {
+    "code": "83083",
+    "commune": "Montfort-sur-Argens",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 38878.0,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation thermique de l'Hôtel de ville",
+        "montant": 38878.0,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE MONTFORT SUR ARGENS",
+        "siren": "218300838",
+        "dossier": "24104886",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.486,
+    "lng": 6.1252,
+    "population": 1453
+  },
+  {
+    "code": "84080",
+    "commune": "Monteux",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 37996.17,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation de la cour de l'école Maternelle Lucie Aubrac",
+        "montant": 37996.17,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE MONTEUX",
+        "siren": "218400802",
+        "dossier": "23724523",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.033,
+    "lng": 4.9862,
+    "population": 13301
+  },
+  {
+    "code": "13019",
+    "commune": "Cabriès",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 36000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Aide exceptionnelle au logement pour la création de 12 logemens sociaux à Cabriès",
+        "montant": 36000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE CABRIES",
+        "siren": "211300199",
+        "dossier": "26359976",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.453,
+    "lng": 5.3467,
+    "population": 10240
+  },
+  {
+    "code": "13092",
+    "commune": "Saint-Chamas",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 36000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Après une étude de faisabilité, SOLIHA Provence propose la réalisation de deux projets sur le même site : 9 logements d’habitat inclusif avec des espaces communs pour répondre aux besoins de l’APAR. Ce projet sera financé en PLAI adapté et géré par l’APAR. 6 logements sociaux classiques , financés en ANAH MOI et ANAH LCS Loc. Ils seront gérés par SOLIHA Provence.",
+        "montant": 36000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SAINT CHAMAS",
+        "siren": "211300926",
+        "dossier": "26605831",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5414,
+    "lng": 5.072,
+    "population": 8676
+  },
+  {
+    "code": "04008",
+    "commune": "Annot",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 33637.25,
+    "count": 2,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation de la friche d'entrée de ville",
+        "montant": 17637.25,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE D ANNOT",
+        "siren": "210400081",
+        "dossier": "23874872",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "Études d'avant-projet pour la requalification de la Place du Revelly, l'aménagement de la RD908 et la création d'un espace de stationnement perméable",
+        "montant": 16000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE D ANNOT",
+        "siren": "210400081",
+        "dossier": "24236192",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9631,
+    "lng": 6.6631,
+    "population": 1009
+  },
+  {
+    "code": "84001",
+    "commune": "Althen-des-Paluds",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 31785.74,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique et thermique de l'école maternelle",
+        "montant": 31785.74,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE ALTHEN DES PALUDS",
+        "siren": "218400018",
+        "dossier": "23138570",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0055,
+    "lng": 4.9585,
+    "population": 2960
+  },
+  {
+    "code": "13095",
+    "commune": "Saint-Marc-Jaumegarde",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 31631.2,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Acquisition d'une solution de détection des départs de feux sur la Sainte-Victoire",
+        "montant": 31631.2,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "SCE DEPARTEMENTAL INCENDIE ET SECOURS",
+        "siren": "281300020",
+        "dossier": "24914081",
+        "loc": "siege",
+        "motif": "territorial",
+        "dept_certain": true
+      }
+    ],
+    "lat": 43.5567,
+    "lng": 5.5202,
+    "population": 1273
+  },
+  {
+    "code": "83144",
+    "commune": "La Valette-du-Var",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 31112.56,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Désimperméabilisation, Végétalisation et réutilisation de l'eau dans une cour d'école maternelle",
+        "montant": 31112.56,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE LA VALETTE DU VAR",
+        "siren": "218301448",
+        "dossier": "24007304",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.1484,
+    "lng": 5.9893,
+    "population": 23719
+  },
+  {
+    "code": "04208",
+    "commune": "Simiane-la-Rotonde",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 30000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Mission de programmation du projet Regain",
+        "montant": 30000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE SIMIANE LA ROTONDE",
+        "siren": "210402087",
+        "dossier": "26376575",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0047,
+    "lng": 5.5659,
+    "population": 609
+  },
+  {
+    "code": "04220",
+    "commune": "Les Thuiles",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 29600.0,
+    "count": 1,
+    "demarche_short": "Prévention des risques émergents en montagne",
+    "projets": [
+      {
+        "nom": "BUSAGE DU RAVIN \"FONTARACHE\"",
+        "montant": 29600.0,
+        "demarche_short": "Prévention des risques émergents en montagne",
+        "beneficiaire": "COMMUNE LES THUILES",
+        "siren": "210402202",
+        "dossier": "25999870",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.3917,
+    "lng": 6.5584,
+    "population": 361
+  },
+  {
+    "code": "84008",
+    "commune": "Le Barroux",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 28608.0,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "FV Mesure prévention incendies - Projet bâche - LE BARROUX",
+        "montant": 28608.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE LE BARROUX",
+        "siren": "218400083",
+        "dossier": "23980537",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1591,
+    "lng": 5.1046,
+    "population": 662
+  },
+  {
+    "code": "05109",
+    "commune": "Puy-Saint-Pierre",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 28000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "ETUDE DE PROGRAMMATION URBAINE DU PINET",
+        "montant": 28000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE PUY ST PIERRE",
+        "siren": "210501094",
+        "dossier": "23365389",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.8974,
+    "lng": 6.6047,
+    "population": 518
+  },
+  {
+    "code": "83062",
+    "commune": "La Garde",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 26904.2,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "Renaturation de la cour du Collège Jacques-Yves Cousteau à la Garde",
+        "montant": 26904.2,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "DEPARTEMENT DU VAR",
+        "siren": "228300018",
+        "dossier": "25261579",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.129,
+    "lng": 6.0162,
+    "population": 26476
+  },
+  {
+    "code": "83091",
+    "commune": "Pierrefeu-du-Var",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 26000.0,
+    "count": 1,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "ACTION 0.1 PAPI - ANNEE 2025- Animer le PAPI Gapeau et superviser la mise en œuvre des actions",
+        "montant": 26000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "SYNDICAT MIXTE BASSIN VERSANT DU GAPEAU",
+        "siren": "200046795",
+        "dossier": "21383213",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.2351,
+    "lng": 6.1798,
+    "population": 6084
+  },
+  {
+    "code": "04201",
+    "commune": "Saumane",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 24000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Programmation de 6 logements sociaux (3PLUS et 3PLAI) dans le cadre d'une opération RHI financé par l'ANAH en coeur villageois",
+        "montant": 24000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE SAUMANE",
+        "siren": "210402012",
+        "dossier": "24878705",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0829,
+    "lng": 5.6808,
+    "population": 130
+  },
+  {
+    "code": "13033",
+    "commune": "Ensuès-la-Redonne",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 24000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Projet de Cœur de village - revitalisation de l'habitat délaissé - création de six logements sociaux",
+        "montant": 24000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE D'ENSUES LA REDONNE",
+        "siren": "211300330",
+        "dossier": "26714545",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.3554,
+    "lng": 5.188,
+    "population": 5757
+  },
+  {
+    "code": "83120",
+    "commune": "Saint-Zacharie",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 23040.0,
+    "count": 1,
+    "demarche_short": "Renaturation des villes et villages",
+    "projets": [
+      {
+        "nom": "VEGETALISATION DE LA COUR D'ECOLE MATERNELLE SIMONE VEIL DANS LE CADRE DU PROJET \"COUR JARDIN, TOUS JARDINIERS\"",
+        "montant": 23040.0,
+        "demarche_short": "Renaturation des villes et villages",
+        "beneficiaire": "COMMUNE DE SAINT ZACHARIE",
+        "siren": "218301208",
+        "dossier": "23869028",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.3749,
+    "lng": 5.7164,
+    "population": 5879
+  },
+  {
+    "code": "04116",
+    "commune": "Les Mées",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 21440.0,
+    "count": 2,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "ETUDE PRELIMINAIRE POUR LA DEFINITION DE LA STRATEGIE DE PROTECTION DU VILLAGE DES MEES (04) CONTRE LE RISQUE EBOULEMENT",
+        "montant": 13200.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE LES MEES",
+        "siren": "210401162",
+        "dossier": "25856728",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      },
+      {
+        "nom": "OLD CAMPING MUNICIPAL LA PINEDE",
+        "montant": 8240.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE LES MEES",
+        "siren": "210401162",
+        "dossier": "24341895",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9956,
+    "lng": 5.9679,
+    "population": 4099
+  },
+  {
+    "code": "04229",
+    "commune": "Valbelle",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 20151.6,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Débroussaillage des abords des chemins communaux dans le cadre des OLD",
+        "montant": 20151.6,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE VALBELLE",
+        "siren": "210402293",
+        "dossier": "23289813",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1398,
+    "lng": 5.8753,
+    "population": 238
+  },
+  {
+    "code": "06079",
+    "commune": "Mandelieu-la-Napoule",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 20000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Demande de financement au titre du Fonds Vert 2025 pour la cession de logements sociaux dans le cadre de la politique de renouvellement urbain et de développement durable de la commune de Mandelieu. Programmation de 6 logements sociaux cédés à CDC Habitat et Euralia entre le 1er janvier et le 31 décembre 2025, dont :  5 logements de type T5, T4, et T3 (CDC Habitat)  1 logement de type T3 (Euralia). Le projet contribue à l'augmentation de l'offre de logements sociaux dans la commune et à la revitalisation de la zone urbaine.",
+        "montant": 20000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE MANDELIEU LA NAPOULE",
+        "siren": "210600797",
+        "dossier": "26181604",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.5334,
+    "lng": 6.918,
+    "population": 21640
+  },
+  {
+    "code": "13002",
+    "commune": "Allauch",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 20000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Solliciter le dispositif « Fonds vert- aide aux maires bâtisseurs » à hauteur de 20.000 € dans le cadre du projet d’acquisition-amélioration, par la société d’HLM ERILIA, de 5 logements dont 3 PLUS et 2 PLAI situés rue Etienne Louis et ce à raison de 4.000 € par logement.",
+        "montant": 20000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE D ALLAUCH",
+        "siren": "211300025",
+        "dossier": "26451918",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.3522,
+    "lng": 5.5103,
+    "population": 21443
+  },
+  {
+    "code": "04096",
+    "commune": "Jausiers",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 19387.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "’AMO – PHASE 1 – POUR LA REQUALIFICATION  DU SITE DE TEKNOPARKE",
+        "montant": 19387.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "CC VALLEE DE L'UBAYE - SERRE-PONCON",
+        "siren": "200072304",
+        "dossier": "25143218",
+        "loc": "commune",
+        "motif": "hors_siege"
+      }
+    ],
+    "lat": 44.3795,
+    "lng": 6.7745,
+    "population": 1146
+  },
+  {
+    "code": "04140",
+    "commune": "Les Omergues",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 18957.6,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Débroussaillage des abords des chamins communaux dans le cadre des old",
+        "montant": 18957.6,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE LES OMERGUES",
+        "siren": "210401402",
+        "dossier": "25407839",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1513,
+    "lng": 5.5933,
+    "population": 135
+  },
+  {
+    "code": "83074",
+    "commune": "La Martre",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 17760.0,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Mise en place de nouveaux poteaux incendie",
+        "montant": 17760.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE LA MARTRE",
+        "siren": "218300747",
+        "dossier": "18183933",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7631,
+    "lng": 6.5914,
+    "population": 226
+  },
+  {
+    "code": "84054",
+    "commune": "L'Isle-sur-la-Sorgue",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 16000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Programme d'acquisition amélioration d'une bastide de 4 logements PLAI (2T2 et 2T3)",
+        "montant": 16000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE DE L ISLE SUR LA SORGUE",
+        "siren": "218400547",
+        "dossier": "25738776",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9191,
+    "lng": 5.0588,
+    "population": 20244
+  },
+  {
+    "code": "83086",
+    "commune": "Le Muy",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 16000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Commune du MUY : Programmation de 3 opérations pour un total de 94 logements sociaux dont 36 logements PLAI et 58 logements PLUS",
+        "montant": 16000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE LE MUY",
+        "siren": "218300861",
+        "dossier": "26756033",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.468,
+    "lng": 6.5844,
+    "population": 10118
+  },
+  {
+    "code": "84072",
+    "commune": "Mazan",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 15684.0,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Îlot des Jardins de l'Auzon",
+        "montant": 15684.0,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "COMMUNE DE MAZAN",
+        "siren": "218400729",
+        "dossier": "16716847",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0528,
+    "lng": 5.1333,
+    "population": 6285
+  },
+  {
+    "code": "05084",
+    "commune": "Montgardin",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 15529.57,
+    "count": 1,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Entretien de la végétation des systèmes d'endiguement",
+        "montant": 15529.57,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "CC SERRE-PONCON VAL D'AVANCE",
+        "siren": "200067320",
+        "dossier": "23111290",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 44.5419,
+    "lng": 6.2345,
+    "population": 481
+  },
+  {
+    "code": "04173",
+    "commune": "Saint-André-les-Alpes",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 14000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Études de diagnostic et d'avant-projet pour la rénovation énergétique et le réaménagement de la salle polyvalente",
+        "montant": 14000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE DE SAINT ANDRE LES ALPES",
+        "siren": "210401733",
+        "dossier": "24240870",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9711,
+    "lng": 6.5043,
+    "population": 1029
+  },
+  {
+    "code": "04030",
+    "commune": "Blieux",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 12013.0,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "Création d’une réserve incendie en lisière de massif forestier – Quartier de Thon, commune de Blieux (04)",
+        "montant": 12013.0,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE BLIEUX",
+        "siren": "210400305",
+        "dossier": "24972230",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.8772,
+    "lng": 6.3671,
+    "population": 60
+  },
+  {
+    "code": "84025",
+    "commune": "Cabrières-d'Avignon",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 11366.4,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "Rénovation énergétique des bâtiments publics",
+        "montant": 11366.4,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE DE CABRIERES D AVIGNON",
+        "siren": "218400257",
+        "dossier": "24322316",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.9034,
+    "lng": 5.1494,
+    "population": 1686
+  },
+  {
+    "code": "84106",
+    "commune": "Sainte-Cécile-les-Vignes",
+    "code_dept": "84",
+    "dept": "Vaucluse",
+    "montant": 10000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Animation du projet \"Hauts de Provence Rhodanienne\"",
+        "montant": 10000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "ASSOCIATION SYNDICALE AUTORISEE DU CANAL DE CARPENTRAS",
+        "siren": "200099745",
+        "dossier": "23834172",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 44.2344,
+    "lng": 4.8949,
+    "population": 2656
+  },
+  {
+    "code": "04079",
+    "commune": "L'Escale",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 10000.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Réalisation d'études préalables et de maîtrise d'œuvre dans le cadre du projet de désimperméabilisation et renaturation de la cour et du parvis de l'école de la commune de L'Escale",
+        "montant": 10000.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNE L ESCALE",
+        "siren": "210400792",
+        "dossier": "24126441",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.0777,
+    "lng": 6.0363,
+    "population": 1427
+  },
+  {
+    "code": "05093",
+    "commune": "Névache",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 8000.0,
+    "count": 1,
+    "demarche_short": "Mobilités durables en zones rurales",
+    "projets": [
+      {
+        "nom": "Etude de faisabilité pour la création d'un pôle d'échange multimodal rural au Roubion à Névache et aménagements connexes",
+        "montant": 8000.0,
+        "demarche_short": "Mobilités durables en zones rurales",
+        "beneficiaire": "COMMUNAUTE COMMUNES DU BRIANCONNAIS",
+        "siren": "240500439",
+        "dossier": "24301079",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 45.0487,
+    "lng": 6.616,
+    "population": 362
+  },
+  {
+    "code": "13034",
+    "commune": "Eygalières",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 8000.0,
+    "count": 1,
+    "demarche_short": "Aide aux maires bâtisseurs",
+    "projets": [
+      {
+        "nom": "Aménagement de deux logements sociaux communaux-impasse Bertholin",
+        "montant": 8000.0,
+        "demarche_short": "Aide aux maires bâtisseurs",
+        "beneficiaire": "COMMUNE D EYGALIERES",
+        "siren": "211300348",
+        "dossier": "26933702",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.7638,
+    "lng": 4.9554,
+    "population": 1773
+  },
+  {
+    "code": "06158",
+    "commune": "Villars-sur-Var",
+    "code_dept": "06",
+    "dept": "Alpes-Maritimes",
+    "montant": 7153.6,
+    "count": 1,
+    "demarche_short": "Recyclage foncier",
+    "projets": [
+      {
+        "nom": "Reconversion du Plan de Lunel en zone d’activité dédiée à l’économie circulaire et à la transition écologique",
+        "montant": 7153.6,
+        "demarche_short": "Recyclage foncier",
+        "beneficiaire": "ECOTEA",
+        "siren": "939939054",
+        "dossier": "23090794",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 43.9564,
+    "lng": 7.076,
+    "population": 780
+  },
+  {
+    "code": "04013",
+    "commune": "Aubignosc",
+    "code_dept": "04",
+    "dept": "Alpes-de-Haute-Provence",
+    "montant": 6954.68,
+    "count": 1,
+    "demarche_short": "Rénovation énergétique des bâtiments publics",
+    "projets": [
+      {
+        "nom": "RENOVATION COMPLETE D’UN LOGEMENT COMMUNAL",
+        "montant": 6954.68,
+        "demarche_short": "Rénovation énergétique des bâtiments publics",
+        "beneficiaire": "COMMUNE D AUBIGNOSC",
+        "siren": "210400131",
+        "dossier": "26276763",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 44.1211,
+    "lng": 5.9542,
+    "population": 616
+  },
+  {
+    "code": "83036",
+    "commune": "Cavalaire-sur-Mer",
+    "code_dept": "83",
+    "dept": "Var",
+    "montant": 6640.0,
+    "count": 1,
+    "demarche_short": "Appui à l'ingénierie des collectivités",
+    "projets": [
+      {
+        "nom": "Etude et campagne de sensibilisation \"prévention des feux de forêt\"",
+        "montant": 6640.0,
+        "demarche_short": "Appui à l'ingénierie des collectivités",
+        "beneficiaire": "COMMUNES FORESTIERES DU VAR-AGCE POLITIQUESENERGETIQUES DU VAR",
+        "siren": "414212753",
+        "dossier": "24937016",
+        "loc": "siege",
+        "motif": "territorial"
+      }
+    ],
+    "lat": 43.1797,
+    "lng": 6.5215,
+    "population": 8121
+  },
+  {
+    "code": "13086",
+    "commune": "Roquevaire",
+    "code_dept": "13",
+    "dept": "Bouches-du-Rhône",
+    "montant": 5360.7,
+    "count": 1,
+    "demarche_short": "Prévention des incendies de forêt et de végétation",
+    "projets": [
+      {
+        "nom": "PREVENTION DES RISQUES D’INCENDIE DE FORET ET DE VEGETATION",
+        "montant": 5360.7,
+        "demarche_short": "Prévention des incendies de forêt et de végétation",
+        "beneficiaire": "COMMUNE DE ROQUEVAIRE",
+        "siren": "211300868",
+        "dossier": "23413419",
+        "loc": "commune",
+        "motif": "porteur_commune"
+      }
+    ],
+    "lat": 43.3452,
+    "lng": 5.598,
+    "population": 8915
+  },
+  {
+    "code": "05122",
+    "commune": "La Roche-de-Rame",
+    "code_dept": "05",
+    "dept": "Hautes-Alpes",
+    "montant": 3000.0,
+    "count": 1,
+    "demarche_short": "Prévention des inondations",
+    "projets": [
+      {
+        "nom": "Entretien de la végétation du torrent du Bouchouse à la Roche de Rame",
+        "montant": 3000.0,
+        "demarche_short": "Prévention des inondations",
+        "beneficiaire": "COMMUNAUTE DE COMMUNES DU PAYS DES ECRINS",
+        "siren": "240500462",
+        "dossier": "24423561",
+        "loc": "commune",
+        "motif": "confirme"
+      }
+    ],
+    "lat": 44.7557,
+    "lng": 6.6215,
+    "population": 904
+  }
+]

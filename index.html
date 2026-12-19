@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fonds vert en Provence-Alpes-Côte d’Azur, 2023–2025 — carte non officielle</title>
+<meta name="description" content="Carte interactive non officielle des subventions du Fonds vert engagées en Provence-Alpes-Côte d’Azur de 2023 à 2025, établie à partir des données publiques de data.gouv.fr.">
+<meta property="og:title" content="Fonds vert en Provence-Alpes-Côte d’Azur — carte non officielle">
+<meta property="og:description" content="De 2023 à 2025, 1 417 projets et 364,9 M€ de subventions engagées en Provence-Alpes-Côte d’Azur, consultables par commune, mesure, département et programme territorial. Carte non officielle établie à partir des données de data.gouv.fr.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brunocpu.github.io/fonds-vert-paca-carto/">
+<meta property="og:image" content="https://brunocpu.github.io/fonds-vert-paca-carto/docs/screenshot.png">
+<meta property="og:image:alt" content="Carte de la région Provence-Alpes-Côte d’Azur : cercles proportionnels aux subventions du Fonds vert engagées dans chaque commune.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230B4F6C'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fff'/%3E%3C/svg%3E">
+<!-- Version 2.0. Historique : CHANGELOG.md ; méthode et limites : METHODOLOGIE.md -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+:root{
+  --accent:#0B4F6C;--accent-hover:#083B51;--accent-light:#E6F0F4;
+  --text:#1a1a1a;--text-2:#595959;--border:#d9d9d9;--bg:#f4f5f6;
+  --radius:6px;--radius-sm:4px;--shadow:0 1px 3px rgba(0,0,0,.12);
+  --panel-l:280px;--panel-r:268px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.45;font-size:13px;display:flex;flex-direction:column;overflow:hidden}
+button,input,select{font-family:inherit;font-size:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip-link{position:absolute;top:-100px;left:8px;z-index:10000;background:var(--accent);color:#fff;padding:8px 16px;font-weight:600;text-decoration:none;border-radius:0 0 var(--radius-sm) var(--radius-sm)}
+.skip-link:focus{top:0}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* En-tête et bandeau (dans le flux : rien ne se recouvre) */
+.header-bar{background:#fff;border-bottom:1px solid var(--border);padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;z-index:1100}
+.header-bar h1{font-size:17px;font-weight:700;color:var(--text);letter-spacing:-.2px}
+.header-bar h1 .period{color:var(--accent)}
+.header-bar .subtitle{font-size:13px;color:var(--text-2);flex:1 1 0;min-width:200px}
+[tabindex="-1"]:focus{outline:none}
+.years{display:flex;gap:4px;margin-left:auto}
+.year-btn{min-height:32px;padding:4px 12px;border:1px solid var(--accent);border-radius:var(--radius-sm);background:#fff;color:var(--accent);font-weight:600;cursor:pointer}
+.year-btn:hover{background:var(--accent-light)}
+.year-btn[aria-pressed="true"]{background:var(--accent);color:#fff}
+.year-select{display:none;margin-left:auto;min-height:40px;padding:4px 8px;border:1px solid var(--accent);border-radius:var(--radius-sm);background:#fff;color:var(--accent);font-weight:600}
+.notice{background:#FFF8E1;border-bottom:1px solid #f0d68a;color:#5D4037;padding:5px 16px;font-size:12px;text-align:center;z-index:1100}
+.notice a,.notice button.linklike{color:var(--accent);font-weight:600}
+.linklike{background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
+
+/* Zone carte */
+.map-area{position:relative;flex:1;min-height:0}
+#map{position:absolute;inset:0;background:#fff}
+.active-filters{position:absolute;top:10px;left:calc(var(--panel-l) + 28px);right:calc(var(--panel-r) + 28px);z-index:1000;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}
+.chip{pointer-events:auto;display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 6px 3px 10px;font-size:12px;box-shadow:var(--shadow)}
+.chip button{position:relative;border:none;background:var(--accent-light);color:var(--accent);border-radius:50%;width:22px;height:22px;cursor:pointer;font-size:13px;line-height:1}
+.chip button::after{content:"";position:absolute;inset:-11px}
+.chip.reset{background:var(--accent);color:#fff;padding:3px 10px;cursor:pointer;border:none}
+.empty-state{position:absolute;top:56px;left:50%;transform:translateX(-50%);z-index:1000;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 18px;text-align:center;display:none}
+.empty-state button{margin-top:8px}
+.map-legend{position:absolute;left:calc(var(--panel-l) + 22px);bottom:20px;z-index:900;background:rgba(255,255,255,.94);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 10px;font-size:11px;color:var(--text-2);display:flex;gap:14px;align-items:flex-end}
+.map-legend .lg-sym{display:flex;flex-direction:column;gap:4px}
+.map-legend .lg-sym span{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.map-legend .ramp{display:flex;gap:2px;margin-top:3px}.map-legend .ramp i{width:16px;height:9px;display:block}
+
+/* Panneaux */
+.panel{position:absolute;top:10px;bottom:10px;z-index:1000;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow-y:auto;padding:14px;scrollbar-width:thin;scrollbar-color:#c4c9cc transparent}
+.panel::-webkit-scrollbar{width:8px}.panel::-webkit-scrollbar-thumb{background:#c4c9cc;border-radius:4px}
+.filters-panel{left:10px;width:var(--panel-l)}
+.stats-panel{right:10px;width:var(--panel-r)}
+.panel h2{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.panel h2 .linklike{font-size:12px;text-transform:none;letter-spacing:0;font-weight:600}
+.panel-close{display:none;border:none;background:none;font-size:22px;cursor:pointer;color:var(--text-2);width:44px;height:44px}
+.section{margin-bottom:14px}
+.section h3,.section-title{font-size:12px;font-weight:700;color:var(--text);margin-bottom:6px;display:block}
+.hint{font-size:11px;color:var(--text-2)}
+.btn{min-height:30px;padding:4px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:#fff;cursor:pointer;font-size:12px}
+.btn:hover{border-color:var(--accent)}
+.btn-primary{border-color:var(--accent);color:var(--accent);font-weight:600}
+.btn-primary:hover{background:var(--accent);color:#fff}
+.chips-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.chips-grid.one{grid-template-columns:1fr}
+.opt{min-height:30px;padding:4px 8px;border:1px solid var(--border);border-radius:var(--radius-sm);background:#fff;text-align:left;cursor:pointer;font-size:12px;line-height:1.25}
+.opt:hover{border-color:var(--accent)}
+.opt[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.cb-row{display:flex;align-items:flex-start}
+.cb-row .cb{flex:1}
+.cb{display:flex;align-items:flex-start;gap:7px;padding:3px 4px;border-radius:var(--radius-sm);cursor:pointer;font-size:12px}
+.cb:hover{background:#f3f5f6}
+.cb input{width:16px;height:16px;margin-top:1px;accent-color:var(--accent);flex-shrink:0}
+.swatch{width:11px;height:11px;border-radius:50%;flex-shrink:0;margin-top:2px;border:1px solid rgba(0,0,0,.25)}
+.axe{font-size:11px;font-weight:700;color:var(--text-2);margin:8px 0 2px}
+.linkbar{font-size:12px;margin-top:6px;color:var(--text-2)}
+.linkbar .linklike{color:var(--accent);font-weight:600;min-height:24px}
+.info-btn{position:relative;border:none;background:none;color:var(--accent);cursor:pointer;font-size:12px;width:22px;height:22px;border-radius:50%;flex-shrink:0}
+.info-btn::after{content:"";position:absolute;inset:-11px}
+.info-btn:hover{background:var(--accent-light)}
+.info-text{display:none;font-size:11px;color:var(--text-2);background:#f6f8f9;border-left:3px solid var(--accent);padding:6px 8px;margin:2px 0 6px;border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.info-text.open{display:block}
+.sym{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;flex-shrink:0}
+.sym-loc{background:rgba(0,114,178,.6);border:1.5px solid #fff;box-shadow:0 0 0 1px #0072B2}
+.sym-nonloc{background:transparent;border:1.5px dashed #444}
+.sym-sans{width:7px;height:7px;background:#fff;border:1.5px solid #616161}
+
+/* Recherche */
+.search-wrap{position:relative}
+.search-wrap input{width:100%;min-height:36px;padding:6px 32px 6px 30px;border:1px solid var(--border);border-radius:var(--radius-sm);background:#fff}
+.search-wrap svg{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:14px;height:14px;opacity:.55}
+.search-clear{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:none;background:none;width:28px;height:28px;cursor:pointer;color:var(--text-2);font-size:16px;display:none}
+.search-results{position:fixed;z-index:3100;background:#fff;border:1px solid var(--border);border-radius:var(--radius-sm);max-height:360px;overflow-y:auto;box-shadow:0 4px 12px rgba(0,0,0,.14);width:340px;max-width:calc(100vw - 16px);display:none}
+.search-results .pills{display:flex;gap:4px;padding:6px 8px;border-bottom:1px solid var(--border);background:#f8f9fa;flex-wrap:wrap;align-items:center}
+.pill{font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:#fff;cursor:pointer;font-weight:600;color:var(--text-2)}
+.pill[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill:disabled{opacity:.4;cursor:default}
+.res-group{font-size:11px;font-weight:700;color:var(--text-2);padding:6px 10px 2px;text-transform:uppercase;letter-spacing:.4px}
+.res{display:block;width:100%;text-align:left;border:none;border-bottom:1px solid #f0f0f0;background:#fff;padding:7px 10px;cursor:pointer;font-size:12px}
+.res:hover,.res:focus{background:var(--accent-light)}
+.res .meta{color:var(--text-2);font-size:11px;display:flex;justify-content:space-between;gap:6px}
+.res mark{background:#FFE8A3;padding:0 1px;border-radius:2px}
+.res-total{padding:6px 10px;font-size:11px;color:var(--text-2)}
+
+/* Panneau « Synthèse » */
+.tabs{display:flex;border-bottom:1px solid var(--border);margin-bottom:10px}
+.tabs button{flex:1;min-height:34px;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;font-size:12px;font-weight:600;color:var(--text-2);cursor:pointer}
+.tabs button:hover{color:var(--accent)}
+.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.toggle{display:flex;border:1px solid var(--accent);border-radius:var(--radius-sm);overflow:hidden;margin-bottom:10px}
+.toggle button{flex:1;min-height:30px;border:none;background:#fff;font-size:12px;font-weight:600;color:var(--accent);cursor:pointer}
+.toggle button:not(:last-child){border-right:1px solid var(--accent)}
+.toggle button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.stat-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:5px}
+.stat-label{font-size:12px;color:var(--text-2);display:flex;align-items:center;gap:2px}
+.stat-value{font-size:14px;font-weight:700;color:var(--text);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stat-key{font-size:20px;color:var(--accent)}
+.stat-sub-row .stat-label{padding-left:10px;font-size:11px}
+.stat-sub-row .stat-value{font-size:12px}
+.sep{border-top:1px solid #eee;margin:10px 0}
+.subtitle-s{font-size:12px;font-weight:700;margin-bottom:6px}
+.legend-mes{display:flex;flex-direction:column;gap:3px}
+.legend-mes div{display:flex;align-items:flex-start;gap:6px;font-size:11px}
+.legend-mes .lbl{flex:1}
+.legend-mes .pct{color:var(--text-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.top5 button{display:flex;justify-content:space-between;gap:8px;width:100%;border:none;background:none;padding:3px 2px;cursor:pointer;font-size:12px;text-align:left;border-radius:var(--radius-sm)}
+.top5 button:hover{background:var(--accent-light)}
+.top5 .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{background:#eef1f3;border-radius:3px;height:8px;overflow:hidden;margin:2px 0}
+.bar div{background:var(--accent);height:100%}
+table.strates{width:100%;border-collapse:collapse;font-size:11px}
+table.strates th,table.strates td{padding:3px 2px;text-align:right;border-bottom:1px solid #f0f0f0;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.strates th:first-child,table.strates td:first-child{text-align:left}
+table.strates th{color:var(--text-2);font-weight:600}
+details.box{border:1px solid var(--border);border-radius:var(--radius-sm);padding:6px 8px;margin-bottom:10px;background:#fbfcfc}
+details.box summary{cursor:pointer;font-weight:700;font-size:12px;color:var(--accent);min-height:24px}
+details.box ul{padding-left:16px;font-size:12px;margin-top:6px}
+details.box li{margin-bottom:4px}
+details.box p{font-size:11px;color:var(--text-2);margin-top:6px}
+#methodContent p{font-size:12px;color:var(--text)}
+.list-table{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.list-table th{position:sticky;top:0;background:#fff;text-align:left;color:var(--text-2);font-weight:600;font-size:11px;border-bottom:1px solid var(--border);padding:0}
+.list-table th button{width:100%;min-height:28px;border:none;background:none;font:inherit;color:inherit;text-align:inherit;padding:4px 2px;cursor:pointer}
+.list-table th button:hover{color:var(--accent)}
+.list-table th[aria-sort="ascending"] button::after{content:" ▲";font-size:9px}
+.list-table th[aria-sort="descending"] button::after{content:" ▼";font-size:9px}
+.list-table td{border-bottom:1px solid #f0f0f0;padding:3px 2px;font-variant-numeric:tabular-nums}
+.list-table td:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.list-table td.r,.list-table th.r{text-align:right}
+.list-table td button{border:none;background:none;color:var(--accent);cursor:pointer;text-align:left;padding:2px 0;font-size:12px;text-decoration:underline;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.export-btn{display:block;width:100%;margin-top:10px}
+.mobile-only{display:none}
+
+/* Carte : libellés, fenêtres de détail */
+.dept-label{background:none!important;border:none!important;box-shadow:none!important;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#222;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
+.leaflet-tile-pane{filter:grayscale(1) contrast(.75) brightness(1.1);opacity:.6}
+.leaflet-control-attribution{background:rgba(255,255,255,.85)!important;font-size:10px!important}
+.leaflet-popup-content-wrapper{border-radius:var(--radius)!important;box-shadow:0 4px 16px rgba(0,0,0,.15)!important}
+.leaflet-popup-content{margin:12px 14px!important;line-height:1.45!important;font-size:12px}
+.leaflet-container a.leaflet-popup-close-button{width:32px;height:32px;font-size:22px;line-height:30px;color:var(--text-2)}
+.p-title{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:2px;padding-right:20px}
+.p-title:focus{outline:none}
+.p-sub{font-size:12px;color:var(--text-2);margin-bottom:8px}
+.p-row{display:flex;justify-content:space-between;gap:10px;margin-bottom:3px;font-size:12px}
+.p-row .l{color:var(--text-2);display:flex;align-items:center;gap:5px}
+.p-row .v{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.p-years{font-size:11px;color:var(--text-2);margin-top:6px;padding-top:6px;border-top:1px dashed #ddd}
+.p-epci{font-size:11px;background:#f6f8f9;border-radius:var(--radius-sm);padding:6px 8px;margin-top:8px}
+.p-epci button{margin-top:4px}
+.p-sec{margin-top:10px;padding-top:8px;border-top:1px solid #eee}
+.p-sec h4{font-size:12px;color:var(--accent);margin-bottom:2px;display:flex;align-items:center;gap:6px}
+.p-note{font-size:11px;color:var(--text-2);font-style:italic;margin-bottom:5px}
+.p-item{margin-bottom:7px;font-size:12px}
+.p-item .y,.p-item .who{color:var(--text-2);font-size:11px}
+.p-item .why{color:#5a3b8e;font-size:11px;display:block}
+.p-item .amt{font-weight:700;font-variant-numeric:tabular-nums}
+.p-more{min-height:28px}
+
+/* Mobile */
+.mobile-bar{display:none}
+@media(max-width:820px){
+  body{font-size:14px}
+  .header-bar{padding:8px 12px;gap:6px}
+  .header-bar h1{font-size:15px;flex:1 1 60%}
+  .header-bar .subtitle{order:3;width:100%;font-size:12px}
+  .years{display:none}
+  .year-select{display:block}
+  .notice{font-size:11px;padding:4px 10px}
+  .notice .long{display:none}
+  .panel{display:none;position:fixed;top:0;bottom:0;left:0;right:0;width:auto;border-radius:0;z-index:3000;padding:12px 16px 80px}
+  .panel.open{display:block}
+  .panel-close{display:inline-block}
+  .active-filters{left:10px;right:10px}
+  .map-legend{display:none}
+  .mobile-only{display:block}
+  .mobile-bar{display:flex;gap:8px;position:absolute;left:10px;right:10px;bottom:22px;z-index:1001;justify-content:space-between}
+  .mobile-bar button{min-height:44px;padding:8px 16px;border:1px solid var(--accent);border-radius:22px;background:#fff;color:var(--accent);font-weight:700;box-shadow:var(--shadow)}
+  .opt,.btn,.cb,.tabs button,.toggle button,.res,.pill,.list-table td button,.list-table th button,.top5 button{min-height:44px}
+  .search-results{width:calc(100vw - 32px)}
+  .leaflet-bottom{margin-bottom:64px}
+  .leaflet-popup-content{margin:10px 12px!important}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a href="#listPanelTab" class="skip-link">Accéder à la liste des communes</a>
+<header class="header-bar">
+  <h1>Fonds vert en Provence-Alpes-Côte d’Azur <span class="period" id="periodLabel">2023–2025</span></h1>
+  <span class="subtitle num" id="headerStats"></span>
+  <div class="years" role="group" aria-label="Millésime">
+    <button class="year-btn" data-year="2023" aria-pressed="false">2023</button>
+    <button class="year-btn" data-year="2024" aria-pressed="false">2024</button>
+    <button class="year-btn" data-year="2025" aria-pressed="false">2025</button>
+    <button class="year-btn" data-year="all" aria-pressed="true">2023–2025</button>
+  </div>
+  <label class="sr-only" for="yearSelect">Millésime</label>
+  <select class="year-select" id="yearSelect">
+    <option value="all" selected>2023–2025</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option>
+  </select>
+</header>
+<div class="notice" role="note"><strong>Site non officiel</strong><span class="long"> · Données : <a href="https://www.data.gouv.fr/datasets/fonds-vert-liste-des-projets-subventionnes">Fonds vert</a> (ministère de la Transition écologique, data.gouv.fr) · <a href="https://www.data.gouv.fr/datasets/617322c7c8e7b27041570e71">programmes de l’ANCT</a> · <a href="https://www.collectivites-locales.gouv.fr/cohesion-territoriale/france-ruralites-revitalisation">zonage FRR (DGCL)</a> · <a href="https://geo.api.gouv.fr">Insee (geo.api.gouv.fr)</a> · <a href="https://recherche-entreprises.api.gouv.fr">répertoire Sirene</a></span> · <button class="linklike" id="openMethod">Sources et méthode</button><span class="long"> · <a href="https://github.com/brunocpu/fonds-vert-paca-carto">Code source</a></span> · <a href="mentions-legales.html">Mentions légales</a> · <a href="donnees-personnelles.html">Données personnelles</a> · <a href="sources.html">Sources et licences</a></div>
+
+<div class="map-area">
+  <div id="map" role="region" aria-roledescription="carte" aria-label="Carte des subventions du Fonds vert par commune. La liste des communes, accessible au clavier, figure dans le panneau « Synthèse »."></div>
+  <div class="active-filters" id="activeFilters"></div>
+  <div class="empty-state" id="emptyState" role="status"><p>Aucun projet ne correspond aux critères sélectionnés.</p><button class="btn btn-primary" data-action="reset">Réinitialiser les filtres</button></div>
+  <div class="map-legend" id="mapLegend" role="group" aria-label="Légende de la carte"></div>
+
+  <nav class="panel filters-panel" id="filtersPanel" aria-label="Filtres de la carte">
+    <h2>Filtres <span><button class="linklike" data-action="reset">Réinitialiser</button><button class="panel-close" aria-label="Fermer les filtres" data-action="close-panels">×</button></span></h2>
+
+    <div class="section">
+      <label class="section-title" for="searchInput">Rechercher</label>
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" role="combobox" placeholder="Commune, projet, porteur…" autocomplete="off" aria-describedby="searchHelp" aria-controls="searchResults" aria-haspopup="dialog" aria-expanded="false">
+        <button class="search-clear" id="searchClear" aria-label="Effacer la recherche">×</button>
+      </div>
+      <p class="sr-only" id="searchHelp">Recherche sans distinction d’accents ni de majuscules ; flèche vers le bas pour parcourir les résultats.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-title">Localisation</span>
+      <div class="cb-row"><div class="cb" style="cursor:default"><span style="width:16px"></span><span class="sym sym-loc"></span><span>Projets localisés</span></div><button class="info-btn" aria-expanded="false" aria-controls="infoLoc" aria-label="Définition des projets localisés">ⓘ</button></div>
+      <div class="info-text" id="infoLoc">Lieu de réalisation établi ou présumé : projet porté par la commune, commune citée dans l’intitulé ou le résumé du projet ou dans une source publique, ou commune indiquée par la source et distincte de celle du siège du porteur.</div>
+      <div class="cb-row"><label class="cb"><input type="checkbox" id="siegeToggle" checked><span class="sym sym-nonloc"></span><span>Projets non localisés</span></label><button class="info-btn" aria-expanded="false" aria-controls="infoNonLoc" aria-label="Définition des projets non localisés">ⓘ</button></div>
+      <div class="info-text" id="infoNonLoc">Lieu de réalisation non établi : le cercle est placé en général sur la commune du siège du porteur (intercommunalité, syndicat, département, entreprise…) et, pour 21 lignes de 2023, par défaut au chef-lieu du département. Cette catégorie comprend aussi les projets à vocation territoriale ou répartis sur plusieurs sites.</div>
+      <label class="cb"><input type="checkbox" id="sansToggle"><span class="sym sym-sans" style="margin:3px 2px"></span><span>Communes sans projet localisé</span></label>
+    </div>
+
+    <div class="section">
+      <span class="section-title" id="mesLbl">Mesures</span>
+      <div id="mesureFilters" role="group" aria-labelledby="mesLbl"></div>
+      <div class="linkbar"><button class="linklike" data-action="mesures-on">Tout cocher</button> · <button class="linklike" data-action="mesures-off">Tout décocher</button></div>
+    </div>
+
+    <div class="section">
+      <span class="section-title" id="deptLbl">Départements</span>
+      <div class="chips-grid one" id="deptFilters" role="group" aria-labelledby="deptLbl"></div>
+    </div>
+
+    <div class="section">
+      <span class="section-title" id="progLbl">Programmes et zonages</span>
+      <div class="chips-grid one" id="progFilters" role="group" aria-labelledby="progLbl"></div>
+    </div>
+  </nav>
+
+  <aside class="panel stats-panel" id="statsPanel" aria-label="Synthèse et liste des communes">
+    <h2>Synthèse <button class="panel-close" aria-label="Fermer le panneau" data-action="close-panels">×</button></h2>
+    <div class="tabs" role="tablist" aria-label="Contenu du panneau">
+      <button role="tab" id="statsTab" aria-selected="true" aria-controls="statsView" tabindex="0">Chiffres clés</button>
+      <button role="tab" id="listPanelTab" aria-selected="false" aria-controls="listView" tabindex="-1">Liste des communes</button>
+    </div>
+    <div id="statsView" role="tabpanel" aria-labelledby="statsTab">
+      <details class="box" id="readMap">
+        <summary>Guide de lecture</summary>
+        <ul>
+          <li>Un cercle regroupe les projets d’une commune.</li>
+          <li><span class="sym sym-loc"></span> Projets localisés ; <span class="sym sym-nonloc"></span> projets non localisés, placés en général au siège du porteur. Une commune peut porter les deux cercles.</li>
+          <li>Surface proportionnelle aux subventions engagées (taille minimale pour les plus petits montants) ; couleur de la mesure la plus dotée.</li>
+        </ul>
+      </details>
+      <div class="toggle" role="group" aria-label="Mode d’affichage des chiffres">
+        <button id="modeMontant" aria-pressed="true">Montants</button>
+        <button id="modeHab" aria-pressed="false">Par habitant (départements)</button>
+      </div>
+      <div id="statsContent"></div>
+      <button class="btn btn-primary export-btn" id="exportBtn">Télécharger (CSV)</button>
+      <details class="box" id="methodBox" style="margin-top:10px">
+        <summary>Sources et méthode</summary>
+        <div id="methodContent"></div>
+      </details>
+    </div>
+    <div id="listView" role="tabpanel" aria-labelledby="listPanelTab" hidden>
+      <p class="hint" id="listCount" style="margin-bottom:6px"></p>
+      <table class="list-table"><caption class="sr-only">Communes affichées : projets, montant des projets localisés et montant total</caption>
+        <thead><tr><th scope="col" style="width:40%" data-k="nom"><button data-sort="nom">Commune</button></th><th scope="col" class="r" style="width:16%" data-k="count"><button data-sort="count">Projets</button></th><th scope="col" class="r" style="width:22%" data-k="loc"><button data-sort="loc">Localisés</button></th><th scope="col" class="r" style="width:22%" data-k="tot"><button data-sort="tot">Total</button></th></tr></thead>
+        <tbody id="listBody"></tbody>
+      </table>
+    </div>
+  </aside>
+
+  <div class="mobile-bar"><button data-panel="filtersPanel" id="mbFilters">Filtres</button><button data-panel="statsPanel">Synthèse</button></div>
+</div>
+<div class="search-results" id="searchResults" role="dialog" aria-label="Résultats de la recherche"></div>
+<div class="sr-only" id="srStatus" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="programmes_anct.js"></script>
+<script src="logique.js"></script>
+<script>
+// ============================================================
+// RÉFÉRENTIELS
+// ============================================================
+// Référentiel des mesures : étiquettes = valeurs de DEMARCHE_SHORT (build_map.py), hors « Soutien aux PCAET » (aucun projet en PACA) ; cf. METHODOLOGIE.md.
+// Palette : une couleur distincte par mesure, une famille de teintes par axe du Fonds vert (bleus : performance
+// environnementale ; verts, bleu-vert et vermillon : adaptation ; teintes chaudes et violettes : cadre de vie ;
+// gris : mesure transversale). Base : palettes Okabe-Ito et Paul Tol.
+const MESURE_COLORS={"Rénovation énergétique des bâtiments publics":"#0072B2","Rénovation des parcs de luminaires d'éclairage public":"#56B4E9","Tri et valorisation des biodéchets":"#332288","Aide aux maires bâtisseurs":"#A6BDDB","Renaturation des villes et villages":"#009E73","Prévention des inondations":"#004D40","Prévention des incendies de forêt et de végétation":"#D55E00","Prévention des risques émergents en montagne":"#999933","Recul du trait de côte":"#80CDC1","Biodiversité":"#C2A5CF","Recyclage foncier":"#E69F00","Zones à faibles émissions (ZFE)":"#CC79A7","Covoiturage":"#DDCC77","Mobilités durables en zones rurales":"#8C6D31","Aménagements cyclables":"#882255","Territoires d'industrie":"#AA4499","Transition écologique maritime":"#F4A582","Appui à l'ingénierie des collectivités":"#7F7F7F"};
+const MESURE_AXES=[
+  ['Performance environnementale',['Rénovation énergétique des bâtiments publics',"Rénovation des parcs de luminaires d'éclairage public",'Tri et valorisation des biodéchets','Aide aux maires bâtisseurs']],
+  ['Adaptation au changement climatique',['Renaturation des villes et villages','Prévention des inondations','Prévention des incendies de forêt et de végétation','Prévention des risques émergents en montagne','Recul du trait de côte']],
+  ['Cadre de vie',['Recyclage foncier','Zones à faibles émissions (ZFE)','Covoiturage','Mobilités durables en zones rurales','Aménagements cyclables',"Territoires d'industrie",'Transition écologique maritime','Biodiversité']],
+  ['Mesure transversale',["Appui à l'ingénierie des collectivités"]]
+];
+// Trait des cercles en pointillés : teinte assombrie lorsque c’est nécessaire pour un contraste d’au moins 3:1 sur le fond de carte
+const STROKE={"#56B4E9":"#4590BA","#A6BDDB":"#78889E","#009E73":"#009B71","#999933":"#8A8A2E","#80CDC1":"#5A9087","#C2A5CF":"#9A7FA8","#E69F00":"#B37C00","#CC79A7":"#BC6F9A","#DDCC77":"#92874F","#F4A582":"#B57A60"};
+// Motifs de localisation (identiques à MOTIFS dans build_map.py ; détail par projet : data/registre_localisation.csv)
+const MOTIFS={territorial:"Projet à vocation territoriale ou réparti sur plusieurs sites",relocalise:"Lieu de réalisation déduit de l’intitulé ou du résumé du projet",source_en_ligne:"Lieu de réalisation établi d’après une source publique en ligne",confirme:"Commune citée ou désignée par l’intitulé ou le résumé du projet",porteur_commune:"Projet porté par la commune",hors_siege:"Projet rattaché par la source à une commune distincte de celle du siège du porteur",siege:"Lieu de réalisation non établi ; projet rattaché à la commune du siège du porteur",non_etabli:"Lieu de réalisation non établi ; projet rattaché à la commune indiquée par la source",siege_2023:"Commune non renseignée dans la source 2023 ; projet rattaché à la commune du siège du porteur",prefecture:"Commune non renseignée dans la source 2023 ; projet rattaché par défaut au chef-lieu du département"};
+const DEPT_NAMES={"04":"Alpes-de-Haute-Provence","05":"Hautes-Alpes","06":"Alpes-Maritimes","13":"Bouches-du-Rhône","83":"Var","84":"Vaucluse"};
+const DEPT_CENTROIDS={"04":[44.05,6.2],"05":[44.65,6.3],"06":[43.85,7.1],"13":[43.45,5.1],"83":[43.4,6.3],"84":[44.05,5.1]};
+// Programmes de l’ANCT (programmes_anct.js) et zonage France ruralités revitalisation (FRR_PACA, data.js)
+const PROG_LIST=[['PVD','Petites villes de demain'],['ACV','Action cœur de ville'],['VA','Villages d’avenir'],['FRR','France ruralités revitalisation (FRR)'],['FRRP','FRR+']];
+const STRATES=[[0,500,'Moins de 500'],[500,2000,'500 à 1 999'],[2000,3500,'2 000 à 3 499'],[3500,10000,'3 500 à 9 999'],[10000,1e12,'10 000 et plus']];
+const HAB_RAMP=['#C9DEE7','#9CC0D0','#6A9DB5','#3A7896','#0B4F6C']; // classes des euros par habitant (carte et barres)
+const YEARS=[2023,2024,2025];
+const DATA_BY_YEAR={2023:DATA_2023,2024:DATA_2024,2025:DATA_2025};
+YEARS.forEach(y=>DATA_BY_YEAR[y].forEach(d=>d.projets.forEach(p=>{p.annee=y;})));
+const COMMUNES=Object.fromEntries(COMMUNES_PACA.map(([code,nom,dept,pop,lat,lng,epci])=>[code,{code,nom,dept,pop,lat,lng,epci}]));
+
+// ============================================================
+// OUTILS
+// ============================================================
+const nf=new Intl.NumberFormat('fr-FR');
+function fmtInt(n){return nf.format(Math.round(n));}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function disp(s){return String(s||'').replace(/'/g,'’');} // apostrophe typographique à l’affichage
+function color(m){return MESURE_COLORS[m]||'#999';}
+function stroke(c){return STROKE[c]||c;}
+function periodLabel(){return currentYear==='all'?YEARS[0]+'–'+YEARS[YEARS.length-1]:String(currentYear);}
+function nbDossiers(ps){return new Set(ps.map(p=>p.dossier)).size;}
+function surPeriode(){return (currentYear==='all'?'sur la période ':'en ')+periodLabel();} // « sur la période 2023–2025 » ou « en 2025 »
+function nbYears(){return currentYear==='all'?YEARS.length:1;}
+function projName(n){n=disp(n);return n.length>180?'<span title="'+esc(n)+'">'+esc(n.slice(0,180))+'…</span>':esc(n);}
+function hl(text,qn){ // surligne une requête normalisée dans le texte d’origine (index 1:1 pour du texte NFC)
+  text=disp(text);if(!qn)return esc(text);const i=norm(text).indexOf(qn);if(i<0)return esc(text);
+  return esc(text.slice(0,i))+'<mark>'+esc(text.slice(i,i+qn.length))+'</mark>'+esc(text.slice(i+qn.length));}
+function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+// Programme ou zonage d’une commune
+function inProg(code,k){
+  if(k==='FRR')return !!FRR_PACA[code];
+  if(k==='FRRP')return FRR_PACA[code]==='FRR_PLUS';
+  return !!ANCT_PROGRAMMES[code]&&ANCT_PROGRAMMES[code].indexOf(k)>=0;
+}
+// Commune retenue par les filtres territoriaux (département, programme ou zonage) : sert aussi aux dénominateurs
+function communeVisible(c){return activeDepts.has(c.dept)&&(!activeProg||inProg(c.code,activeProg));}
+// Projet dont le département de réalisation est certain : localisé, ou non localisé mais porté par un département ou
+// par une intercommunalité située dans un seul département (champ dept_certain, build_map.py). Avec un filtre de
+// programme ou de zonage, seuls les projets localisés dans les communes concernées sont retenus.
+function depCertain(p){return p.loc!=='siege'||(!activeProg&&!!p.dept_certain);}
+
+// ============================================================
+// ÉTAT
+// ============================================================
+let currentYear='all',displayMode='montant';
+let activeDepts=new Set(Object.keys(DEPT_NAMES)),activeMesures=new Set(Object.keys(MESURE_COLORS)),activeProg=null;
+let showSiege=true,showSans=false,porteurFilter=null,searchState=null,listSort={k:'loc',dir:-1};
+let circles=[],sansLayer=null,openCode=null,tempMarker=null,popupOpen=false,panelOpener=null; // DATA est déclaré dans data.js
+
+// Données cumulées (fusion des millésimes par commune)
+function mergeData(datasets){
+  const m=new Map();
+  datasets.forEach(ds=>ds.forEach(d=>{
+    if(!m.has(d.code))m.set(d.code,{lat:d.lat,lng:d.lng,commune:d.commune,code:d.code,dept:d.dept,code_dept:d.code_dept,population:d.population,projets:[]});
+    const e=m.get(d.code);d.projets.forEach(p=>e.projets.push(p));
+  }));
+  m.forEach(d=>d.projets.sort((a,b)=>b.montant-a.montant));
+  return Array.from(m.values());
+}
+const DATA_ALL=mergeData(YEARS.map(y=>DATA_BY_YEAR[y]));
+YEARS.forEach(y=>DATA_BY_YEAR[y].forEach(d=>d.projets.sort((a,b)=>b.montant-a.montant)));
+// Index normalisé pour la recherche
+[DATA_ALL,...YEARS.map(y=>DATA_BY_YEAR[y])].forEach(indexData);
+const IDX_BY_YEAR=Object.fromEntries(YEARS.map(y=>[y,Object.fromEntries(DATA_BY_YEAR[y].map(d=>[d.code,d.projets.reduce((s,p)=>s+p.montant,0)]))]));
+const sumM=ps=>ps.reduce((s,p)=>s+p.montant,0);
+
+// Échelle des cercles fixe (un même montant a la même taille quels que soient le millésime et les filtres) :
+// surface proportionnelle au montant, rayon minimal pour les plus petits montants (voir logique.js) ;
+// rayon maximal réduit sur petit écran
+const REF_MAX=Math.max(...DATA_ALL.flatMap(d=>{let a=0,b=0;d.projets.forEach(p=>{if(p.loc==='siege')b+=p.montant;else a+=p.montant;});return [a,b];}));
+const RADIUS_LARGE=makeRadius(REF_MAX),RADIUS_SMALL=makeRadius(REF_MAX,20);
+function radius(m){return (isMobile()?RADIUS_SMALL:RADIUS_LARGE)(m);}
+
+// ============================================================
+// FILTRAGE (partagé : carte, chiffres, liste, export)
+// ============================================================
+// summarize, projMatches, norm, median, fmt… : voir logique.js
+function filterData(){
+  const allMes=activeMesures.size===Object.keys(MESURE_COLORS).length;const q=searchState&&searchState.q,sc=searchState&&searchState.scope;
+  return DATA.map(d=>{
+    if(!communeVisible(COMMUNES[d.code]||{code:d.code,dept:d.code_dept}))return null;
+    const fp=d.projets.filter(p=>(allMes||activeMesures.has(p.demarche_short))&&(showSiege||p.loc!=='siege')
+      &&(!porteurFilter||p.siren===porteurFilter.siren)&&projMatches(p,d,q,sc));
+    if(!fp.length)return null;
+    return Object.assign({},d,summarize(fp),{projets:fp});
+  }).filter(Boolean);
+}
+
+// ============================================================
+// CARTE
+// ============================================================
+const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pacaBounds=L.latLngBounds([[42.95,4.2],[45.15,7.75]]);
+const map=L.map('map',{zoomControl:false,zoomSnap:.25,minZoom:6.5,maxZoom:15,maxBounds:pacaBounds.pad(1),maxBoundsViscosity:.8,
+  zoomAnimation:!reduceMotion,fadeAnimation:!reduceMotion,markerZoomAnimation:!reduceMotion});
+map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+L.control.zoom({position:'bottomright',zoomInTitle:'Zoom avant',zoomOutTitle:'Zoom arrière'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">les contributeurs d’OpenStreetMap</a> · Données : <a href="https://www.data.gouv.fr">data.gouv.fr</a> · v'+META.version,maxZoom:19}).addTo(map);
+function isMobile(){return window.innerWidth<=820;}
+// Marges de cadrage : sur grand écran, les panneaux latéraux recouvrent la carte
+function fitOpts(pad){
+  if(isMobile())return {padding:[pad,pad]};
+  const v=n=>parseInt(getComputedStyle(document.documentElement).getPropertyValue(n));
+  return {paddingTopLeft:[v('--panel-l')+20+pad,pad],paddingBottomRight:[v('--panel-r')+20+pad,pad]};
+}
+function fitPaca(){map.fitBounds(pacaBounds,fitOpts(10));}
+function panOpts(){return isMobile()?{autoPanPadding:L.point(10,10)}:{autoPanPaddingTopLeft:L.point(310,60),autoPanPaddingBottomRight:L.point(300,20)};}
+// Masque hors PACA + limites de départements
+map.createPane('maskPane');map.getPane('maskPane').style.zIndex=350;map.getPane('maskPane').style.pointerEvents='none';
+const holes=[];DEPTS_GEOJSON.features.forEach(f=>{const g=f.geometry;const polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;polys.forEach(p=>holes.push(p[0].map(([x,y])=>[y,x])));});
+L.polygon([[[-89,-179],[-89,179],[89,179],[89,-179]],...holes],{pane:'maskPane',stroke:false,fillColor:'#fff',fillOpacity:.7,interactive:false}).addTo(map);
+const deptLayer=L.geoJSON(DEPTS_GEOJSON,{style:{color:'#333',weight:1,opacity:.45,fill:false},interactive:false}).addTo(map);
+const deptLabels=Object.entries(DEPT_CENTROIDS).map(([c,ll])=>L.marker(ll,{icon:L.divIcon({className:'dept-label',html:DEPT_NAMES[c],iconSize:null}),interactive:false,keyboard:false}).addTo(map));
+map.on('zoomend',()=>{const z=map.getZoom();deptLabels.forEach(l=>{if(z>=9.5)map.removeLayer(l);else if(!map.hasLayer(l))l.addTo(map);});});
+map.on('popupopen',e=>{
+  popupOpen=true;const el=e.popup.getElement();
+  // clics de la fenêtre : traités par le gestionnaire de document (un second écouteur ici annulerait les bascules)
+  const t=el.querySelector('.p-title'),cb=el.querySelector('.leaflet-popup-close-button');
+  if(cb){cb.setAttribute('aria-label','Fermer');cb.title='Fermer';}
+  if(t&&e.popup._focusOnOpen)t.focus();
+});
+map.on('popupclose',e=>{openCode=null;popupOpen=false;focusBack(e.popup._returnFocus);e.popup._returnFocus=null;});
+// Retour du focus à l’élément qui a ouvert la fenêtre (bouton de liste, résultat de recherche…)
+function focusBack(el){
+  if(!el||!el.isConnected)return;
+  const a=document.activeElement; // ne pas reprendre le focus à un champ ou à un filtre en cours d’utilisation
+  if(a&&a!==document.body&&!a.closest('#map'))return;
+  if(searchResults.contains(el)){searchInput.focus();return;}
+  if(el.offsetParent!==null)el.focus();
+}
+
+function renderCircles(){
+  circles.forEach(c=>map.removeLayer(c));circles=[];
+  if(tempMarker){map.removeLayer(tempMarker);tempMarker=null;}
+  const f=filterData(),marks=[],fo=displayMode==='habitant'?.25:.65;
+  f.forEach(d=>{
+    const pc=d.projets.filter(p=>p.loc!=='siege'),ps=d.projets.filter(p=>p.loc==='siege');
+    if(pc.length)marks.push(Object.assign({d,pc,ps,siege:false},summarize(pc)));
+    if(ps.length)marks.push(Object.assign({d,pc,ps,siege:true},summarize(ps)));
+  });
+  marks.sort((a,b)=>b.montant-a.montant).forEach(m=>{
+    const c=color(m.demarche_short),r=m.siege?Math.max(radius(m.montant),3):radius(m.montant); // pointillés lisibles au-delà de 3 px
+    const style=m.siege?{radius:r,fillColor:c,fillOpacity:.08,color:stroke(c),weight:2,opacity:.95,dashArray:'4,3'}
+                       :{radius:r,fillColor:c,fillOpacity:fo,color:'#fff',weight:.8,opacity:.95};
+    const cm=L.circleMarker([m.d.lat,m.d.lng],style).addTo(map);
+    cm._code=m.d.code;
+    cm.bindPopup(()=>buildPopup(m.d,m.pc,m.ps),Object.assign({maxWidth:Math.min(340,window.innerWidth-60),maxHeight:Math.round(Math.min(460,map.getSize().y*.6))},panOpts()));
+    cm.on('mouseover',function(){this.setStyle(m.siege?{fillOpacity:.2}:{weight:2,color:'#222'});});
+    cm.on('mouseout',function(){this.setStyle(style);});
+    cm.on('popupopen',()=>{openCode=m.d.code;});
+    circles.push(cm);
+  });
+  renderSans();
+  document.getElementById('emptyState').style.display=f.length?'none':'block';
+  updateStats(f);updateList(f);updateChips();updateDeptStyle(f);updateLegend();
+}
+
+// Communes sans projet localisé sur la période (couche optionnelle), dans le périmètre des filtres territoriaux
+function renderSans(){
+  if(sansLayer){map.removeLayer(sansLayer);sansLayer=null;}
+  if(!showSans)return;
+  const withLoc=new Set();DATA.forEach(d=>{if(d.projets.some(p=>p.loc!=='siege'))withLoc.add(d.code);});
+  sansLayer=L.layerGroup();
+  Object.values(COMMUNES).forEach(c=>{
+    if(withLoc.has(c.code)||!communeVisible(c))return;
+    const mk=L.circleMarker([c.lat,c.lng],{radius:2.5,color:'#616161',weight:1.2,fillColor:'#fff',fillOpacity:1});
+    mk.bindPopup(()=>buildPopupSans(c),Object.assign({maxWidth:Math.min(320,window.innerWidth-60)},panOpts()));
+    sansLayer.addLayer(mk);
+  });
+  sansLayer.addTo(map);
+}
+
+// Légende de la carte (grand écran) : symboles, échelle des cercles et, par habitant, classes de couleur
+function scaleSvg(){
+  const leg=[[1e6,'1 M€'],[5e6,'5 M€'],[2e7,'20 M€']],rmax=radius(2e7);let x=0;
+  const parts=leg.map(([v,l])=>{const r=radius(v),w=Math.max(r,18),cx=x+w;x=cx+w+6;
+    return '<circle cx="'+cx+'" cy="'+(2*rmax-r+2)+'" r="'+r+'" fill="none" stroke="#555" stroke-width="1"/><text x="'+cx+'" y="'+(2*rmax+15)+'" font-size="11" text-anchor="middle" fill="#595959">'+l+'</text>';});
+  return '<svg width="'+x+'" height="'+(2*rmax+18)+'" role="img" aria-label="Échelle des cercles : 1, 5 et 20 millions d’euros">'+parts.join('')+'</svg>';
+}
+function updateLegend(){
+  let h='<div class="lg-sym"><span><span class="sym sym-loc"></span>Projets localisés</span><span><span class="sym sym-nonloc"></span>Projets non localisés</span>';
+  if(displayMode==='habitant')h+='<span style="flex-direction:column;align-items:flex-start;gap:0">Euros par habitant<span class="ramp">'+HAB_RAMP.map(c=>'<i style="background:'+c+'"></i>').join('')+'</span></span>';
+  document.getElementById('mapLegend').innerHTML=h+'</div>'+scaleSvg();
+}
+
+// ============================================================
+// FENÊTRES DE DÉTAIL
+// ============================================================
+function projectLine(p,showYear){
+  const y=showYear?'<span class="y">'+p.annee+' · </span>':'';
+  const who=p.beneficiaire?'<br><span class="who">Porteur : '+esc(disp(p.beneficiaire))+'</span>':'';
+  let why='';
+  if(p.commune_source)why='<span class="why">'+esc(disp(MOTIFS[p.motif]||''))+' ; commune indiquée dans le fichier source : '+esc(disp(p.commune_source))+'</span>';
+  else if(p.loc==='siege'&&p.motif)why='<span class="why">'+esc(disp(MOTIFS[p.motif]||''))+'</span>';
+  return '<div class="p-item">'+y+'<span>'+projName(p.nom)+'</span>'+who+why+
+    '<br><span class="who">Subvention engagée : </span><span class="amt">'+fmt(p.montant)+'</span> · '+esc(disp(p.demarche_short))+'</div>';
+}
+let secId=0;
+function projectSection(title,sym,note,list){
+  if(!list.length)return '';
+  const id='ps'+(++secId),showYear=currentYear==='all',n=nbDossiers(list);
+  let h='<div class="p-sec"><h4><span class="sym '+sym+'"></span>'+title+' ('+n+')</h4>'+(note?'<p class="p-note">'+note+'</p>':'');
+  list.slice(0,3).forEach(p=>{h+=projectLine(p,showYear);});
+  const rest=list.slice(3);
+  if(rest.length){
+    const lbl=rest.length>1?'Afficher les '+rest.length+' autres projets':'Afficher l’autre projet';
+    h+='<div id="'+id+'" hidden>'+rest.map(p=>projectLine(p,showYear)).join('')+'</div>';
+    h+='<button class="btn p-more" aria-expanded="false" aria-controls="'+id+'" data-more="'+id+'" data-label="'+esc(lbl)+'">'+lbl+'</button>';
+  }
+  return h+'</div>';
+}
+function epciBlock(code){
+  const c=COMMUNES[code];if(!c||!c.epci)return '';
+  const ps=[];DATA.forEach(d=>d.projets.forEach(p=>{if(p.siren===c.epci)ps.push(p);}));
+  const nom=EPCI_NOMS[c.epci]||'Intercommunalité';
+  if(!ps.length)return '<div class="p-epci"><strong>'+esc(disp(nom))+'</strong> : aucun projet '+surPeriode()+'.</div>';
+  const s=summarize(ps),nl=nbDossiers(ps.filter(p=>p.loc==='siege'));
+  return '<div class="p-epci"><strong>'+esc(disp(nom))+'</strong> : '+s.count+' '+plural(s.count,'projet','projets')+' · '+fmt(s.montant)+
+    (nl?' (dont '+nl+' non '+plural(nl,'localisé','localisés')+')':'')+
+    '<br><button class="btn" data-porteur="'+esc(c.epci)+'">Afficher sur la carte</button></div>';
+}
+function yearsLine(code){
+  const parts=YEARS.map(y=>{const v=IDX_BY_YEAR[y][code];return '<span style="white-space:nowrap">'+y+' : '+(v?'<strong>'+fmt(v)+'</strong>':'aucun')+'</span>';});
+  return '<div class="p-years">Montants par millésime, tous projets — '+parts.join(' · ')+'</div>';
+}
+function buildPopup(d,pc,ps){
+  const s=summarize(pc.length?pc:ps),sc=summarize(pc),ss=summarize(ps),pop=(COMMUNES[d.code]||{}).pop||d.population;
+  return '<div class="p-title" tabindex="-1">'+esc(disp(d.commune))+'</div>'+
+    '<div class="p-sub">'+esc(d.dept)+' ('+d.code_dept+')'+(pop?' · '+fmtInt(pop)+' habitants':'')+' · '+periodLabel()+'</div>'+
+    (pc.length?'<div class="p-row"><span class="l"><span class="sym sym-loc"></span>Projets localisés</span><span class="v">'+sc.count+' '+plural(sc.count,'projet','projets')+' · '+fmt(sc.montant)+'</span></div>':'')+
+    (ps.length?'<div class="p-row"><span class="l"><span class="sym sym-nonloc"></span>Projets non localisés</span><span class="v">'+ss.count+' '+plural(ss.count,'projet','projets')+' · '+fmt(ss.montant)+'</span></div>':'')+
+    '<div class="p-row"><span class="l">Mesure principale'+(pc.length&&ps.length?' (projets localisés)':'')+'</span><span class="v" style="display:flex;gap:5px;align-items:center;white-space:normal;text-align:right"><span class="swatch" style="background:'+color(s.demarche_short)+'"></span>'+esc(disp(s.demarche_short))+'</span></div>'+
+    yearsLine(d.code)+epciBlock(d.code)+
+    projectSection('Projets localisés','sym-loc','',pc)+
+    projectSection('Projets non localisés','sym-nonloc','Peuvent concerner d’autres communes.',ps);
+}
+// Commune sans cercle affiché : sans projet sur la période, ou projets masqués par les filtres
+function buildPopupSans(c){
+  const d=DATA.find(x=>x.code===c.code),n=d?nbDossiers(d.projets):0,shown=circles.some(m=>m._code===c.code);
+  const onlyNonLoc=d&&!d.projets.some(p=>p.loc!=='siege');
+  let msg;
+  if(n&&!shown)msg='<p style="font-size:12px">'+n+' '+plural(n,'projet','projets')+' '+surPeriode()+', '+plural(n,'masqué','masqués')+' par les filtres.</p><button class="btn" data-action="reset">Réinitialiser les filtres</button>';
+  else msg='<p style="font-size:12px">Aucun projet localisé '+surPeriode()+(onlyNonLoc?' (projets non localisés seulement).':'.')+'</p>';
+  return '<div class="p-title" tabindex="-1">'+esc(disp(c.nom))+'</div>'+
+    '<div class="p-sub">'+esc(DEPT_NAMES[c.dept])+' ('+c.dept+')'+(c.pop?' · '+fmtInt(c.pop)+' habitants':'')+' · '+periodLabel()+'</div>'+
+    msg+epciBlock(c.code);
+}
+function openCommune(code,focus){
+  const from=focus?document.activeElement:null;
+  if(isMobile())closePanels(false);
+  if(tempMarker){map.removeLayer(tempMarker);tempMarker=null;}
+  const cm=circles.find(c=>c._code===code);
+  if(cm){const pp=cm.getPopup();pp._focusOnOpen=!!focus;pp._returnFocus=from;flyThen(cm.getLatLng(),()=>cm.openPopup());return;}
+  const c=COMMUNES[code];if(!c)return;
+  tempMarker=L.circleMarker([c.lat,c.lng],{radius:5,color:'#616161',weight:1.5,fillColor:'#fff',fillOpacity:1}).addTo(map);
+  tempMarker.bindPopup(buildPopupSans(c),Object.assign({maxWidth:Math.min(320,window.innerWidth-60)},panOpts()));
+  const pp=tempMarker.getPopup();pp._focusOnOpen=!!focus;pp._returnFocus=from;
+  const tm=tempMarker;flyThen(L.latLng(c.lat,c.lng),()=>tm.openPopup());
+}
+// Recentre la carte (sans animation, pour que le recadrage automatique de la fenêtre s’applique), puis l’ouvre
+function flyThen(ll,fn){
+  const z=Math.max(map.getZoom(),11);
+  // grand écran : la commune est placée dans le bas de la carte pour laisser la place à la fenêtre au-dessus
+  if(!isMobile())ll=map.unproject(map.project(ll,z).subtract([0,map.getSize().y*.25]),z);
+  map.setView(ll,z,{animate:false});fn();
+}
+
+// ============================================================
+// CHIFFRES
+// ============================================================
+// Euros par habitant par département : numérateur = projets dont le département de réalisation est certain,
+// dénominateur = population des communes retenues par les filtres territoriaux ; moyenne annuelle en vue cumulée
+function habData(f){
+  const num={},pop={},ny=nbYears();
+  Object.values(COMMUNES).forEach(c=>{if(communeVisible(c))pop[c.dept]=(pop[c.dept]||0)+(c.pop||0);});
+  f.forEach(d=>d.projets.forEach(p=>{if(depCertain(p))num[d.code_dept]=(num[d.code_dept]||0)+p.montant;}));
+  const val={};Object.keys(pop).forEach(c=>{val[c]=pop[c]?(num[c]||0)/pop[c]/ny:0;});
+  const mx=Math.max(0,...Object.values(val))||1,tp=Object.values(pop).reduce((s,x)=>s+x,0);
+  return {val,pop,moy:tp?Object.keys(pop).reduce((s,c)=>s+(num[c]||0),0)/tp/ny:0,cls:v=>HAB_RAMP[Math.min(4,Math.floor(v/mx*4.999))]};
+}
+let annTimer=null;
+function announce(t){clearTimeout(annTimer);annTimer=setTimeout(()=>{document.getElementById('srStatus').textContent=t;},700);}
+function updateStats(f){
+  const all=f.flatMap(d=>d.projets),loc=all.filter(p=>p.loc!=='siege');
+  const tm=sumM(all),tml=sumM(loc),ny=nbYears();
+  const byDossier={};all.forEach(p=>{byDossier[p.dossier]=(byDossier[p.dossier]||0)+p.montant;});
+  const vals=Object.values(byDossier),nd=vals.length,med=median(vals);
+  const communesLoc=new Set(f.filter(d=>d.projets.some(p=>p.loc!=='siege')).map(d=>d.code));
+  const nbOnlySiege=f.length-communesLoc.size,nbVis=Object.values(COMMUNES).filter(communeVisible).length;
+  document.getElementById('headerStats').textContent=fmtInt(nd)+' '+plural(nd,'projet','projets')+' · '+fmt(tm)+' de subventions engagées · '+fmtInt(communesLoc.size)+' '+plural(communesLoc.size,'commune d’implantation','communes d’implantation');
+  announce(fmtInt(nd)+' '+plural(nd,'projet affiché','projets affichés')+', '+fmt(tm)+'.');
+  let h='<div class="stat-row"><span class="stat-label">Subventions engagées<button class="info-btn" aria-expanded="false" aria-controls="infoTot" aria-label="Précisions sur les subventions engagées">ⓘ</button></span><span class="stat-value stat-key">'+fmt(tm)+'</span></div>'+
+    '<div class="info-text" id="infoTot">Subventions engagées par l’État, telles qu’elles figurent dans les fichiers publiés par le ministère ; elles ne correspondent ni aux sommes versées ni au coût total des projets.</div>'+
+    '<div class="stat-row stat-sub-row"><span class="stat-label">Part des montants localisés</span><span class="stat-value">'+(tm?fmtPct(tml/tm):'—')+'</span></div>'+
+    '<div class="stat-row"><span class="stat-label">Nombre de projets (dossiers)</span><span class="stat-value">'+fmtInt(nd)+'</span></div>'+
+    '<div class="stat-row"><span class="stat-label">Communes d’implantation<button class="info-btn" aria-expanded="false" aria-controls="infoCom" aria-label="Précisions sur les communes d’implantation">ⓘ</button></span><span class="stat-value">'+fmtInt(communesLoc.size)+'</span></div>'+
+    '<div class="info-text" id="infoCom">Communes accueillant au moins un projet localisé, sur les '+fmtInt(nbVis)+' communes '+(activeProg?'du programme ou zonage sélectionné':'des départements sélectionnés')+'.'+(nbOnlySiege?' Par ailleurs, '+nbOnlySiege+' '+plural(nbOnlySiege,'autre commune n’apparaît','autres communes n’apparaissent')+' qu’au titre de projets non localisés.':'')+'</div>'+
+    '<div class="stat-row"><span class="stat-label">Subvention médiane par projet</span><span class="stat-value">'+fmt(med)+'</span></div>';
+  // Graphique en anneau
+  const mesAgg={};all.forEach(p=>{mesAgg[p.demarche_short]=(mesAgg[p.demarche_short]||0)+p.montant;});
+  let arr=Object.entries(mesAgg).sort((a,b)=>b[1]-a[1]);if(arr.length>6){const rest=arr.slice(5).reduce((s,e)=>s+e[1],0);arr=arr.slice(0,5).concat([['Autres mesures',rest]]);}
+  const R=38,C=2*Math.PI*R;let off=0,arcs='',leg='';
+  arr.forEach(([n,v])=>{const pct=tm?v/tm:0,len=pct*C,col=n==='Autres mesures'?'#e0e0e0':color(n);
+    arcs+='<circle cx="50" cy="50" r="'+R+'" fill="none" stroke="'+col+'" stroke-width="12" stroke-dasharray="'+len.toFixed(1)+' '+(C-len).toFixed(1)+'" stroke-dashoffset="'+(-off).toFixed(1)+'"/>';off+=len;
+    leg+='<div><span class="swatch" style="background:'+col+'"></span><span class="lbl">'+esc(disp(n))+'</span><span class="pct">'+fmtPct(pct,1)+'</span></div>';});
+  h+='<div class="sep"></div><div class="subtitle-s">Répartition des montants par mesure</div><div style="position:relative;width:132px;height:132px;margin:2px auto 8px" role="img" aria-label="Répartition des montants par mesure"><svg viewBox="0 0 100 100" style="width:100%;height:100%;transform:rotate(-90deg)">'+arcs+'</svg><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center"><div style="font-size:14px;font-weight:700" class="num">'+fmt(tm)+'</div><div style="font-size:11px;color:var(--text-2)">engagés</div></div></div><div class="legend-mes">'+leg+'</div>';
+
+  if(displayMode==='habitant'){
+    const H=habData(f),rows=Object.keys(H.val).sort((a,b)=>H.val[b]-H.val[a]),mx=Math.max(1,...rows.map(c=>H.val[c]));
+    const note=(activeProg?'Programme ou zonage sélectionné : projets localisés dans les communes concernées, rapportés à la population municipale de ces communes'
+      :'Projets localisés et projets non localisés dont le département de réalisation est certain (porteur départemental, ou intercommunalité dont toutes les communes relèvent du département), rapportés à la population municipale du département')+
+      ' (Insee, relevé du '+dfr(META.population_releve)+')'+(ny>1?', en moyenne annuelle sur '+periodLabel():'')+
+      '. Indicateur de volume de financement, qui ne rend compte ni des besoins ni de l’équité territoriale. Ensemble des départements sélectionnés : '+fmtInt(H.moy)+' €.';
+    h+='<div class="sep"></div><div class="subtitle-s" style="display:flex;align-items:center;gap:2px">Euros par habitant'+(ny>1?' et par an':'')+'<button class="info-btn" aria-expanded="false" aria-controls="infoHab" aria-label="Précisions sur l’indicateur par habitant">ⓘ</button></div><div class="info-text" id="infoHab">'+note+'</div>';
+    rows.forEach(c=>{const v=H.val[c];h+='<div style="margin-bottom:7px"><div style="display:flex;justify-content:space-between;font-size:12px"><span>'+c+' – '+DEPT_NAMES[c]+'</span><strong class="num">'+fmtInt(v)+' €</strong></div><div class="bar"><div style="width:'+(v/mx*100).toFixed(1)+'%;background:'+H.cls(v)+'"></div></div></div>';});
+  } else {
+    const lc=f.map(d=>({d,v:sumM(d.projets.filter(p=>p.loc!=='siege'))})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v).slice(0,5);
+    h+='<div class="sep"></div><div class="subtitle-s">Communes les mieux dotées <span class="hint">(projets localisés)</span></div><div class="top5">'+
+      lc.map((x,i)=>'<button data-open="'+x.d.code+'"><span>'+(i+1)+'. '+esc(disp(x.d.commune))+'</span><span class="v">'+fmt(x.v)+'</span></button>').join('')+'</div>';
+  }
+  h+='<div class="mobile-only"><div class="sep"></div><div class="subtitle-s">Échelle des cercles</div>'+scaleSvg()+'</div>';
+  // Strates de population (projets localisés), dans le périmètre des filtres territoriaux
+  const st=STRATES.map(s=>({s,m:0,fin:new Set(),tot:0,pop:0}));
+  const strate=c=>st.find(x=>(c.pop||0)>=x.s[0]&&(c.pop||0)<x.s[1]);
+  Object.values(COMMUNES).forEach(c=>{if(!communeVisible(c))return;const k=strate(c);k.tot++;k.pop+=c.pop||0;});
+  f.forEach(d=>{const c=COMMUNES[d.code];if(!c)return;const k=strate(c);d.projets.forEach(p=>{if(p.loc!=='siege'){k.m+=p.montant;k.fin.add(d.code);}});});
+  h+='<details class="box" style="margin-top:10px"><summary>Par taille de commune</summary><table class="strates" style="margin-top:6px"><caption class="sr-only">Projets localisés, par taille de commune</caption><thead><tr><th scope="col">Habitants</th><th scope="col">Montant</th><th scope="col">Part</th><th scope="col">€/hab.</th><th scope="col">Communes</th></tr></thead><tbody>'+
+    st.map(x=>'<tr><th scope="row" style="font-weight:400;color:var(--text)">'+x.s[2]+'</th><td>'+fmt(x.m)+'</td><td>'+(tml?fmtPct(x.m/tml):'—')+'</td><td>'+(x.pop?fmtInt(x.m/x.pop/ny):'—')+'</td><td>'+x.fin.size+'/'+x.tot+'</td></tr>').join('')+
+    '</tbody></table><p class="hint" style="margin-top:4px">Projets localisés. « €/hab. » : euros par habitant'+(ny>1?' et par an':'')+' ; « Communes » : communes d’implantation sur l’ensemble des communes de la strate.</p></details>';
+  document.getElementById('statsContent').innerHTML=h;
+  document.getElementById('exportBtn').textContent='Télécharger (CSV, '+fmtInt(all.length)+' '+plural(all.length,'ligne','lignes')+')';
+  bindInfoButtons(document.getElementById('statsContent'));
+}
+function updateDeptStyle(f){
+  if(displayMode!=='habitant'){deptLayer.setStyle({color:'#333',weight:1,opacity:.45,fill:false});return;}
+  const H=habData(f);
+  deptLayer.setStyle(ft=>{const c=ft.properties.code,on=activeDepts.has(c);return {color:'#333',weight:1,opacity:.5,fill:on,fillColor:H.cls(H.val[c]||0),fillOpacity:on?.55:0};});
+}
+
+// Liste accessible des communes affichées, triable par colonne
+function updateList(f){
+  const rows=f.map(d=>({d,loc:sumM(d.projets.filter(p=>p.loc!=='siege'))}));
+  const key={nom:r=>r.d.commune,count:r=>r.d.count,loc:r=>r.loc,tot:r=>r.d.montant}[listSort.k];
+  rows.sort((a,b)=>{const x=key(a),y=key(b);return (typeof x==='string'?x.localeCompare(y,'fr'):x-y)*listSort.dir||b.d.montant-a.d.montant;});
+  document.getElementById('listCount').textContent=fmtInt(rows.length)+' '+plural(rows.length,'commune','communes')+' ; montants des projets localisés et de l’ensemble des projets';
+  document.querySelectorAll('.list-table th[data-k]').forEach(th=>th.setAttribute('aria-sort',th.dataset.k===listSort.k?(listSort.dir>0?'ascending':'descending'):'none'));
+  document.getElementById('listBody').innerHTML=rows.map(r=>'<tr><td><button data-open="'+r.d.code+'">'+esc(disp(r.d.commune))+'</button> <span class="hint">'+r.d.code_dept+'</span></td><td class="r">'+r.d.count+'</td><td class="r">'+(r.loc?fmt(r.loc):'—')+'</td><td class="r">'+fmt(r.d.montant)+'</td></tr>').join('');
+}
+
+// Filtres actifs (pastilles)
+function mesuresState(){const pres=[...mesuresPresentes(DATA)].filter(m=>MESURE_COLORS[m]);return {pres,sel:pres.filter(m=>activeMesures.has(m))};}
+function updateChips(){
+  const chips=[],ms=mesuresState();
+  if(currentYear!=='all')chips.push(['Millésime '+currentYear,()=>switchYear('all')]);
+  if(activeDepts.size<6)chips.push(['Département : '+[...activeDepts].sort().map(c=>c+' – '+DEPT_NAMES[c]).join(', '),()=>setDept(null)]);
+  if(activeProg)chips.push(['Programme ou zonage : '+PROG_LIST.find(p=>p[0]===activeProg)[1],()=>setProg(null)]);
+  if(ms.sel.length<ms.pres.length)chips.push(['Mesures sélectionnées : '+ms.sel.length+' sur '+ms.pres.length,()=>setAllMesures(true)]);
+  if(!showSiege)chips.push(['Projets non localisés masqués',()=>{showSiege=true;document.getElementById('siegeToggle').checked=true;renderCircles();}]);
+  if(porteurFilter)chips.push(['Porteur : '+disp(porteurFilter.nom),()=>{porteurFilter=null;renderCircles();}]);
+  if(searchState)chips.push(['Recherche : « '+searchInput.value.trim()+' »',()=>clearSearch()]);
+  const el=document.getElementById('activeFilters');el.innerHTML='';
+  chips.forEach(([t,fn])=>{const s=document.createElement('span');s.className='chip';s.textContent=t;const b=document.createElement('button');b.textContent='×';b.setAttribute('aria-label','Retirer le filtre '+t);b.onclick=fn;s.appendChild(b);el.appendChild(s);});
+  if(chips.length>1){const r=document.createElement('button');r.className='chip reset';r.textContent='Réinitialiser tous les filtres';r.onclick=resetAll;el.appendChild(r);}
+  document.getElementById('mbFilters').textContent='Filtres'+(chips.length?' ('+chips.length+')':'');
+}
+
+// ============================================================
+// CONTRÔLES
+// ============================================================
+// Actions déclarées par attributs data-* (liste, classement, fenêtres, boutons) : un seul gestionnaire
+function onAction(e){
+  const t=e.target.closest('[data-open],[data-porteur],[data-more],[data-action],[data-sort],[data-panel]');if(!t)return;
+  const ds=t.dataset;
+  if(ds.open)openCommune(ds.open,true);
+  else if(ds.porteur)setPorteur(ds.porteur);
+  else if(ds.more){const el=document.getElementById(ds.more),o=el.hidden;el.hidden=!o;t.setAttribute('aria-expanded',o);t.textContent=o?'Masquer':ds.label;}
+  else if(ds.sort){listSort=listSort.k===ds.sort?{k:ds.sort,dir:-listSort.dir}:{k:ds.sort,dir:ds.sort==='nom'?1:-1};updateList(filterData());}
+  else if(ds.panel)openPanel(ds.panel,t);
+  else if(ds.action==='reset')resetAll();
+  else if(ds.action==='close-panels')closePanels(true);
+  else if(ds.action==='mesures-on')setAllMesures(true);
+  else if(ds.action==='mesures-off')setAllMesures(false);
+}
+document.addEventListener('click',onAction);
+function bindInfoButtons(root){root.querySelectorAll('.info-btn').forEach(b=>{b.onclick=e=>{e.preventDefault();e.stopPropagation();const t=document.getElementById(b.getAttribute('aria-controls'));const o=!t.classList.contains('open');t.classList.toggle('open',o);b.setAttribute('aria-expanded',o);};});}
+bindInfoButtons(document);
+// Mesures groupées par axe
+const mc=document.getElementById('mesureFilters');
+MESURE_AXES.forEach(([axe,list])=>{const h=document.createElement('div');h.className='axe';h.textContent=axe;h.dataset.axe=axe;mc.appendChild(h);
+  list.forEach(n=>{const l=document.createElement('label');l.className='cb';const cb=document.createElement('input');cb.type='checkbox';cb.checked=true;cb.dataset.m=n;
+    cb.onchange=()=>{if(cb.checked)activeMesures.add(n);else activeMesures.delete(n);renderCircles();};
+    const sw=document.createElement('span');sw.className='swatch';sw.style.background=MESURE_COLORS[n];const t=document.createElement('span');t.textContent=disp(n);
+    l.dataset.m=n;l.append(cb,sw,t);mc.appendChild(l);});});
+// Seules les mesures présentes dans le millésime affiché sont proposées ; un axe sans mesure est masqué
+function updateMesureFilters(){
+  const pres=mesuresPresentes(DATA);
+  mc.querySelectorAll('label[data-m]').forEach(l=>{l.hidden=!pres.has(l.dataset.m);});
+  mc.querySelectorAll('.axe').forEach(h=>{const list=MESURE_AXES.find(a=>a[0]===h.dataset.axe)[1];h.hidden=!list.some(m=>pres.has(m));});
+}
+function setAllMesures(on){activeMesures=on?new Set(Object.keys(MESURE_COLORS)):new Set();mc.querySelectorAll('input').forEach(cb=>cb.checked=on);renderCircles();}
+// Départements (triés par code)
+const dc=document.getElementById('deptFilters');
+function optBtn(parent,label,pressed,fn){const b=document.createElement('button');b.className='opt';b.textContent=label;b.setAttribute('aria-pressed',pressed);b.onclick=fn;parent.appendChild(b);return b;}
+optBtn(dc,'Tous les départements',true,()=>setDept(null)).dataset.k='';
+Object.keys(DEPT_NAMES).sort().forEach(c=>{optBtn(dc,c+' – '+DEPT_NAMES[c],false,()=>setDept(c)).dataset.k=c;});
+function setDept(c){activeDepts=c?new Set([c]):new Set(Object.keys(DEPT_NAMES));dc.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===(c||'')));renderCircles();
+  if(c){const pts=Object.values(COMMUNES).filter(x=>x.dept===c).map(x=>[x.lat,x.lng]);map.fitBounds(L.latLngBounds(pts),fitOpts(20));}else fitPaca();}
+const pf=document.getElementById('progFilters');
+optBtn(pf,'Toutes les communes',true,()=>setProg(null)).dataset.k='';
+PROG_LIST.forEach(([k,n])=>{optBtn(pf,n,false,()=>setProg(k)).dataset.k=k;});
+function setProg(k){activeProg=k;pf.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===(k||'')));renderCircles();}
+document.getElementById('siegeToggle').onchange=e=>{showSiege=e.target.checked;renderCircles();};
+document.getElementById('sansToggle').onchange=e=>{showSans=e.target.checked;renderCircles();};
+function setPorteur(siren){porteurFilter={siren,nom:EPCI_NOMS[siren]||'porteur'};map.closePopup();renderCircles();
+  const pts=circles.map(c=>c.getLatLng());if(pts.length)map.fitBounds(L.latLngBounds(pts),Object.assign(fitOpts(40),{maxZoom:11}));}
+// Mode d’affichage
+function setMode(m){displayMode=m;document.getElementById('modeMontant').setAttribute('aria-pressed',m==='montant');document.getElementById('modeHab').setAttribute('aria-pressed',m==='habitant');renderCircles();}
+document.getElementById('modeMontant').onclick=()=>setMode('montant');document.getElementById('modeHab').onclick=()=>setMode('habitant');
+// Onglets (flèches gauche et droite, Début, Fin)
+const tabStats=document.getElementById('statsTab'),tabList=document.getElementById('listPanelTab');
+function selectTab(list,focus){
+  tabStats.setAttribute('aria-selected',!list);tabList.setAttribute('aria-selected',list);tabStats.tabIndex=list?-1:0;tabList.tabIndex=list?0:-1;
+  document.getElementById('statsView').hidden=list;document.getElementById('listView').hidden=!list;if(focus)(list?tabList:tabStats).focus();}
+tabStats.onclick=()=>selectTab(false);tabList.onclick=()=>selectTab(true);
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+  const list=tabList.getAttribute('aria-selected')==='true';
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();selectTab(!list,true);}
+  else if(e.key==='Home'||e.key==='End'){e.preventDefault();selectTab(e.key==='End',true);}
+});
+// « Guide de lecture » : replié par défaut ; l’ouverture est mémorisée
+const rm=document.getElementById('readMap');if(lsGet('fv_guide')==='open')rm.open=true;rm.addEventListener('toggle',()=>lsSet('fv_guide',rm.open?'open':'closed'));
+// Panneaux mobiles : fenêtres modales (le reste de la page est rendu inerte), retour du focus à la fermeture
+function openPanel(id,opener){
+  closePanels(false);const p=document.getElementById(id);p.classList.add('open');p.setAttribute('role','dialog');p.setAttribute('aria-modal','true');
+  panelOpener=opener||document.activeElement;
+  document.querySelectorAll('.header-bar,.notice,#map,.mobile-bar,.active-filters,.panel:not(.open)').forEach(el=>{el.inert=true;});
+  const f=p.querySelector('.panel-close');if(f)f.focus();
+}
+function closePanels(restore){
+  const open=document.querySelectorAll('.panel.open');if(!open.length)return;
+  open.forEach(p=>{p.classList.remove('open');p.removeAttribute('role');p.removeAttribute('aria-modal');});
+  document.querySelectorAll('[inert]').forEach(el=>{el.inert=false;});
+  if(restore&&panelOpener&&panelOpener.isConnected)panelOpener.focus();panelOpener=null;
+}
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  if(searchResults.style.display==='block'){const inRes=searchResults.contains(document.activeElement);hideResults();if(inRes)searchInput.focus();return;}
+  if(popupOpen){map.closePopup();return;}
+  closePanels(true);
+});
+document.getElementById('openMethod').onclick=e=>{if(isMobile())openPanel('statsPanel',e.currentTarget);selectTab(false);const b=document.getElementById('methodBox');b.open=true;b.scrollIntoView({block:'start'});};
+// Petit ou grand écran : taille des cercles et légende adaptées
+let wasMobile=isMobile();
+window.addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{map.invalidateSize();if(isMobile()!==wasMobile){wasMobile=isMobile();closePanels(false);renderCircles();}},150);});
+
+// Millésime : les filtres sont conservés, la fenêtre ouverte est rouverte si la commune existe encore
+function switchYear(y){
+  currentYear=y;const code=openCode;
+  DATA=y==='all'?DATA_ALL:DATA_BY_YEAR[y];
+  document.querySelectorAll('.year-btn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.year===String(y)));
+  document.getElementById('yearSelect').value=String(y);
+  document.getElementById('periodLabel').textContent=periodLabel();
+  updateMesureFilters();map.closePopup();renderCircles();
+  if(searchInput.value.trim().length>=2){const vis=searchResults.style.display==='block';runSearch();if(!vis)hideResults();}
+  if(code&&circles.some(c=>c._code===code))openCommune(code,false);
+}
+document.querySelectorAll('.year-btn').forEach(b=>b.onclick=()=>switchYear(b.dataset.year==='all'?'all':+b.dataset.year));
+document.getElementById('yearSelect').onchange=e=>switchYear(e.target.value==='all'?'all':+e.target.value);
+
+function resetAll(){
+  activeDepts=new Set(Object.keys(DEPT_NAMES));activeMesures=new Set(Object.keys(MESURE_COLORS));activeProg=null;showSiege=true;showSans=false;porteurFilter=null;
+  document.getElementById('siegeToggle').checked=true;document.getElementById('sansToggle').checked=false;mc.querySelectorAll('input').forEach(cb=>cb.checked=true);
+  dc.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===''));pf.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===''));
+  searchInput.value='';searchState=null;hideResults();document.getElementById('searchClear').style.display='none';
+  map.closePopup();
+  if(currentYear!=='all')switchYear('all');else renderCircles();
+  fitPaca();
+}
+
+// ============================================================
+// EXPORT CSV (ce qui est affiché)
+// ============================================================
+// Cellule texte : guillemets doublés ; une valeur commençant par = + - @ est préfixée d’une apostrophe
+// pour qu’un tableur ne l’interprète pas comme une formule
+function csvCell(s){s=String(s==null?'':s);if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
+function filtresTexte(){
+  const ms=mesuresState(),t=['millésime '+periodLabel()];
+  t.push(activeDepts.size<6?'département : '+[...activeDepts].sort().map(c=>c+' – '+DEPT_NAMES[c]).join(', '):'tous les départements');
+  if(activeProg)t.push('programme ou zonage : '+PROG_LIST.find(p=>p[0]===activeProg)[1]);
+  t.push(ms.sel.length<ms.pres.length?'mesures : '+ms.sel.map(disp).join(', '):'toutes les mesures');
+  if(!showSiege)t.push('projets non localisés exclus');
+  if(porteurFilter)t.push('porteur : '+disp(porteurFilter.nom));
+  if(searchState)t.push('recherche : « '+searchInput.value.trim()+' »');
+  return t.join(' ; ');
+}
+document.getElementById('exportBtn').onclick=function(){
+  const f=filterData(),SEP=';',q=csvCell,num=n=>String(n).replace('.',',');
+  const cols=['Millésime','Département','Code département','Code commune (Insee)','Commune sur la carte','Population','Mesure','Projet','Porteur (bénéficiaire)','Subvention Fonds vert engagée (€)','Localisation','Motif de localisation','N° de dossier','Commune indiquée dans le fichier source (projet relocalisé)'];
+  let csv='﻿'+cols.map(q).join(SEP)+'\r\n';
+  f.sort((a,b)=>a.code_dept===b.code_dept?b.montant-a.montant:a.code_dept.localeCompare(b.code_dept)).forEach(d=>d.projets.forEach(p=>{
+    csv+=[p.annee,q(d.dept),q(d.code_dept),q(d.code),q(d.commune),(COMMUNES[d.code]||{}).pop||'',q(p.demarche_short),q(p.nom),q(p.beneficiaire),num(p.montant.toFixed(2)),
+      q(p.loc==='siege'?'Non localisé':'Localisé'),q(MOTIFS[p.motif]||''),q(p.dossier),q(p.commune_source||'')].join(SEP)+'\r\n';}));
+  csv+=q('Filtres appliqués : '+filtresTexte())+'\r\n';
+  csv+=q('Source : carte non officielle établie à partir des données du Fonds vert publiées sur data.gouv.fr (programme 380), après retraitement ; extraction du '+new Date().toLocaleDateString('fr-FR')+' ; méthodologie : https://github.com/brunocpu/fonds-vert-paca-carto')+'\r\n';
+  const parts=[periodLabel().replace('–','-')];if(activeDepts.size<6)parts.push([...activeDepts].join('-'));if(activeProg)parts.push(activeProg);if(porteurFilter)parts.push('porteur');if(searchState)parts.push('recherche');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='fonds_vert_paca_'+parts.join('_')+'_non_officiel.csv';
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},10000);
+  document.getElementById('srStatus').textContent='Le téléchargement du fichier CSV a été lancé.';
+};
+
+// ============================================================
+// RECHERCHE (insensible aux accents ; communes même sans projet)
+// ============================================================
+const searchInput=document.getElementById('searchInput'),searchResults=document.getElementById('searchResults');
+const SCOPES=[['all','Tout'],['commune','Communes'],['projet','Projets'],['porteur','Porteurs'],['mesure','Mesures']];
+let activeScope='all',searchTimer=null;
+function hideResults(){searchResults.style.display='none';searchInput.setAttribute('aria-expanded','false');}
+function clearSearch(){searchInput.value='';searchState=null;hideResults();document.getElementById('searchClear').style.display='none';renderCircles();}
+function runSearch(){
+  const raw=searchInput.value.trim(),q=norm(raw);
+  document.getElementById('searchClear').style.display=raw?'block':'none';
+  if(q.length<2){hideResults();if(searchState){searchState=null;renderCircles();}return;}
+  // Communes (référentiel complet, y compris sans projet)
+  const coms=Object.values(COMMUNES).filter(c=>norm(c.nom).includes(q)).sort((a,b)=>(norm(b.nom).startsWith(q)-norm(a.nom).startsWith(q))||a.nom.localeCompare(b.nom,'fr'));
+  // Projets de la période ; comptes en dossiers
+  const hits=[];DATA.forEach(d=>d.projets.forEach(p=>{const sc=[];if(p._nom.includes(q))sc.push('projet');if(p._por.includes(q))sc.push('porteur');if(p._mes.includes(q))sc.push('mesure');if(sc.length)hits.push({p,d,sc});}));
+  const sets={projet:new Set(),porteur:new Set(),mesure:new Set()};hits.forEach(h=>h.sc.forEach(s=>sets[s].add(h.p.dossier)));
+  const counts={all:coms.length+nbDossiers(hits.map(h=>h.p)),commune:coms.length,projet:sets.projet.size,porteur:sets.porteur.size,mesure:sets.mesure.size};
+  if(activeScope!=='all'&&!counts[activeScope])activeScope='all';
+  const showComs=activeScope==='all'||activeScope==='commune';
+  const ph=activeScope==='all'?hits:activeScope==='commune'?[]:hits.filter(h=>h.sc.includes(activeScope));
+  const nph=nbDossiers(ph.map(h=>h.p)),totalPh=sumM(ph.map(h=>h.p));
+  let html='<div class="pills" role="group" aria-label="Portée de la recherche">'+SCOPES.map(([k,l])=>'<button class="pill" data-k="'+k+'" aria-pressed="'+(activeScope===k)+'"'+(counts[k]||k==='all'?'':' disabled')+'>'+l+' '+counts[k]+'</button>').join('')+'</div>';
+  if(showComs&&coms.length){html+='<div class="res-group">Communes</div>'+coms.slice(0,8).map(c=>{const d=DATA.find(x=>x.code===c.code),n=d?nbDossiers(d.projets):0;
+    return '<button class="res" data-c="'+c.code+'"><div>'+hl(c.nom,q)+' <span class="hint">('+c.dept+')</span></div><div class="meta"><span>'+(n?n+' '+plural(n,'projet','projets')+' '+surPeriode():'Aucun projet '+surPeriode())+'</span><span>'+(n?fmt(sumM(d.projets)):'')+'</span></div></button>';}).join('');}
+  if(ph.length){html+='<div class="res-group">Projets</div>'+ph.sort((a,b)=>b.p.montant-a.p.montant).slice(0,15).map(h=>'<button class="res" data-c="'+h.d.code+'"><div>'+hl(h.p.nom.slice(0,90),q)+(h.p.nom.length>90?'…':'')+'</div><div class="meta"><span>'+esc(disp(h.d.commune))+' · '+(currentYear==='all'?h.p.annee+' · ':'')+hl(h.p.demarche_short,q)+'</span><span>'+fmt(h.p.montant)+'</span></div><div class="meta"><span>'+hl(h.p.beneficiaire,q)+'</span></div></button>').join('')+
+    '<div class="res-total">'+fmtInt(nph)+' '+plural(nph,'projet trouvé','projets trouvés')+', pour un montant total de '+fmt(totalPh)+(ph.length>15?' (quinze premières lignes affichées)':'')+'.</div>';}
+  if(!coms.length&&!hits.length)html+='<div class="res-total">Aucun résultat ne correspond à « '+esc(raw)+' ».</div>';
+  searchResults.innerHTML=html;
+  const r=searchInput.getBoundingClientRect();searchResults.style.top=(r.bottom+2)+'px';searchResults.style.left=Math.max(8,r.left)+'px';searchResults.style.display='block';searchInput.setAttribute('aria-expanded','true');
+  searchResults.querySelectorAll('.pill').forEach(b=>b.onclick=e=>{e.stopPropagation();activeScope=b.dataset.k;runSearch();});
+  searchResults.querySelectorAll('.res').forEach(b=>b.onclick=()=>{openCommune(b.dataset.c,true);hideResults();});
+  announce(counts.all+' '+plural(counts.all,'résultat','résultats'));
+  const ns={q,scope:activeScope};if(!searchState||searchState.q!==ns.q||searchState.scope!==ns.scope){searchState=ns;renderCircles();}
+}
+searchInput.addEventListener('input',()=>{activeScope='all';clearTimeout(searchTimer);searchTimer=setTimeout(runSearch,200);});
+searchInput.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){const f=searchResults.querySelector('.res');if(f){e.preventDefault();f.focus();}}if(e.key==='Enter'){e.preventDefault();clearTimeout(searchTimer);runSearch();}});
+searchResults.addEventListener('keydown',e=>{const items=[...searchResults.querySelectorAll('.res')],i=items.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'&&i<items.length-1){e.preventDefault();items[i+1].focus();}
+  if(e.key==='ArrowUp'){e.preventDefault();if(i>0)items[i-1].focus();else searchInput.focus();}});
+document.getElementById('searchClear').onclick=()=>{clearSearch();searchInput.focus();};
+document.addEventListener('click',e=>{if(!searchInput.contains(e.target)&&!searchResults.contains(e.target))hideResults();});
+
+// ============================================================
+// SOURCES ET MÉTHODE
+// ============================================================
+// Date ISO → « 31 juillet 2024 » (« 1er » pour le premier du mois)
+function dfr(s){const d=new Date(s+'T12:00:00');const t=d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});return d.getDate()===1?t.replace(/^1 /,'1er '):t;}
+(function(){
+  const ex=META.exclusions.filter(x=>x.annee===2025),exM=ex.reduce((s,x)=>s+x.montant,0);
+  const tot=sumM(DATA_ALL.flatMap(d=>d.projets)),nonLoc=sumM(DATA_ALL.flatMap(d=>d.projets.filter(p=>p.loc==='siege')));
+  document.getElementById('methodContent').innerHTML=
+    '<p><strong>Sources.</strong> Les données proviennent des fichiers « Fonds vert – liste des projets subventionnés » publiés par le ministère de la Transition écologique sur data.gouv.fr (programme 380), dans leurs versions du '+dfr(META.publication['2023'])+' (millésime 2023), du '+dfr(META.publication['2024'])+' (millésime 2024) et du '+dfr(META.publication['2025'])+' (millésime 2025).</p>'+
+    '<p><strong>Montants.</strong> Les montants correspondent aux subventions engagées, et non au coût des projets.'+
+      (ex.length?' Pour 2025, '+(ex.length>1?ex.length+' dossiers, d’un montant total de '+fmt(exM)+', dépourvus de lieu de réalisation dans la région, sont exclus':'un dossier de '+fmt(exM)+', dépourvu de lieu de réalisation dans la région, est exclu')+' de la carte.':'')+'</p>'+
+    '<p><strong>Périmètre.</strong> Depuis 2024, les crédits consacrés à la biodiversité (programme 113) font l’objet d’une publication distincte, non intégrée à la carte ; les millésimes ne sont donc pas strictement comparables. Les intitulés des mesures ont été harmonisés sur la base des intitulés officiels.</p>'+
+    '<p><strong>Projets.</strong> Un projet correspond à un dossier. Quelques dossiers comptent plusieurs lignes ou figurent sur deux millésimes.</p>'+
+    '<p><strong>Localisation.</strong> Environ '+fmtPct(nonLoc/tot)+' des montants de la période 2023–2025 n’ont pu être rattachés à un lieu de réalisation. Les projets correspondants sont représentés, en règle générale, sur la commune du siège de leur porteur (intercommunalité, syndicat, département, région, entreprise, etc.), ce qui accroît les montants affichés pour les communes sièges. Chaque décision de localisation est documentée.</p>'+
+    '<p><strong>Indicateurs.</strong> La subvention médiane est privilégiée, la moyenne étant sensible aux projets de montant élevé. Le classement des communes les mieux dotées et la répartition selon la taille des communes ne portent que sur les projets localisés. Les montants par habitant retiennent en outre les projets non localisés dont le département de réalisation est certain (porteur départemental, ou intercommunalité dont toutes les communes relèvent du même département) ; ils sont rapportés à la population municipale (Insee, via geo.api.gouv.fr, relevé du '+dfr(META.population_releve)+') et exprimés en moyenne annuelle lorsque plusieurs millésimes sont cumulés. Lorsqu’un programme ou un zonage est sélectionné, seuls les projets localisés dans les communes concernées sont retenus, rapportés à la population de ces communes.</p>'+
+    '<p><strong>Géographie.</strong> Les communes sont celles de la géographie en vigueur ; les arrondissements municipaux de Marseille sont regroupés. Les dénominations des porteurs sont celles du répertoire Sirene. Le zonage France ruralités revitalisation est celui de la liste publiée par la direction générale des collectivités locales (classement au '+dfr(META.frr.date_situation)+') ; il est appliqué à l’ensemble des millésimes.</p>'+
+    '<p><strong>Démarches.</strong> Ce site n’instruit aucune demande et ne donne aucun conseil aux porteurs de projet. Les aides publiques ouvertes sont recensées sur <a href="https://aides-territoires.beta.gouv.fr/">Aides-territoires</a>.</p>'+
+    '<p>Les montants sont arrondis. Version '+META.version+' du '+dfr(META.date_version)+'. Documentation : <a href="https://github.com/brunocpu/fonds-vert-paca-carto/blob/main/METHODOLOGIE.md">note méthodologique</a>, <a href="https://github.com/brunocpu/fonds-vert-paca-carto/blob/main/data/decisions_localisation.csv">décisions de localisation</a>, <a href="https://github.com/brunocpu/fonds-vert-paca-carto/blob/main/data/registre_localisation.csv">registre de localisation des projets</a>.</p>';
+})();
+
+// ============================================================
+// DÉMARRAGE
+// ============================================================
+fitPaca();
+switchYear('all');
+document.querySelector('.skip-link').onclick=e=>{e.preventDefault();if(isMobile())openPanel('statsPanel');selectTab(true);const b=document.querySelector('#listBody button');(b||tabList).focus();};
+</script>
+</body>
+</html>
